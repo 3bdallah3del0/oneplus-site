@@ -342,6 +342,42 @@
     "priority": "P1"
   },
   {
+    "id": 282,
+    "geo": "mena",
+    "url": "https://exhibitcitynews.com/ufi-wolfram-diener-president-global-congress-bahrain/",
+    "date": "2026-11-30",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/Day-2_05-From-Uncertainty-to-Opportunity-Rebuilding-Confidence-and-Accelerating-Growth_AM1L9230-600x400.webp",
+    "title": {
+      "ar": "UFI تعين ولترام دينر رئيساً للمؤتمر العالمي الـ93",
+      "en": "UFI appoints Wolfram Diener as President at 93rd Global Congress"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "اختارت UFI، الجمعية العالمية لصناعة المعارض، ولترام دينر رئيساً خلال مؤتمرها الـ93 في البحرين، ما يعكس تحولاً قيادياً في القطاع.",
+      "en": "UFI named Wolfram Diener its President at the 93rd Global Congress in Bahrain, marking a leadership shift in the exhibition industry."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 281,
+    "geo": "riyadh",
+    "url": "https://saudigazette.com.sa/article/666635/saudi-arabia/energy-minister-localization-forum-to-secure-sr510-billion-in-deals-and-partnerships",
+    "date": "2026-11-30",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/30/2801951.webp",
+    "title": {
+      "ar": "منتدى التوطين في الرياض يهدف إلى صفقات بقيمة 510 مليار ريال",
+      "en": "Localization Forum in Riyadh targets SR510bn deals"
+    },
+    "topic": "conference",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "افتتح وزير الطاقة والموارد المعدنية النسخة الثانية لمنتدى التوطين في الرياض تحت شعار \"التوطين والتصدير\". يركز الحدث على تعزيز الشراكات والاستثمارات المحلية.",
+      "en": "Energy and Industry Ministers inaugurated the 2nd Localization Forum in Riyadh, focusing on partnerships and SR510 bn deals under the theme “Localization & Export.”"
+    },
+    "priority": "P2"
+  },
+  {
     "id": 280,
     "geo": "riyadh",
     "url": "https://saudigazette.com.sa/article/666619/saudi-arabia/adel-al-jubeir-british-parliamentary-delegation-discuss-bilateral-strategic-ties",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "أعلنت TSNN عن الفائزين بجوائز 2026 التي تكرم أفضل الفعاليات والشركات في قطاع المعارض التجارية.",
       "en": "TSNN announced the 2026 award winners, honoring top events, companies, and professionals in the trade show sector."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 256,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/hong-kong-exhibitions-fall-2026/",
-    "date": "2026-11-17",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/tr-round-up-1-600x400.webp",
-    "title": {
-      "ar": "معارض خريف هونغ كونغ تجذب مشترين عالميين",
-      "en": "Hong Kong Fall Exhibitions Attract Global Buyers"
-    },
-    "topic": "exhibition",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "تقرير عن معارض خريفية في هونغ كونغ في مجالات الإضاءة والتقنية البيئية والبصريات، مع إضافة أجنحة إقليمية وخدمات مطابقة إلكترونية.",
-      "en": "Report on Hong Kong’s fall shows in lighting, environmental tech and optics, highlighting regional pavilions and online matchmaking services."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 255,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/dia-stokes-kelly-tradeshow-event-planning/",
-    "date": "2026-11-17",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/09/dil-1-600x400.webp",
-    "title": {
-      "ar": "ديّا ستوكس كيلي تنظم الفعاليات التجارية",
-      "en": "Dia Stokes Kelly Streamlines Trade Shows"
-    },
-    "topic": "exhibition",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "تصف المقالة روتين مدير الفعاليات في شركة كراوفورد قبل افتتاح صالة المعرض، مع التركيز على التحضير الدقيق للبوث.",
-      "en": "The piece outlines a tradeshow manager’s early‑morning routine to ensure booth readiness before the exhibition floor opens."
     },
     "priority": "P2"
   }
