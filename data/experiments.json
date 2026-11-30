@@ -1,40 +1,18 @@
 [
   {
     "css": null,
-    "slug": "hero-cta-whatsapp-first",
+    "slug": "hero-cta-label",
     "scope": "/",
     "split": 50,
     "status": "running",
     "changes": [
       {
-        "op": "attr",
-        "attr": "href",
-        "value": "https://wa.me/966566369163?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A9%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AC%D9%86%D8%A7%D8%AD",
-        "selector": ".hero-cta"
-      },
-      {
-        "op": "attr",
-        "attr": "target",
-        "value": "_blank",
-        "selector": ".hero-cta"
-      },
-      {
-        "op": "attr",
-        "attr": "data-cta",
-        "value": "hero-cta-wa",
-        "selector": ".hero-cta"
-      },
-      {
         "op": "html",
         "value": {
-          "ar": "راسلنا على واتساب",
-          "en": "Message us on WhatsApp"
+          "ar": "احصل على تصوّر ثلاثي الأبعاد",
+          "en": "Get a 3D concept"
         },
         "selector": ".hero-cta span:first-child"
-      },
-      {
-        "op": "remove",
-        "selector": ".hero-wa"
       }
     ]
   }
