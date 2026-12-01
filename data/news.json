@@ -1,5 +1,23 @@
 [
   {
+    "id": 284,
+    "geo": "riyadh",
+    "url": "https://saudigazette.com.sa/article/666643/saudi-arabia/riyadh-season-draws-over-12-million-visitors-during-autumn-break",
+    "date": "2026-11-30",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/30/2802129.webp",
+    "title": {
+      "ar": "موسم الرياض يجذب أكثر من 1.2 مليون زائر",
+      "en": "Riyadh Season draws 1.2M visitors"
+    },
+    "topic": "event",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "أعلن رئيس الهيئة العامة للترفيه أن موسم الرياض استقبل أكثر من 1.2 مليون زائر خلال عطلة الخريف، مع فتح مناطق جديدة وعروض عائلية.",
+      "en": "GEA Chairman announced Riyadh Season welcomed over 1.2 million visitors during the autumn break, featuring new zones and family shows."
+    },
+    "priority": "P1"
+  },
+  {
     "id": 269,
     "geo": "riyadh",
     "url": "https://saudigazette.com.sa/article/666465/saudi-arabia/indonesia-signs-participation-contract-for-expo-2030-riyadh",
@@ -342,6 +360,24 @@
     "priority": "P1"
   },
   {
+    "id": 285,
+    "geo": "global",
+    "url": "https://www.tsnn.com/event-tech/how-natural-products-expo-west-makes-30-000-products-searchable-for-buyers",
+    "date": "2026-11-30",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/bltdb847dc2776712f5/6b0def0f1580d8973f4d0e02/danica_cullins_thumbnail.png?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "تقنية معرض Natural Products Expo West تسهّل البحث عن 30,000 منتج",
+      "en": "Tech at Natural Products Expo West makes 30k products searchable"
+    },
+    "topic": "technology",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "تستعرض التقنية المستخدمة في المعرض طريقة تمكين المشترين من البحث عن أكثر من 30,000 منتج وتخطيط زيارات أكثر إنتاجية.",
+      "en": "The article discusses technology at Natural Products Expo West that enables buyers to search over 30,000 products and plan more productive visits."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 282,
     "geo": "mena",
     "url": "https://exhibitcitynews.com/ufi-wolfram-diener-president-global-congress-bahrain/",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "تستعرض المقالة التطورات في بنية السفر والفنادق القريبة من القاعات في كندا لعام 2027 لتلبية احتياجات منظمي الاجتماعات.",
       "en": "The article highlights new nonstop routes, nearby hotels, and fresh venues supporting 2027 Canadian meetings."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 258,
-    "geo": "global",
-    "url": "https://www.tsnn.com/trade-shows-conferences/how-pack-expo-international-became-more-accessible-and-productive-for-attendees-this-year",
-    "date": "2026-11-18",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt742271056c60e3e6/6af10010c974043e249c3b86/CB3_2122.JPG?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "معرض Pack Expo International 2026 يركز على سهولة الوصول والإنتاجية",
-      "en": "Pack Expo International 2026 Boosts Accessibility & Productivity"
-    },
-    "topic": "exhibition",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "أبرزت النسخة 2026 من أكبر معرض للتعبئة والتغليف في أمريكا الشمالية أدوات رقمية وجولات اكتشافية لتسهيل مشاركة الشركات الصغيرة والمتوسطة.",
-      "en": "The 2026 edition introduced digital tools and Discovery Tours to enhance attendee experience for SMEs."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 257,
-    "geo": "global",
-    "url": "https://www.tsnn.com/trade-shows-conferences/tsnn-reveals-2026-award-winners-at-industry-celebration-in-milwaukee",
-    "date": "2026-11-17",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt28d6936b33df627c/6afc5bf1dda5819e77cbbd8a/group_with_no_TSNN_awards_backgroun.jpg?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "تكشف TSNN عن الفائزين بجوائز 2026 في احتفال الصناعة في ميلووكي",
-      "en": "TSNN Reveals 2026 Award Winners at Industry Celebration in Milwaukee"
-    },
-    "topic": "industry",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "أعلنت TSNN عن الفائزين بجوائز 2026 التي تكرم أفضل الفعاليات والشركات في قطاع المعارض التجارية.",
-      "en": "TSNN announced the 2026 award winners, honoring top events, companies, and professionals in the trade show sector."
     },
     "priority": "P2"
   }
