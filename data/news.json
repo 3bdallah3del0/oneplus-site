@@ -360,6 +360,24 @@
     "priority": "P1"
   },
   {
+    "id": 291,
+    "geo": "global",
+    "url": "https://www.ufi.org/thailands-exhibition-industry-driving-growth-across-nine-strategic-industries/",
+    "date": "2026-12-02",
+    "image": "https://www.ufi.org/app/uploads/2025/10/DiamondSponsor-1024x512.png",
+    "title": {
+      "ar": "صناعة المعارض في تايلاند تدفع النمو عبر تسع صناعات استراتيجية",
+      "en": "Thailand’s Exhibition Industry Drives Growth Across Nine Sectors"
+    },
+    "topic": "industry",
+    "source": "UFI",
+    "summary": {
+      "ar": "تسعى تايلاند لتطوير قطاع المعارض كقوة محركة للنمو الاقتصادي عبر تسع صناعات استراتيجية، وفقًا لمكتب المعارض الوطني. يقدم رؤى يمكن الاستفادة منها في السعودية.",
+      "en": "Thailand positions its exhibition sector as a strategic growth driver across nine industries, offering insights applicable to Saudi exhibition planners."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 290,
     "geo": "global",
     "url": "https://www.tsnn.com/trade-shows-conferences/inside-supplyside-global-2026",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "بعد جائحة كوفيد‑19، تعيد سان فرانسيسكو جذب المعارض التجارية عبر تحسين البنية التحتية وتقديم حوافز للمنظمين.",
       "en": "Post‑COVID, San Francisco is attracting trade shows again with venue upgrades and organizer incentives."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 260,
-    "geo": "mena",
-    "url": "https://exhibitcitynews.com/ufi-medal-of-honour-2026-recipients/",
-    "date": "2026-11-19",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/UFI-medals-600x400.webp",
-    "title": {
-      "ar": "UFI تُعلن عن ثلاثة فائزين بميدالية الشرف 2026",
-      "en": "UFI Announces Three 2026 Medal of Honour Recipients"
-    },
-    "topic": "industry",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "UFI تكشف عن راي بلوم، رافيندر سيثي، وبول وودارد كحاصلين على ميدالية الشرف 2026 خلال المؤتمر العالمي في البحرين.",
-      "en": "UFI names Ray Bloom, Ravinder Sethi and Paul Woodward as 2026 Medal of Honour winners at its Global Congress in Bahrain."
     },
     "priority": "P2"
   }
