@@ -360,6 +360,24 @@
     "priority": "P1"
   },
   {
+    "id": 290,
+    "geo": "global",
+    "url": "https://www.tsnn.com/trade-shows-conferences/inside-supplyside-global-2026",
+    "date": "2026-12-01",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/bltfd26eaf89741ee0f/6b0f2c05320cc9659cf48a27/Inside_SupplySide_Global_2026.png?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "نظرة داخلية على معرض SupplySide Global 2026",
+      "en": "Inside SupplySide Global 2026"
+    },
+    "topic": "exhibition",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "تستعرض TSNN تفاصيل معرض SupplySide Global 2026، بما في ذلك تنسيقه الموسع ومراحل التعليم الميدانية وربط الموردين بالمصنعين.",
+      "en": "TSNN provides an inside look at SupplySide Global 2026, highlighting its expanded format, on‑floor education stages, and networking between suppliers and manufacturers."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 288,
     "geo": "global",
     "url": "https://exhibitcitynews.com/fairground-space-flexible-layouts-event-revenue/",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "UFI تكشف عن راي بلوم، رافيندر سيثي، وبول وودارد كحاصلين على ميدالية الشرف 2026 خلال المؤتمر العالمي في البحرين.",
       "en": "UFI names Ray Bloom, Ravinder Sethi and Paul Woodward as 2026 Medal of Honour winners at its Global Congress in Bahrain."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 264,
-    "geo": "global",
-    "url": "https://www.ufi.org/zoom-webinar-careers-in-an-evolving-exhibition-industry/",
-    "date": "2026-11-18",
-    "image": "https://www.ufi.org/app/uploads/2026/10/Speakers-NGLalumni-webinar.png",
-    "title": {
-      "ar": "ندوة مسجلة: مهن في صناعة المعارض المتطورة",
-      "en": "Webinar Replay: Careers in an Evolving Exhibition Industry"
-    },
-    "topic": "industry",
-    "source": "UFI",
-    "summary": {
-      "ar": "تستضيف UFI ندوة حول فرص العمل وتطورات مهنة تنظيم المعارض، مع مشاركة قادة الصناعة وخبراء الموارد البشرية. مفيدة للمهتمين بالعمل في قطاع الفعاليات.",
-      "en": "UFI’s webinar discusses career paths and industry trends in the evolving exhibition sector, featuring insights from senior leaders."
     },
     "priority": "P2"
   }
