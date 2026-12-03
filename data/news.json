@@ -360,6 +360,24 @@
     "priority": "P1"
   },
   {
+    "id": 292,
+    "geo": "global",
+    "url": "https://www.tsnn.com/trade-shows-conferences/inside-conexpo-con-agg-with-aem-svp-of-exhibitions-marketing-nicole-hallada",
+    "date": "2026-12-02",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/bltccb7fe30bdf5a630/6b103958db94241274704060/nicole_hallada_trade_show_talk_dec_main_image.png?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "مقابلة داخل معرض CONEXPO‑CON/AGG مع نيكول هالادا",
+      "en": "Inside CONEXPO‑CON/AGG with Nicole Hallada"
+    },
+    "topic": "exhibition",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "بودكاست Trade Show Talk يناقش استراتيجيات تنظيم معرض CONEXPO‑CON/AGG لعام 2026 مع نيكول هالادا، نائبة رئيس المعارض والتسويق في AEM.",
+      "en": "Trade Show Talk podcast explores the strategy behind producing the 2026 CONEXPO‑CON/AGG exhibition with AEM’s Nicole Hallada."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 291,
     "geo": "global",
     "url": "https://www.ufi.org/thailands-exhibition-industry-driving-growth-across-nine-strategic-industries/",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "تحليل لتداعيات إغلاق قاعة إكسبو في مؤتمر مايكروسوفت إغنيت نتيجة تسرب معلومات، مع التركيز على بنود العقود والمسؤوليات المالية للمنظمين.",
       "en": "An analysis of the day-long closure of Microsoft Ignite’s expo floor due to a data leak, highlighting contract clauses and financial responsibilities for organizers."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 261,
-    "geo": "global",
-    "url": "https://www.tsnn.com/venues-destinations/san-francisco-is-back-on-the-map-as-a-thriving-trade-show-destination",
-    "date": "2026-11-19",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt8559de00aeb2ba0a/6afef17bc40ff086ccf2e38f/Battery_Bluff2_Patrick_Tregenza.jpg?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "سان فرانسيسكو تستعيد مكانتها كوجهة للمعارض التجارية",
-      "en": "San Francisco Revives as Trade Show Destination"
-    },
-    "topic": "venue",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "بعد جائحة كوفيد‑19، تعيد سان فرانسيسكو جذب المعارض التجارية عبر تحسين البنية التحتية وتقديم حوافز للمنظمين.",
-      "en": "Post‑COVID, San Francisco is attracting trade shows again with venue upgrades and organizer incentives."
     },
     "priority": "P2"
   }
