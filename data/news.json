@@ -306,6 +306,24 @@
     "priority": "P1"
   },
   {
+    "id": 295,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/kuala-lumpur-convention-center-kwok-wai-kay/",
+    "date": "2026-12-04",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/Kwok-Wai-Kay-400x400.webp",
+    "title": {
+      "ar": "تعيين مدير عمليات لمركز كوالالمبور للمؤتمرات",
+      "en": "New Ops Director for Kuala Lumpur Convention Center"
+    },
+    "topic": "venue",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "تم تعيين كوك واي كاي مديراً للعمليات في مركز كوالالمبور للمؤتمرات، بخبرة تزيد عن عشرين عاماً في الفعاليات.",
+      "en": "Kwok Wai Kay appointed Director of Operations at Kuala Lumpur Convention Center, bringing over 20 years of events experience."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 293,
     "geo": "global",
     "url": "https://exhibitcitynews.com/better-stands-iaee-expo-expo/",
@@ -320,6 +338,24 @@
     "summary": {
       "ar": "تعاون Better Stands مع IAEE لتقييم إمكانية إعادة استخدام الأجنحة في معرض Expo! Expo! لتقليل النفايات وتعزيز الاستدامة.",
       "en": "Better Stands partners with IAEE to evaluate exhibit reusability at the IAEE Expo, aiming to reduce waste and boost sustainability."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 296,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/kentucky-venues-sales-appointments/",
+    "date": "2026-12-02",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/Laura-Whitehead-400x400.webp",
+    "title": {
+      "ar": "تعيينات قيادية في مركز كينتاكي الدولي للمؤتمرات",
+      "en": "Leadership Appointments at Kentucky International Convention Center"
+    },
+    "topic": "venue",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "كيتاكي فينيوز تعين لورا وايت هيد مديراً تنفيذياً للمبيعات ودانيال فوريرو مدير مبيعات في مركز كينتاكي الدولي للمؤتمرات.",
+      "en": "Kentucky Venues names Laura Whitehead as Executive Director of Sales and Daniel Forero as Sales Director at the Kentucky International Convention Center."
     },
     "priority": "P2"
   },
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "تحليل لتداعيات إغلاق قاعة إكسبو في مؤتمر مايكروسوفت إغنيت نتيجة تسرب معلومات، مع التركيز على بنود العقود والمسؤوليات المالية للمنظمين.",
       "en": "An analysis of the day-long closure of Microsoft Ignite’s expo floor due to a data leak, highlighting contract clauses and financial responsibilities for organizers."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 261,
-    "geo": "global",
-    "url": "https://www.tsnn.com/venues-destinations/san-francisco-is-back-on-the-map-as-a-thriving-trade-show-destination",
-    "date": "2026-11-19",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt8559de00aeb2ba0a/6afef17bc40ff086ccf2e38f/Battery_Bluff2_Patrick_Tregenza.jpg?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "سان فرانسيسكو تستعيد مكانتها كوجهة للمعارض التجارية",
-      "en": "San Francisco Revives as Trade Show Destination"
-    },
-    "topic": "venue",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "بعد جائحة كوفيد‑19، تعيد سان فرانسيسكو جذب المعارض التجارية عبر تحسين البنية التحتية وتقديم حوافز للمنظمين.",
-      "en": "Post‑COVID, San Francisco is attracting trade shows again with venue upgrades and organizer incentives."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 260,
-    "geo": "mena",
-    "url": "https://exhibitcitynews.com/ufi-medal-of-honour-2026-recipients/",
-    "date": "2026-11-19",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/UFI-medals-600x400.webp",
-    "title": {
-      "ar": "UFI تُعلن عن ثلاثة فائزين بميدالية الشرف 2026",
-      "en": "UFI Announces Three 2026 Medal of Honour Recipients"
-    },
-    "topic": "industry",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "UFI تكشف عن راي بلوم، رافيندر سيثي، وبول وودارد كحاصلين على ميدالية الشرف 2026 خلال المؤتمر العالمي في البحرين.",
-      "en": "UFI names Ray Bloom, Ravinder Sethi and Paul Woodward as 2026 Medal of Honour winners at its Global Congress in Bahrain."
     },
     "priority": "P2"
   }
