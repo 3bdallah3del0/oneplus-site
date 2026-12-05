@@ -288,22 +288,22 @@
     "priority": "P1"
   },
   {
-    "id": 172,
-    "geo": "riyadh",
-    "url": "https://saudigazette.com.sa/article/665590/saudi-arabia/agriculture-minister-launches-farmer-training-drive-to-improve-agricultural-practices",
-    "date": "2026-10-20",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/10/20/2782789.webp",
+    "id": 298,
+    "geo": "global",
+    "url": "https://www.tsnn.com/people-career-development/mcnamara-named-gm-of-fort-worth-convention-center-will-lead-606m-expansion-phase",
+    "date": "2026-12-04",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt924484c7add4cde3/6b132adb4fbe687001dfae12/AllisonMcNamaraArticle-1.jpg?width=720&amp;quality=80&amp;disable=upscale",
     "title": {
-      "ar": "إطلاق برنامج تدريب المزارعين في معرض الزراعة السعودي 2026",
-      "en": "Agriculture Minister launches farmer training at Saudi Agriculture 2026 Expo"
+      "ar": "ماكنارا مدير عام مركز فورت وورث للمؤتمرات وتوسيع 606 مليون دولار",
+      "en": "McNamara Named GM of Fort Worth Convention Center, $606M Expansion"
     },
-    "topic": "exhibition",
-    "source": "Saudi Gazette — Saudi Arabia",
+    "topic": "venue",
+    "source": "TSNN — Trade Show News",
     "summary": {
-      "ar": "أطلق وزير البيئة والزراعة برنامج تدريب للمزارعين خلال اليوم الأول من معرض الزراعة السعودي 2026 في الرياض. يهدف إلى تحسين الممارسات الزراعية.",
-      "en": "The Agriculture Minister launched a farmer training program on the opening day of the Saudi Agriculture 2026 Exhibition in Riyadh, aiming to improve agricultural practices."
+      "ar": "ماكنارا ينتقل لإدارة مركز فورت وورث للمؤتمرات في تكساس، يقود مرحلة التوسعة بقيمة 606 مليون دولار. المشروع يهدف لتحديث المرافق وجذب فعاليات أكبر.",
+      "en": "McNamara takes over as GM of Fort Worth Convention Center, leading a $606 M expansion phase. The project aims to modernize facilities and attract larger events."
     },
-    "priority": "P1"
+    "priority": "P2"
   },
   {
     "id": 295,
