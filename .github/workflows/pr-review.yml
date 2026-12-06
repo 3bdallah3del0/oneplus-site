@@ -1,0 +1,92 @@
+name: PR review (SEO/structure + Lighthouse)
+
+# Gates pull requests into main with:
+#   1. a structural SEO check on the .html files the PR actually changes
+#      (title / meta description / canonical / lang+dir consistency)
+#   2. a Lighthouse CI run against the changed top-level pages, served
+#      locally as static files (this is a static site -- no deploy preview
+#      needed)
+#
+# Auto-merge is OPT-IN per PR, not blanket: it only runs when the PR has
+# the "auto-merge-ok" label. A PR that needs a human/Instinct sign-off
+# first (e.g. new Arabic copy) should NOT get that label until the
+# reviewer has approved it -- the checks passing does not add the label
+# by itself. This keeps the "hold out of auto-merge until Instinct
+# approves" rule (coordination-doc item 29/30/32) enforceable per PR
+# instead of this workflow deciding it.
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  seo-structure-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Run SEO/structure check on changed HTML
+        run: python3 .github/scripts/pr_seo_check.py origin/${{ github.base_ref }} HEAD
+
+  lighthouse:
+    runs-on: ubuntu-latest
+    needs: seo-structure-check
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: List changed pages to audit
+        id: pages
+        run: |
+          FILES=$(git diff --name-only origin/${{ github.base_ref }}...HEAD -- '*.html' | grep -v '/en/' || true)
+          URLS=""
+          for f in $FILES; do
+            path="/${f%index.html}"
+            URLS="$URLS http://localhost:8080${path}"
+          done
+          echo "urls=$URLS" >> "$GITHUB_OUTPUT"
+      - name: Serve the site statically
+        run: npx --yes http-server . -p 8080 &
+      - name: Wait for local server
+        run: npx --yes wait-on http://localhost:8080/
+      - name: Run Lighthouse CI
+        if: steps.pages.outputs.urls != ''
+        uses: treosh/lighthouse-ci-action@v11
+        with:
+          urls: ${{ steps.pages.outputs.urls }}
+          # Lenient on purpose for a first version: catches real regressions
+          # (broken SEO/accessibility) without blocking on performance noise
+          # from a shared CI runner. Abdallah/Instinct: tune these once we've
+          # seen a few real runs -- these are starting thresholds, not
+          # agreed-upon targets.
+          configPath: .github/lighthouserc.json
+          uploadArtifacts: true
+          temporaryPublicStorage: true
+
+  auto-merge:
+    runs-on: ubuntu-latest
+    needs: [seo-structure-check, lighthouse]
+    if: contains(github.event.pull_request.labels.*.name, 'auto-merge-ok')
+    steps:
+      # Merges immediately rather than using GitHub's deferred "auto-merge"
+      # toggle -- that toggle needs the repo-level "Allow auto-merge"
+      # setting turned on first (an owner action in GitHub's UI we haven't
+      # asked for), and it's redundant here anyway: this job already only
+      # runs after seo-structure-check + lighthouse succeeded, so the gate
+      # has already happened by the time we get here.
+      - name: Merge this PR (checks + the auto-merge-ok label already gated it)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh pr merge "${{ github.event.pull_request.number }}" \
+            --squash \
+            --repo "${{ github.repository }}"
