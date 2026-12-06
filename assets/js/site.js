@@ -687,7 +687,7 @@ async function submitForm(e){
           '<button class="chat-attach" type="button" aria-label="Attach image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg></button>' +
           '<input type="file" class="chat-file-input" accept="image/jpeg,image/png,image/webp,image/gif" hidden />' +
           '<textarea class="chat-input" rows="1" maxlength="1000"></textarea>' +
-          '<input type="text" class="chat-honeypot" name="website" tabindex="-1" autocomplete="off" />' +
+          '<input type="text" class="chat-honeypot" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />' +
           '<button class="chat-send" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2 15 22l-4-9-9-4 20-7z"/></svg></button>' +
         '</div>' +
         '<a class="chat-wa" href="https://wa.me/966566369163" target="_blank" rel="noopener"><span class="wa-label"></span> <bdi class="ltr-num">+966 566 369 163</bdi></a>' +
