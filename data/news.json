@@ -288,6 +288,60 @@
     "priority": "P1"
   },
   {
+    "id": 301,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/vinyl-recycling-pilot-new-orleans-convention-center/",
+    "date": "2026-12-07",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/sus-2-600x400.webp",
+    "title": {
+      "ar": "نيو أورلينز تطلق تجربة إعادة تدوير الفينيل",
+      "en": "New Orleans Vinyl Recycling Pilot"
+    },
+    "topic": "technology",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "مركز مؤتمرات نيو أورلينز يبدأ برنامج تجميع وإعادة تدوير مواد الفينيل المستخدمة في الفعاليات.",
+      "en": "New Orleans Convention Center starts a pilot program to collect and recycle vinyl signage from events."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 300,
+    "geo": "global",
+    "url": "https://www.ufi.org/5-trends-to-watch-in-2027/",
+    "date": "2026-12-07",
+    "image": "https://www.ufi.org/app/uploads/2026/11/5-Trends-to-watch-in-2027_AI-scaled.png",
+    "title": {
+      "ar": "5 اتجاهات للمعارض في 2027",
+      "en": "5 Trends to Watch in 2027"
+    },
+    "topic": "industry",
+    "source": "UFI",
+    "summary": {
+      "ar": "تقرير من UFI يحدد أهم الاتجاهات التي ستشكل صناعة المعارض بحلول 2027.",
+      "en": "UFI report outlines key trends shaping the exhibition industry by 2027."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 302,
+    "geo": "global",
+    "url": "https://www.tsnn.com/event-planning/5-trends-shaping-the-exhibitions-industry-in-2027",
+    "date": "2026-12-05",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt2400bb5de5c63e4c/6b141adbe8938d6919a13ea9/shutterstock_2027_trends.jpg?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "5 اتجاهات تشكل صناعة المعارض 2027",
+      "en": "5 Trends Shaping Exhibitions 2027"
+    },
+    "topic": "industry",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "مقال من TSNN يستعرض القوى الدافعة لتطور قطاع المعارض وكيفية استجابة الشركات لها.",
+      "en": "TSNN article reviews driving forces behind exhibition sector evolution and how companies are responding."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 298,
     "geo": "global",
     "url": "https://www.tsnn.com/people-career-development/mcnamara-named-gm-of-fort-worth-convention-center-will-lead-606m-expansion-phase",
@@ -662,60 +716,6 @@
     "summary": {
       "ar": "يضيف مركز دبي التجاري العالمي مساحة معرضية جديدة ويخطط لإنشاء مرافق مؤتمرات ضمن مشروع توسعة مركز دبي للمعارض.",
       "en": "DWTC is adding exhibition space and planning new conference facilities as part of its expansion project."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 279,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666447/saudi-arabia/saudi-arabias-digital-transformation-tops-90-delivers-sr26-billion-in-annual-savings",
-    "date": "2026-11-22",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/22/2798278.webp",
-    "title": {
-      "ar": "التحول الرقمي السعودي يتجاوز 90% ويوفر 26 مليار ريال سنوياً",
-      "en": "Saudi Digital Transformation Exceeds 90%, Saves SR26B Annually"
-    },
-    "topic": "technology",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "التحول الرقمي يحقق وفورات مالية كبيرة، ما قد يؤثر على تقنيات تنظيم الفعاليات وإدارتها.",
-      "en": "Digital transformation delivers over SR26 billion in annual savings, impacting event tech and management."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 268,
-    "geo": "global",
-    "url": "https://www.smartmeetings.com/event/185862/expo-expo-brews-up-future-strategies-in-milwaukee",
-    "date": "2026-11-20",
-    "image": "http://www.smartmeetings.com/wp-content/uploads/2026/11/expo-expo-attendees.jpg",
-    "title": {
-      "ar": "معرض Expo! Expo! في ميلووكي يطرح استراتيجيات مستقبلية",
-      "en": "Expo! Expo! Brews Up Future Strategies in Milwaukee"
-    },
-    "topic": "exhibition",
-    "source": "Smart Meetings",
-    "summary": {
-      "ar": "نُظم معرض Expo! Expo! في ميلووكي تحت شعار “Brew Something Better” وشمل أكثر من 60 جلسة تعليمية ومساحة عرض 33,200 قدم مربع. ركّز الحدث على الابتكار في قطاع المشروبات وربط الصناعة بالشبكات المهنية.",
-      "en": "Expo! Expo! took place in Milwaukee with the theme “Brew Something Better,” offering 60+ educational sessions and 33,200 sq ft of exhibition space, focusing on innovation in the beverage sector."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 267,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/hong-kong-wine-fair-2026-trade-buyers/",
-    "date": "2026-11-20",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/1-hk-600x400.webp",
-    "title": {
-      "ar": "معرض هونغ كونغ للنبيذ والمشروبات الروحية",
-      "en": "Hong Kong Wine & Spirits Fair"
-    },
-    "topic": "exhibition",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "اجتذب المعرض الدولي في هونغ كونغ أكثر من 8,200 مشتري تجاري من 66 دولة خلال ثلاثة أيام.",
-      "en": "The 18th Hong Kong Wine & Spirits Fair attracted over 8,200 trade buyers from 66 countries in a three‑day run."
     },
     "priority": "P2"
   }
