@@ -288,6 +288,42 @@
     "priority": "P1"
   },
   {
+    "id": 306,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/pri-show-2026-nascar-steve-odonnell/",
+    "date": "2026-12-08",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/23-pri-001377-600x400.webp",
+    "title": {
+      "ar": "معرض PRI 2026 للسباقات الأداء",
+      "en": "PRI Show 2026"
+    },
+    "topic": "exhibition",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "يستضيف إنديانابوليس معرض PRI مع أكثر من 1,000 عارض، يعرض أحدث تقنيات السباقات والابتكارات. فرصة لتبادل الخبرات.",
+      "en": "The PRI Show in Indianapolis will host over 1,000 exhibitors, showcasing the latest racing technologies and innovations. A networking opportunity for the industry."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 305,
+    "geo": "global",
+    "url": "https://www.ufi.org/letter-from-the-ufi-president-december-2026/",
+    "date": "2026-12-08",
+    "image": "https://www.ufi.org/app/uploads/2026/12/Day-3_11-UFI-Presidency-Handover-and-Next-Host-Announcement_JAR06491.jpg_1200x800.jpg",
+    "title": {
+      "ar": "رسالة رئيس UFI لشهر ديسمبر 2026",
+      "en": "UFI President’s Letter – Dec 2026"
+    },
+    "topic": "industry",
+    "source": "UFI",
+    "summary": {
+      "ar": "الرئيس يسلّط الضوء على اتجاهات المعارض العالمية وتحديات الصناعة. مرجع استراتيجي لمنظّمي الفعاليات.",
+      "en": "The UFI president highlights global exhibition trends and industry challenges. A strategic reference for event organizers."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 304,
     "geo": "global",
     "url": "https://www.tsnn.com/venues-destinations/december-venue-news-big-budget-builds-shape-the-future-of-event-spaces",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "مركز مؤتمرات كيبك يحصل على مؤتمر باركنسون العالمي 2029 بفضل مساحاته المرنة والتزامه بالاندماج.",
       "en": "Québec City Convention Centre secures the 2029 World Parkinson Congress thanks to flexible spaces and an inclusive approach."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 275,
-    "geo": "global",
-    "url": "https://www.tsnn.com/exhibitors/trade-show-booth-design-stand-out-stretch-your-budget",
-    "date": "2026-11-24",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt8b3896b3a2da5485/6b0466a5360968db57f20af6/VDA_thumbnail.png?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "تصميم أجنحة المعارض: تميز ووفّر",
-      "en": "Trade Show Booth Design: Stand Out & Save"
-    },
-    "topic": "technology",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "هاثري مونيل تناقش التصميم التجريبي للأجنحة وتقنيات خفض التكاليف للمعارض، ما يساعد الشركات على تحسين حضورها.",
-      "en": "Heather Munnell discusses experiential booth design and cost‑saving tactics for trade shows, helping companies enhance their exhibition presence."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 274,
-    "geo": "global",
-    "url": "https://www.tsnn.com/trade-shows-conferences/is-the-global-exhibition-industry-on-a-regionalizing-path-",
-    "date": "2026-11-24",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt34e285c19ef17f20/6b0595c96c7c309761abcae0/global_congress_signage.JPG?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "هل تتجه صناعة المعارض العالمية نحو الإقليمية؟",
-      "en": "Is Global Exhibition Industry Regionalizing?"
-    },
-    "topic": "industry",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "تناقش المقالة اتجاه الصناعة للتركيز الإقليمي بعد مؤتمر UFI في البحرين. يسلط الضوء على فرص وتحديات السوق الإقليمي.",
-      "en": "The article examines whether the exhibition sector is shifting toward a regional focus after the UFI Global Congress in Bahrain, highlighting opportunities and challenges for the MENA market."
     },
     "priority": "P2"
   }
