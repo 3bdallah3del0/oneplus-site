@@ -288,6 +288,42 @@
     "priority": "P1"
   },
   {
+    "id": 304,
+    "geo": "global",
+    "url": "https://www.tsnn.com/venues-destinations/december-venue-news-big-budget-builds-shape-the-future-of-event-spaces",
+    "date": "2026-12-07",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt1b72fc09ef3b2f53/6b0ef3f39d2b2e9a3556e383/TDC-261005-Mallory-535.jpg?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "أخبار أماكن الفعاليات: مباني بميزانيات ضخمة",
+      "en": "Venue News: Big‑Budget Builds"
+    },
+    "topic": "venue",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "تستعرض المقالة مشاريع مساحات تجريبية صناعية في نيويورك ومركز مؤتمرات مقترح في نيوجيرسي، تُظهر اتجاهات تصميم أجنحة المعارض.",
+      "en": "The article highlights high‑budget venue projects—from an industrial‑chic space in NYC to a proposed mega‑convention center in New Jersey—shaping future exhibition design."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 303,
+    "geo": "global",
+    "url": "https://saudigazette.com.sa/article/666787/saudi-arabia/fii-priority-miami-2027-set-to-discuss-shifts-in-global-economic-power",
+    "date": "2026-12-07",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805534.webp",
+    "title": {
+      "ar": "FII PRIORITY ميامي 2027",
+      "en": "FII PRIORITY Miami 2027"
+    },
+    "topic": "conference",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "أعلنت معهد FII عن النسخة الخامسة من قمة FII PRIORITY في ميامي، تجمع مستثمرين وصانعي سياسات عالميين.",
+      "en": "The Future Investment Initiative announced its fifth PRIORITY summit in Miami (Mar‑Apr 2027), gathering global investors, policymakers and executives."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 301,
     "geo": "global",
     "url": "https://exhibitcitynews.com/vinyl-recycling-pilot-new-orleans-convention-center/",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "تناقش المقالة اتجاه الصناعة للتركيز الإقليمي بعد مؤتمر UFI في البحرين. يسلط الضوء على فرص وتحديات السوق الإقليمي.",
       "en": "The article examines whether the exhibition sector is shifting toward a regional focus after the UFI Global Congress in Bahrain, highlighting opportunities and challenges for the MENA market."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 273,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/exhibitus-acquires-gielissen-us-operations/",
-    "date": "2026-11-23",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/exhibitus-acquires-gielissen-us-operations-600x400.webp",
-    "title": {
-      "ar": "اكتساب Exhibitus لعمليات Gielissen في الولايات المتحدة",
-      "en": "Exhibitus Acquires Gielissen US Operations"
-    },
-    "topic": "industry",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "أعلنت شركة Exhibitus، Inc. عن استحواذها على عمليات شركة Gielissen الأمريكية، خطوة تعزز حضورها في سوق المعارض والفعاليات.",
-      "en": "Exhibitus, Inc. announced the acquisition of Gielissen’s U.S. operations, strengthening its position in the exhibition and event market."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 270,
-    "geo": "mena",
-    "url": "https://exhibitcitynews.com/dubai-exhibition-centre-expansion-conference-facilities/",
-    "date": "2026-11-23",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/5hp082wd1ka1pwnpn-534x400.jpg",
-    "title": {
-      "ar": "دبي توسّع سعة المعارض وتخطط لمرافق مؤتمرات جديدة",
-      "en": "Dubai expands exhibition capacity and plans new conference facilities"
-    },
-    "topic": "venue",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "يضيف مركز دبي التجاري العالمي مساحة معرضية جديدة ويخطط لإنشاء مرافق مؤتمرات ضمن مشروع توسعة مركز دبي للمعارض.",
-      "en": "DWTC is adding exhibition space and planning new conference facilities as part of its expansion project."
     },
     "priority": "P2"
   }
