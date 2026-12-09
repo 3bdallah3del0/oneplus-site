@@ -1,5 +1,18 @@
 [
   {
+    "slug": "booth-color-psychology-guide",
+    "title": {
+      "ar": "كيف تؤثر الألوان على زوار جناح المعرض؟",
+      "en": "How Do Exhibition Stand Colors Shape Visitor Perceptions?"
+    },
+    "meta_description": {
+      "ar": "تعرف على تأثير ألوان جناح المعرض في انتباه الزوار وانطباعهم الأول، وكيف تختارها وفق هويتك والإضاءة، مع أسئلة شائعة تساعدك قبل التنفيذ.",
+      "en": "See how exhibition stand colors shape visitor attention and first impressions, how to choose them by brand and lighting, and answers to key planning questions."
+    },
+    "has_en": true,
+    "published_at": "2026-12-09T17:02:22.193Z"
+  },
+  {
     "slug": "booth-av-equipment-guide",
     "title": {
       "ar": "ما المعدات السمعية والبصرية التي يحتاجها جناحك؟",
