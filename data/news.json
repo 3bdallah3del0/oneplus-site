@@ -288,6 +288,42 @@
     "priority": "P1"
   },
   {
+    "id": 310,
+    "geo": "global",
+    "url": "https://www.tsnn.com/trade-shows-conferences/iaapa-expo-2026-earns-title-of-largest-in-association-s-history",
+    "date": "2026-12-09",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt2cbdb4826ac60fe2/6b15ddce9c3dedbaed197cd9/IAAPA_Expo_2026_Exhibitors_1_(1).jpg?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "معرض IAAPA 2026 يصبح الأكبر في تاريخ الجمعية",
+      "en": "IAAPA Expo 2026 Becomes Largest Ever"
+    },
+    "topic": "exhibition",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "امتد المعرض إلى مبنيين في مركز أورانج كاونتي للمؤتمرات، مساحته 634,000 قدم مربع من مساحة العرض.",
+      "en": "The expo expanded to two buildings at OCCC, covering 634,000 sq ft of exhibit space."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 309,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/hyatt-regency-orlando-renovation-event-spaces/",
+    "date": "2026-12-09",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/o-hyatt-1-600x400.webp",
+    "title": {
+      "ar": "فندق حياة ريجنسي أورلاندو يضيف مساحات فعاليات جديدة",
+      "en": "Hyatt Regency Orlando Adds New Event Spaces"
+    },
+    "topic": "venue",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "يضيف الفندق مساحة خارجية تستوعب 1400 ضيف وشاشة LED بعرض 75 قدم ضمن تجديد بقيمة 72 مليون دولار.",
+      "en": "The hotel adds an outdoor lawn for up to 1,400 guests and a 75‑ft LED screen in a $72 M renovation."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 308,
     "geo": "global",
     "url": "https://www.tsnn.com/trade-shows-conferences/why-supplyside-global-added-a-third-expo-day-with-informa-s-jeff-d-entremont",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "افتتح وزير الطاقة والموارد المعدنية النسخة الثانية لمنتدى التوطين في الرياض تحت شعار \"التوطين والتصدير\". يركز الحدث على تعزيز الشراكات والاستثمارات المحلية.",
       "en": "Energy and Industry Ministers inaugurated the 2nd Localization Forum in Riyadh, focusing on partnerships and SR510 bn deals under the theme “Localization & Export.”"
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 280,
-    "geo": "riyadh",
-    "url": "https://saudigazette.com.sa/article/666619/saudi-arabia/adel-al-jubeir-british-parliamentary-delegation-discuss-bilateral-strategic-ties",
-    "date": "2026-11-29",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/30/2801746.webp",
-    "title": {
-      "ar": "لقاء وزير الخارجية مع وفد برلماني بريطاني حول إكسبو 2030",
-      "en": "Saudi Foreign Minister Meets UK Parliamentary Delegation on Expo 2030"
-    },
-    "topic": "exhibition",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "استقبل عادل الجبير وفدًا من البرلمان البريطاني في الرياض لمناقشة العلاقات الاستراتيجية ومراجعة مشروع إكسبو 2030.",
-      "en": "Adel Al‑Jubeir hosted a UK parliamentary delegation in Riyadh to discuss strategic ties and review Expo 2030 plans."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 278,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666525/saudi-arabia/saudi-arabia-identifies-1-trillion-in-infrastructure-investment-opportunities-over-next-decade",
-    "date": "2026-11-25",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/25/2799635.webp",
-    "title": {
-      "ar": "السعودية تحدد فرص استثمارية بنية تحتية بقيمة تريليون دولار",
-      "en": "Saudi Arabia Identifies $1 Trillion Infrastructure Investment Opportunities"
-    },
-    "topic": "industry",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "وزارة الاقتصاد تخطط لاستثمارات بنية تحتية تصل إلى تريليون دولار خلال العقد القادم، ما قد يفتح فرصاً لتطوير أجنحة ومعارض جديدة.",
-      "en": "The Ministry outlines up to $1 trillion in infrastructure projects over the next decade, potentially enabling new exhibition venues."
     },
     "priority": "P2"
   }
