@@ -288,6 +288,42 @@
     "priority": "P1"
   },
   {
+    "id": 308,
+    "geo": "global",
+    "url": "https://www.tsnn.com/trade-shows-conferences/why-supplyside-global-added-a-third-expo-day-with-informa-s-jeff-d-entremont",
+    "date": "2026-12-08",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/bltf8a9ad6dd0efb24d/6b1849c6ac89dc64fca2cce2/jeff_thumbnail_final.png?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "إضافة يوم ثالث لمعرض SupplySide Global في لاس فيغاس",
+      "en": "SupplySide Global Adds Third Expo Day"
+    },
+    "topic": "exhibition",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "أعلن جيف دي‑إنترمونت من Informa Markets عن إضافة يوم ثالث إلى معرض SupplySide Global في لاس فيغاس لتوسيع الفعاليات.",
+      "en": "Informa Markets’ Jeff D’Entremont announced a third day for the SupplySide Global expo in Las Vegas, expanding the event."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 307,
+    "geo": "saudi",
+    "url": "https://saudigazette.com.sa/article/666822/saudi-arabia/fii-institute-to-spotlight-50-emerging-leaders-through-rising-stars-program",
+    "date": "2026-12-08",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806429.webp",
+    "title": {
+      "ar": "مؤسسة فاي المستقبل تُطلق برنامج النجوم الصاعدة",
+      "en": "FII Institute Launches Rising Stars Program"
+    },
+    "topic": "conference",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "أطلقت مؤسسة Future Investment Initiative برنامجًا يختار 50 قائدًا ناشئًا عالميًا للمشاركة في نقاشات الاستثمار والتقنية.",
+      "en": "The FII Institute launched the Rising Stars program to select 50 emerging global leaders for investment and technology dialogues."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 306,
     "geo": "global",
     "url": "https://exhibitcitynews.com/pri-show-2026-nascar-steve-odonnell/",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "وزارة الاقتصاد تخطط لاستثمارات بنية تحتية تصل إلى تريليون دولار خلال العقد القادم، ما قد يفتح فرصاً لتطوير أجنحة ومعارض جديدة.",
       "en": "The Ministry outlines up to $1 trillion in infrastructure projects over the next decade, potentially enabling new exhibition venues."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 277,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666526/saudi-arabia/saudi-arabia-targets-sr550-billion-in-tourist-spending-200000-additional-hotel-rooms-by-2030",
-    "date": "2026-11-25",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/25/2799645.webp",
-    "title": {
-      "ar": "السعودية تستهدف إنفاقاً سياحياً 550 مليار ريال و200,000 غرفة فندقية بحلول 2030",
-      "en": "Saudi Targets SR550B Tourist Spending & 200k New Hotel Rooms by 2030"
-    },
-    "topic": "event",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "وزارة السياحة تسعى لرفع الإنفاق السياحي إلى 550 مليار ريال وإضافة 200,000 غرفة فندقية، ما يعزز طلب الفعاليات والمؤتمرات.",
-      "en": "Tourism Ministry aims for SR550 billion spend and 200 k new hotel rooms, boosting demand for events and conferences."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 276,
-    "geo": "global",
-    "url": "https://www.pcma.org/bringing-global-community-together-quebec-city/",
-    "date": "2026-11-25",
-    "image": "https://www.pcma.org/wp-content/uploads/2026/11/case-study-nov-150x150.jpeg",
-    "title": {
-      "ar": "PCMA يجمع المجتمع العالمي في مدينة كيبك",
-      "en": "Bringing a Global Community Together in Québec City"
-    },
-    "topic": "conference",
-    "source": "PCMA (MICE industry)",
-    "summary": {
-      "ar": "مركز مؤتمرات كيبك يحصل على مؤتمر باركنسون العالمي 2029 بفضل مساحاته المرنة والتزامه بالاندماج.",
-      "en": "Québec City Convention Centre secures the 2029 World Parkinson Congress thanks to flexible spaces and an inclusive approach."
     },
     "priority": "P2"
   }
