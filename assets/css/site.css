@@ -65,7 +65,7 @@ body::after{
 }
 .nav-logo{ font-family:var(--font-display); font-weight:700; font-size:19px; letter-spacing:-0.03em; color:#fff; text-decoration:none; display:flex; align-items:center; flex-shrink:0; }
 .nav-logo span{ color:var(--cyan); }
-.nav-logo-img{ height:22px; width:auto; display:block; isolation:isolate; filter:drop-shadow(0 1px 3px rgba(0,0,0,.45)); }
+.nav-logo-img{ height:17.5px; width:auto; display:block; isolation:isolate; filter:drop-shadow(0 1px 3px rgba(0,0,0,.45)); }
 /* .nav-links carried its layout in an inline style="display:flex" on every page, which
    beat the max-width:720px `display:none` rule -> the links never collapsed on mobile and
    shoved the hamburger + logo off-screen. Rule lives here now; inline styles removed. */
@@ -362,7 +362,7 @@ body::after{
 .footer-col{ display:flex; flex-direction:column; gap:12px; }
 .footer-col a, .footer-col span{ font-size:14px; color:var(--paper-dim); text-decoration:none; transition:color .3s; width:fit-content; }
 .footer-col a:hover{ color:var(--cyan); }
-.footer-big-img{ display:block; width:clamp(140px,30vw,300px); height:auto; margin:clamp(24px,4vw,40px) 0; opacity:0.85; user-select:none; }
+.footer-big-img{ display:block; width:clamp(130px,28vw,280px); height:auto; margin:clamp(24px,4vw,40px) 0; opacity:0.85; user-select:none; }
 .footer-bar{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px 24px; padding-top:24px; border-top:1px solid var(--line); font-family:var(--font-mono); font-size:11px; letter-spacing:0.02em; color:var(--paper-faint); }
 
 /* ---------- PROJECT PAGE (/work/{slug}/) ---------- */
