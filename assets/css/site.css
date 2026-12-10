@@ -596,3 +596,6 @@ body::after{
 .news-card-meta{ font-family:var(--font-mono); font-size:11px; color:var(--paper-faint); display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:4px; }
 .news-card-more{ color:var(--cyan); white-space:nowrap; }
 :root[dir="rtl"] .news-card-meta{ flex-direction:row-reverse; }
+
+/* article pages: language switch is an anchor inside the nav, styled like the homepage pill */
+a.lang-btn{ text-decoration:none; display:inline-flex; align-items:center; line-height:1; letter-spacing:.04em; }
