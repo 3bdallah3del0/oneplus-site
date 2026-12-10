@@ -288,6 +288,24 @@
     "priority": "P1"
   },
   {
+    "id": 311,
+    "geo": "global",
+    "url": "https://www.tsnn.com/exhibitors/from-leads-to-launches-how-exhibitors-and-attendees-found-value-at-supplyside-global-2026",
+    "date": "2026-12-09",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt7863ceabd0593714/6b0f2bd73cf5305ca03d3079/supplyside_2026_show_floor.jpg?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "قيمة المشاركة في معرض SupplySide Global 2026",
+      "en": "Value at SupplySide Global 2026"
+    },
+    "topic": "exhibition",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "يكشف عارضون وشركات عن كيفية تحويل الروابط إلى فرص عمل خلال معرض SupplySide Global 2026، مع أكثر من 110 تسجيل من عارض أول ومشاركة أجنحة مشتركة بين خمس شركات.",
+      "en": "Exhibitors share how they turned leads into business at SupplySide Global 2026, with over 110 sign‑ups from a first‑time exhibitor and shared booths among five companies."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 310,
     "geo": "global",
     "url": "https://www.tsnn.com/trade-shows-conferences/iaapa-expo-2026-earns-title-of-largest-in-association-s-history",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "اختارت UFI، الجمعية العالمية لصناعة المعارض، ولترام دينر رئيساً خلال مؤتمرها الـ93 في البحرين، ما يعكس تحولاً قيادياً في القطاع.",
       "en": "UFI named Wolfram Diener its President at the 93rd Global Congress in Bahrain, marking a leadership shift in the exhibition industry."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 281,
-    "geo": "riyadh",
-    "url": "https://saudigazette.com.sa/article/666635/saudi-arabia/energy-minister-localization-forum-to-secure-sr510-billion-in-deals-and-partnerships",
-    "date": "2026-11-30",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/30/2801951.webp",
-    "title": {
-      "ar": "منتدى التوطين في الرياض يهدف إلى صفقات بقيمة 510 مليار ريال",
-      "en": "Localization Forum in Riyadh targets SR510bn deals"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "افتتح وزير الطاقة والموارد المعدنية النسخة الثانية لمنتدى التوطين في الرياض تحت شعار \"التوطين والتصدير\". يركز الحدث على تعزيز الشراكات والاستثمارات المحلية.",
-      "en": "Energy and Industry Ministers inaugurated the 2nd Localization Forum in Riyadh, focusing on partnerships and SR510 bn deals under the theme “Localization & Export.”"
     },
     "priority": "P2"
   }
