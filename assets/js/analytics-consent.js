@@ -5,11 +5,11 @@
   const disableKey = `ga-disable-${id}`;
   const ar = document.documentElement.lang.toLowerCase().startsWith('ar');
   const copy = ar ? {
-    note: 'نستخدم Google Analytics وملفات تعريف الارتباط لقياس استخدام الموقع. يمكنك إيقاف التحليلات في أي وقت.',
-    policy: 'سياسة الخصوصية', decline: 'إيقاف التحليلات', allow: 'تشغيل التحليلات', close: 'إغلاق',
+    note: 'نستخدم Google Analytics وملفات تعريف الارتباط لقياس استخدام الموقع. يمكنك إيقاف قياس Google Analytics في أي وقت.',
+    policy: 'سياسة الخصوصية', decline: 'إيقاف Google Analytics', allow: 'تشغيل Google Analytics', close: 'إغلاق',
   } : {
-    note: 'We use Google Analytics and cookies to measure how this site is used. You can turn analytics off at any time.',
-    policy: 'Privacy policy', decline: 'Turn off analytics', allow: 'Turn on analytics', close: 'Dismiss',
+    note: 'We use Google Analytics and cookies to measure how this site is used. You can turn off Google Analytics at any time.',
+    policy: 'Privacy policy', decline: 'Turn off Google Analytics', allow: 'Turn on Google Analytics', close: 'Dismiss',
   };
   let choice = null;
   try { choice = localStorage.getItem(key); } catch {}
