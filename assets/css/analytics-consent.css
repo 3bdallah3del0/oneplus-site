@@ -1,0 +1,8 @@
+.oneplus-analytics-dialog { color: #171e2a; background: #fff; width: min(36rem, calc(100% - 2rem)); max-width: 100%; padding: 1.3rem; border: 1px solid #9aa6b8; border-radius: .75rem; margin: auto; box-sizing: border-box; }
+.oneplus-analytics-dialog::backdrop { background: rgb(8 15 25 / 55%); }
+.oneplus-analytics-dialog h2 { margin: 0 0 .6rem; font-size: 1.24rem; }
+.oneplus-analytics-dialog p { margin: 0 0 1rem; line-height: 1.65; }
+.oneplus-analytics-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.oneplus-analytics-actions button, .oneplus-analytics-settings { background: #fff; color: #16243d; font: inherit; border: 1px solid #65738a; border-radius: .45rem; padding: .45rem .75rem; min-height: 44px; cursor: pointer; }
+.oneplus-analytics-settings { margin: .65rem; }
+.oneplus-analytics-actions button:focus-visible, .oneplus-analytics-settings:focus-visible { outline: 2px solid #245e9f; outline-offset: 2px; }
