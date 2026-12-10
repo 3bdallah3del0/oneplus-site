@@ -126,10 +126,16 @@ body::after{
 /* Arabic marks extend beyond the tight Latin reveal box. Use an unmasked rise. */
 :root[dir="rtl"][lang="ar"] .hero{ padding-block-start:96px; }
 :root[dir="rtl"][lang="ar"] .hero-eyebrow{
-  font-family:var(--font-body); letter-spacing:0; line-height:1.5; font-weight:500;
+  font-family:var(--font-body); letter-spacing:normal; line-height:1.5; font-weight:500;
+  text-transform:none;
+}
+:root[dir="rtl"][lang="ar"] .hero :is(h1,.hero-sub,.hero-cta,.hero-wa){ letter-spacing:normal; }
+/* The Arabic labels directly below the hero also used tracked Latin monospace. */
+:root[dir="rtl"][lang="ar"] :is(.proof-label,.events-strip-label,.events-strip a[data-ar],.newsbar-tag [data-ar],.newsbar-all){
+  font-family:var(--font-body); letter-spacing:normal; text-transform:none;
 }
 :root[dir="rtl"][lang="ar"] .hero h1{
-  font-size:clamp(40px,8.2vw,116px); line-height:1.19; letter-spacing:0;
+  font-size:clamp(40px,8.2vw,116px); line-height:1.19;
 }
 :root[dir="rtl"][lang="ar"] .hero h1 .line{ overflow:visible; }
 :root[dir="rtl"][lang="ar"] .hero h1 .line > span{
