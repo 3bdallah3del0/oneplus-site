@@ -5,15 +5,15 @@
   const disableKey = `ga-disable-${id}`;
   const ar = document.documentElement.lang.toLowerCase().startsWith('ar');
   const copy = ar ? {
-    title: 'تحليلات الموقع', note: 'لو وافقت، هنستخدم Google Analytics وملفات تعريف الارتباط لقياس زيارات الموقع والصفحات المستخدمة. رفضك لا يؤثر على استخدام الموقع. تقدر تغيّر اختيارك من زر إعدادات الخصوصية.',
-    allow: 'السماح بالتحليلات', decline: 'رفض التحليلات', settings: 'إعدادات الخصوصية', close: 'إغلاق',
+    note: 'نستخدم Google Analytics وملفات تعريف الارتباط لقياس استخدام الموقع. يمكنك إيقاف التحليلات في أي وقت.',
+    policy: 'سياسة الخصوصية', decline: 'إيقاف التحليلات', allow: 'تشغيل التحليلات', close: 'إغلاق',
   } : {
-    title: 'Website analytics', note: 'If you agree, we use Google Analytics and cookies to measure visits and which pages are used. Declining does not affect your use of the site. You can change your choice in Privacy settings.',
-    allow: 'Allow analytics', decline: 'Decline analytics', settings: 'Privacy settings', close: 'Close',
+    note: 'We use Google Analytics and cookies to measure how this site is used. You can turn analytics off at any time.',
+    policy: 'Privacy policy', decline: 'Turn off analytics', allow: 'Turn on analytics', close: 'Dismiss',
   };
   let choice = null;
   try { choice = localStorage.getItem(key); } catch {}
-  window[disableKey] = choice !== 'allow';
+  window[disableKey] = choice === 'decline';
   let started = false;
   function start() {
     if (started || window[disableKey]) return;
@@ -26,7 +26,7 @@
     window.gtag('js', new Date());
     window.gtag('config', id, {
       allow_google_signals: false, allow_ad_personalization_signals: false,
-      send_page_view: false, cookie_domain: 'none', cookie_path: '/',
+      send_page_view: false, page_location: location.origin + location.pathname, page_referrer: '', cookie_domain: 'none', cookie_path: '/',
     });
     window.gtag('event', 'page_view', {send_to: id, page_location: location.origin + location.pathname,
       page_title: document.title, page_referrer: ''});
@@ -58,22 +58,31 @@
   function setup() {
     // Redirect stubs are not content and must not record the navigation twice.
     if (document.querySelector('meta[http-equiv="refresh" i], meta[name="robots"][content*="noindex" i]')) return;
-    const dialog = document.createElement('dialog');
-    dialog.className = 'oneplus-analytics-dialog';
-    dialog.setAttribute('aria-labelledby', 'oneplus-analytics-title');
-    dialog.setAttribute('aria-describedby', 'oneplus-analytics-note');
-    const title = document.createElement('h2'); title.id = 'oneplus-analytics-title'; title.textContent = copy.title;
-    const note = document.createElement('p'); note.id = 'oneplus-analytics-note'; note.textContent = copy.note;
-    const settings = button(copy.settings, () => dialog.showModal());
-    settings.className = 'oneplus-analytics-settings';
-    const actions = document.createElement('div'); actions.className = 'oneplus-analytics-actions';
-    actions.append(button(copy.allow, () => { save('allow'); dialog.close(); }),
-      button(copy.decline, () => { save('decline'); dialog.close(); }), button(copy.close, () => dialog.close()));
-    dialog.addEventListener('close', () => settings.focus({preventScroll: true}));
-    dialog.append(title, note, actions);
-    (document.querySelector('footer') || document.body).append(settings);
-    document.body.append(dialog);
-    if (choice === 'allow') start();
+    const footer = document.querySelector('footer') || document.body;
+    const policy = document.createElement('a'); policy.href = ar ? '/ar/privacy/' : '/privacy/';
+    policy.textContent = copy.policy; policy.className = 'oneplus-analytics-policy';
+    const toggle = button(choice === 'decline' ? copy.allow : copy.decline, () => {
+      save(choice === 'decline' ? 'allow' : 'decline'); location.reload();
+    });
+    toggle.className = 'oneplus-analytics-settings';
+    footer.append(policy, toggle);
+    let hidden = false;
+    try { hidden = localStorage.getItem('oneplus-analytics-notice-v1') === 'dismissed'; } catch {}
+    if (!hidden && choice !== 'decline') {
+      const notice = document.createElement('aside'); notice.className = 'oneplus-analytics-notice';
+      notice.setAttribute('aria-label', ar ? 'إشعار التحليلات' : 'Analytics notice');
+      const note = document.createElement('p'); note.textContent = copy.note;
+      const actions = document.createElement('div'); actions.className = 'oneplus-analytics-actions';
+      const noticePolicy = policy.cloneNode(true);
+      actions.append(noticePolicy,
+        button(copy.decline, () => { save('decline'); location.reload(); }),
+        button(copy.close, () => {
+          try { localStorage.setItem('oneplus-analytics-notice-v1', 'dismissed'); } catch {}
+          notice.hidden = true;
+        }));
+      notice.append(note, actions); document.body.append(notice);
+    }
+    start();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup, {once:true});
   else setup();
