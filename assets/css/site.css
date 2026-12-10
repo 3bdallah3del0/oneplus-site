@@ -123,6 +123,28 @@ body::after{
 .hero h1 .line:nth-child(2) > span{ animation-delay:.57s; }
 .hero h1 .line:nth-child(3) > span{ animation-delay:.69s; }
 .hero h1 em{ font-family:var(--font-serif); font-style:italic; font-weight:400; color:var(--cyan); }
+/* Arabic marks extend beyond the tight Latin reveal box. Use an unmasked rise. */
+:root[dir="rtl"][lang="ar"] .hero{ padding-block-start:96px; }
+:root[dir="rtl"][lang="ar"] .hero-eyebrow{
+  font-family:var(--font-body); letter-spacing:normal; line-height:1.5; font-weight:500;
+  text-transform:none;
+}
+:root[dir="rtl"][lang="ar"] .hero :is(h1,.hero-sub,.hero-cta,.hero-wa){ letter-spacing:normal; }
+/* The Arabic labels directly below the hero also used tracked Latin monospace. */
+:root[dir="rtl"][lang="ar"] :is(.proof-label,.events-strip-label,.events-strip a[data-ar],.newsbar-tag [data-ar],.newsbar-all){
+  font-family:var(--font-body); letter-spacing:normal; text-transform:none;
+}
+:root[dir="rtl"][lang="ar"] .hero h1{
+  font-size:clamp(40px,8.2vw,116px); line-height:1.19;
+}
+:root[dir="rtl"][lang="ar"] .hero h1 .line{ overflow:visible; }
+:root[dir="rtl"][lang="ar"] .hero h1 .line > span{
+  transform:translateY(14px); animation-name:rise; opacity:0;
+}
+:root[dir="rtl"][lang="ar"] .hero h1 em{ font:inherit; }
+@media(prefers-reduced-motion:reduce){
+  :root[dir="rtl"][lang="ar"] .hero :is(.hero-eyebrow,.hero-foot,h1 .line > span){ opacity:1; transform:none; }
+}
 .hero-foot{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:24px; opacity:0; transform:translateY(14px); animation:rise .9s var(--ease) .95s forwards; }
 .hero-sub{ font-size:clamp(15px,1.6vw,18px); color:var(--paper-dim); max-width:44ch; line-height:1.55; }
 .hero-cta{
@@ -134,6 +156,16 @@ body::after{
 .hero-cta .arr{ transition:transform .4s var(--ease); }
 .hero-cta:hover .arr{ transform:translateX(4px); }
 [dir="rtl"] .hero-cta:hover .arr{ transform:translateX(-4px); }
+
+/* On phones, put the headline and action first instead of bottom-aligning a full-screen hero. */
+@media(max-width:720px){
+  .hero, :root[dir="rtl"][lang="ar"] .hero{
+    min-height:0; padding-block:clamp(112px,17svh,146px) 48px;
+  }
+  .hero-eyebrow{ margin-bottom:22px; }
+  .hero h1{ margin-bottom:24px; }
+  .hero-foot{ gap:16px; }
+}
 
 /* ---------- CLIENT ROSTER (redesigned marquee) ---------- */
 .proof{ border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:30px 0; overflow:hidden; background:var(--ink); }
