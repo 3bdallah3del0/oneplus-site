@@ -306,6 +306,24 @@
     "priority": "P1"
   },
   {
+    "id": 318,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-16/",
+    "date": "2026-12-11",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-11_ECN2026_NO16_Mountain-View-Staging-600x400.webp",
+    "title": {
+      "ar": "قائمة أفضل 20 قصة في ECN لعام 2026: رقم 16",
+      "en": "ECN Top 20 Stories 2026: No. 16"
+    },
+    "topic": "exhibition",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "تستعرض القصة كيفية تحسين التكنولوجيا وتفاعل الزوار في أجنحة 10×10 بفعالية. تُبرز مقاربة Mountain View Staging في معرض Expo! في هيوستن.",
+      "en": "The article discusses maximizing technology and attendee engagement in a 10‑by‑10 booth, highlighting Mountain View Staging’s approach at Expo! Houston."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 313,
     "geo": "global",
     "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-17/",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "تسعى تايلاند لتطوير قطاع المعارض كقوة محركة للنمو الاقتصادي عبر تسع صناعات استراتيجية، وفقًا لمكتب المعارض الوطني. يقدم رؤى يمكن الاستفادة منها في السعودية.",
       "en": "Thailand positions its exhibition sector as a strategic growth driver across nine industries, offering insights applicable to Saudi exhibition planners."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 290,
-    "geo": "global",
-    "url": "https://www.tsnn.com/trade-shows-conferences/inside-supplyside-global-2026",
-    "date": "2026-12-01",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/bltfd26eaf89741ee0f/6b0f2c05320cc9659cf48a27/Inside_SupplySide_Global_2026.png?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "نظرة داخلية على معرض SupplySide Global 2026",
-      "en": "Inside SupplySide Global 2026"
-    },
-    "topic": "exhibition",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "تستعرض TSNN تفاصيل معرض SupplySide Global 2026، بما في ذلك تنسيقه الموسع ومراحل التعليم الميدانية وربط الموردين بالمصنعين.",
-      "en": "TSNN provides an inside look at SupplySide Global 2026, highlighting its expanded format, on‑floor education stages, and networking between suppliers and manufacturers."
     },
     "priority": "P2"
   }
