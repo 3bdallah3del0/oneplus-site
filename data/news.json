@@ -1,5 +1,23 @@
 [
   {
+    "id": 316,
+    "geo": "riyadh",
+    "url": "https://saudigazette.com.sa/article/666879/saudi-arabia/saudi-syrian-culture-ministers-tour-riyadh-book-fair-discuss-strengthening-cultural-cooperation",
+    "date": "2026-12-10",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/10/2807359.webp",
+    "title": {
+      "ar": "زيارة وزراء الثقافة للمعرض الدولي للكتاب بالرياض",
+      "en": "Culture Ministers Visit Riyadh Book Fair"
+    },
+    "topic": "exhibition",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "زار وزير الثقافة السعودي والأمير بادر بن عبد الله وزير الثقافة السوري معرض الرياض الدولي للكتاب 2026، وتباحثا سبل تعزيز التعاون الثقافي.",
+      "en": "Saudi and Syrian culture ministers toured the Riyadh International Book Fair 2026, discussing ways to strengthen cultural cooperation."
+    },
+    "priority": "P1"
+  },
+  {
     "id": 284,
     "geo": "riyadh",
     "url": "https://saudigazette.com.sa/article/666643/saudi-arabia/riyadh-season-draws-over-12-million-visitors-during-autumn-break",
@@ -450,6 +468,24 @@
     "priority": "P2"
   },
   {
+    "id": 317,
+    "geo": "saudi",
+    "url": "https://saudigazette.com.sa/article/666791/saudi-arabia/saudi-arabia-hosts-launch-of-regional-action-plan-to-advance-arab-womens-economic-and-social-empowerment",
+    "date": "2026-12-07",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805632.webp",
+    "title": {
+      "ar": "إطلاق خطة عمل إقليمية لتمكين المرأة العربية",
+      "en": "Launch of Regional Action Plan for Arab Women Empowerment"
+    },
+    "topic": "conference",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "استضافت السعودية، عبر مجلس شؤون الأسرة، إطلاق الخطة التنفيذية لبرنامج تمكين المرأة العربية 2025‑2028 في حدث افتراضي رفيع المستوى.",
+      "en": "Saudi Arabia hosted the virtual launch of the Executive Action Plan for Arab Women’s empowerment (2025‑2028) in a high‑level online event."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 304,
     "geo": "global",
     "url": "https://www.tsnn.com/venues-destinations/december-venue-news-big-budget-builds-shape-the-future-of-event-spaces",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "تستعرض TSNN تفاصيل معرض SupplySide Global 2026، بما في ذلك تنسيقه الموسع ومراحل التعليم الميدانية وربط الموردين بالمصنعين.",
       "en": "TSNN provides an inside look at SupplySide Global 2026, highlighting its expanded format, on‑floor education stages, and networking between suppliers and manufacturers."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 288,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/fairground-space-flexible-layouts-event-revenue/",
-    "date": "2026-12-01",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/IFMA-Show-600x400.webp",
-    "title": {
-      "ar": "تحسين استغلال مساحات المعارض الحالية",
-      "en": "Optimizing Existing Fairground Spaces"
-    },
-    "topic": "venue",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "مقال يناقش طرق تعزيز كفاءة القاعات والمعارض الحالية لتوفير تجارب أكثر حيوية للزوار وتلبية احتياجات العارضين.",
-      "en": "The article explores strategies to make existing exhibition halls work harder, offering lively marketplaces and better attendee engagement."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 287,
-    "geo": "riyadh",
-    "url": "https://saudigazette.com.sa/article/666641/saudi-arabia/abdullah-saleh-kamel-to-address-27th-international-islamic-fiqh-academy-conference-as-guest-of-honor",
-    "date": "2026-11-30",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/30/2802047.webp",
-    "title": {
-      "ar": "عبدالله كامل يفتتح المؤتمر الـ27 للأكاديمية الإسلامية الفقهية",
-      "en": "Abdullah Kamel to Open 27th IFA Conference"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "عبدالله كامل، رئيس مجلس أمناء منتدى البركة للاقتصاد الإسلامي، سيشارك كضيف شرف في حفل افتتاح المؤتمر الـ27 للأكاديمية الإسلامية الفقهية في الرياض.",
-      "en": "Abdullah Kamel will attend as guest of honor and deliver a speech at the opening of the 27th International Islamic Fiqh Academy conference in Riyadh."
     },
     "priority": "P2"
   }
