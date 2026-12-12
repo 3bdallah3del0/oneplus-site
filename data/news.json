@@ -306,6 +306,24 @@
     "priority": "P1"
   },
   {
+    "id": 319,
+    "geo": "global",
+    "url": "https://saudigazette.com.sa/article/666906/saudi-arabia/saudi-arabia-signs-agreements-at-k-dex-2026-to-advance-military-industry-localization",
+    "date": "2026-12-11",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/11/2807873.webp",
+    "title": {
+      "ar": "السعودية توقع اتفاقيات في معرض ك‑ديكس 2026",
+      "en": "Saudi signs agreements at K‑DEX 2026"
+    },
+    "topic": "exhibition",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "وقعت السعودية عدة اتفاقيات خلال مشاركتها في معرض ك‑ديكس الكوري لتقوية التعاون الصناعي والتقني. يبرز ذلك فرصاً لتوسيع أجنحة المعارض الدفاعية في المستقبل.",
+      "en": "Saudi Arabia signed several agreements during its pavilion’s participation at Korea’s K‑DEX 2026, boosting industrial and tech cooperation. Highlights opportunities for future defense exhibition stands."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 318,
     "geo": "global",
     "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-16/",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "بودكاست Trade Show Talk يناقش استراتيجيات تنظيم معرض CONEXPO‑CON/AGG لعام 2026 مع نيكول هالادا، نائبة رئيس المعارض والتسويق في AEM.",
       "en": "Trade Show Talk podcast explores the strategy behind producing the 2026 CONEXPO‑CON/AGG exhibition with AEM’s Nicole Hallada."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 291,
-    "geo": "global",
-    "url": "https://www.ufi.org/thailands-exhibition-industry-driving-growth-across-nine-strategic-industries/",
-    "date": "2026-12-02",
-    "image": "https://www.ufi.org/app/uploads/2025/10/DiamondSponsor-1024x512.png",
-    "title": {
-      "ar": "صناعة المعارض في تايلاند تدفع النمو عبر تسع صناعات استراتيجية",
-      "en": "Thailand’s Exhibition Industry Drives Growth Across Nine Sectors"
-    },
-    "topic": "industry",
-    "source": "UFI",
-    "summary": {
-      "ar": "تسعى تايلاند لتطوير قطاع المعارض كقوة محركة للنمو الاقتصادي عبر تسع صناعات استراتيجية، وفقًا لمكتب المعارض الوطني. يقدم رؤى يمكن الاستفادة منها في السعودية.",
-      "en": "Thailand positions its exhibition sector as a strategic growth driver across nine industries, offering insights applicable to Saudi exhibition planners."
     },
     "priority": "P2"
   }
