@@ -1,5 +1,18 @@
 [
   {
+    "slug": "technology-integration-in-exhibition-stands",
+    "title": {
+      "ar": "متى يحتاج جناح المعرض إلى شاشة تفاعلية، ومتى يكفي رمز QR؟",
+      "en": "When does an exhibition booth need an interactive screen, and when is a QR code enough?"
+    },
+    "meta_description": {
+      "ar": "دليل عملي لاختيار شاشة تفاعلية أو رمز QR في جناح المعرض: قارن مهمة الزائر، مكان الوقوف، سهولة الاستخدام ومتطلبات الخصوصية في السعودية.",
+      "en": "Choose an interactive screen or a QR code for your exhibition booth by looking at the visitor’s task, space, accessibility and Saudi privacy requirements."
+    },
+    "has_en": true,
+    "published_at": "2026-12-13T02:33:07Z"
+  },
+  {
     "slug": "exhibition-stand-cost-saving-smart-design",
     "title": {
       "ar": "كيف تصمم جناح معرض مميزاً بأقل تكلفة؟",
