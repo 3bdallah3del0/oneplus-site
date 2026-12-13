@@ -15,5 +15,20 @@
         "selector": ".hero-cta span:first-child"
       }
     ]
+  },
+  {
+    "css": ".exp-value-prop { margin-top: 12px; font-size: 1.25rem; font-weight: 600; color: #D11A2A; line-height: 1.4; }",
+    "slug": "hero-value-prop-direct",
+    "scope": "/",
+    "split": 50,
+    "status": "running",
+    "changes": [
+      {
+        "op": "inject",
+        "value": "<p class=\"exp-value-prop\" data-en=\"Turnkey exhibition stands built in Riyadh\" data-ar=\"أجنحة معارض تسليم مفتاح في الرياض\"></p>",
+        "position": "afterend",
+        "selector": ".hero h1, .hero-title, section:first-of-type h1"
+      }
+    ]
   }
 ]
