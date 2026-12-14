@@ -535,7 +535,7 @@ loadNews();
 })();
 
 /* ---------- WEB3FORMS CONTACT SUBMISSION ---------- */
-const WEB3FORMS_KEY = '6ad498c4-171c-4e81-9cb8-3c7c0ccff212';
+const WEB3FORMS_KEY = 'ff11effc-e6b6-4651-a553-491e2f96b044';
 async function submitForm(e){
   e.preventDefault();
   const form = e.target;
