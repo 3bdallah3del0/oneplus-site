@@ -631,3 +631,15 @@ body::after{
 
 /* article pages: language switch is an anchor inside the nav, styled like the homepage pill */
 a.lang-btn{ text-decoration:none; display:inline-flex; align-items:center; line-height:1; letter-spacing:.04em; }
+
+/* ---------- FLOATING WHATSAPP ENTRY (owner decision Dec 15: prominent WhatsApp beside the email contact form) ---------- */
+.wa-float{
+  position:fixed; bottom:24px; inset-inline-start:24px; z-index:95;
+  width:58px; height:58px; border-radius:50%;
+  background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center;
+  box-shadow:0 8px 28px oklch(0.16 0.018 250/0.45); transition:transform .35s var(--ease), background .3s;
+}
+.wa-float:hover{ transform:translateY(-3px); background:#1FB857; }
+.wa-float:focus-visible{ outline:2px solid var(--cyan); outline-offset:3px; }
+.wa-float svg{ width:30px; height:30px; }
+.sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
