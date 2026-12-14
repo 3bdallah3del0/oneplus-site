@@ -53,6 +53,13 @@
 </script>
 <link rel="stylesheet" href="/assets/css/analytics-consent.css?v=2">
 <script src="/assets/js/analytics-consent.js?v=3" defer></script>
+<style>
+  .service-list{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.85rem}
+  .service-list-link{color:var(--paper);font-family:var(--font-body);font-size:1rem;letter-spacing:normal;border-color:#5b788e;line-height:1.35}
+  .service-list-link:visited{color:#edcfff}
+  .service-list-link:hover{color:var(--ink)}
+  .service-list-link:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+</style>
 </head>
 <body>
 
@@ -144,8 +151,10 @@
 <!-- WORK -->
 <section class="section" id="services" aria-labelledby="services-title">
   <h2 id="services-title" data-ar="خدمات الأجنحة" data-en="Exhibition stand services">خدمات الأجنحة</h2>
-  <p><a href="/services/exhibition-stand-design-riyadh/" data-ar="تصميم وتنفيذ أجنحة المعارض في الرياض" data-en="Stand design and build in Riyadh">تصميم وتنفيذ أجنحة المعارض في الرياض</a></p>
-  <p><a href="/services/custom-exhibition-stands/" data-ar="تصميم الأجنحة المخصصة" data-en="Custom stand design">تصميم الأجنحة المخصصة</a></p>
+  <div class="service-list">
+    <a class="view-all-link service-list-link" href="/services/exhibition-stand-design-riyadh/" data-ar="تصميم وتنفيذ أجنحة المعارض في الرياض" data-en="Stand design and build in Riyadh">تصميم وتنفيذ أجنحة المعارض في الرياض</a>
+    <a class="view-all-link service-list-link" href="/services/custom-exhibition-stands/" data-ar="تصميم الأجنحة المخصصة" data-en="Custom stand design">تصميم الأجنحة المخصصة</a>
+  </div>
 </section>
 <section class="section" id="work">
   <div class="sec-head reveal">
