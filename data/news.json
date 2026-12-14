@@ -288,6 +288,42 @@
     "priority": "P1"
   },
   {
+    "id": 321,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/esca-relaunches-the-badge/",
+    "date": "2026-12-14",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/ESCA-badge-for-web-600x400.webp",
+    "title": {
+      "ar": "ESCA تعيد إطلاق برنامج The Badge لتوثيق عمال المعارض",
+      "en": "ESCA Relaunches The Badge for Exhibition Worker Credentials"
+    },
+    "topic": "technology",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "إصدار جديد لمنصة The Badge يتيح توثيق واعتماد العاملين في قطاع المعارض عبر بوابة إلكترونية جديدة.",
+      "en": "The updated Badge platform provides digital credentialing for exhibition staff, enhancing industry standards."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 320,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/expocad-40-years-exhibition-innovation/",
+    "date": "2026-12-14",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/EXPOCAD-1-600x400.webp",
+    "title": {
+      "ar": "EXPOCAD تحتفل بـ 40 عاماً من الابتكار في صناعة المعارض",
+      "en": "EXPOCAD Marks 40 Years of Exhibition Innovation"
+    },
+    "topic": "technology",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "تحتفل شركة EXPOCAD بمرور أربعة عقود على تطوير منصة تكنولوجيا المعارض العالمية، من حاسوب يدوي إلى حلول رقمية متكاملة.",
+      "en": "EXPOCAD celebrates four decades of shaping exhibition technology, evolving from a hand‑built computer to a global event platform."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 319,
     "geo": "global",
     "url": "https://saudigazette.com.sa/article/666906/saudi-arabia/saudi-arabia-signs-agreements-at-k-dex-2026-to-advance-military-industry-localization",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "كيتاكي فينيوز تعين لورا وايت هيد مديراً تنفيذياً للمبيعات ودانيال فوريرو مدير مبيعات في مركز كينتاكي الدولي للمؤتمرات.",
       "en": "Kentucky Venues names Laura Whitehead as Executive Director of Sales and Daniel Forero as Sales Director at the Kentucky International Convention Center."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 292,
-    "geo": "global",
-    "url": "https://www.tsnn.com/trade-shows-conferences/inside-conexpo-con-agg-with-aem-svp-of-exhibitions-marketing-nicole-hallada",
-    "date": "2026-12-02",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/bltccb7fe30bdf5a630/6b103958db94241274704060/nicole_hallada_trade_show_talk_dec_main_image.png?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "مقابلة داخل معرض CONEXPO‑CON/AGG مع نيكول هالادا",
-      "en": "Inside CONEXPO‑CON/AGG with Nicole Hallada"
-    },
-    "topic": "exhibition",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "بودكاست Trade Show Talk يناقش استراتيجيات تنظيم معرض CONEXPO‑CON/AGG لعام 2026 مع نيكول هالادا، نائبة رئيس المعارض والتسويق في AEM.",
-      "en": "Trade Show Talk podcast explores the strategy behind producing the 2026 CONEXPO‑CON/AGG exhibition with AEM’s Nicole Hallada."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 291,
-    "geo": "global",
-    "url": "https://www.ufi.org/thailands-exhibition-industry-driving-growth-across-nine-strategic-industries/",
-    "date": "2026-12-02",
-    "image": "https://www.ufi.org/app/uploads/2025/10/DiamondSponsor-1024x512.png",
-    "title": {
-      "ar": "صناعة المعارض في تايلاند تدفع النمو عبر تسع صناعات استراتيجية",
-      "en": "Thailand’s Exhibition Industry Drives Growth Across Nine Sectors"
-    },
-    "topic": "industry",
-    "source": "UFI",
-    "summary": {
-      "ar": "تسعى تايلاند لتطوير قطاع المعارض كقوة محركة للنمو الاقتصادي عبر تسع صناعات استراتيجية، وفقًا لمكتب المعارض الوطني. يقدم رؤى يمكن الاستفادة منها في السعودية.",
-      "en": "Thailand positions its exhibition sector as a strategic growth driver across nine industries, offering insights applicable to Saudi exhibition planners."
     },
     "priority": "P2"
   }
