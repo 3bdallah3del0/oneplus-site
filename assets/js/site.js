@@ -475,6 +475,8 @@ loadNews();
         });
         if (navigator.sendBeacon) navigator.sendBeacon(EP, new Blob([payload], { type: 'text/plain' }));
         else fetch(EP, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: payload, keepalive: true }).catch(function(){});
+        // Mirror conversions to GA4 (consent-gated; no-op when analytics storage is denied)
+        try { if (window.gtag) window.gtag('event', String(kind).slice(0, 32), { page_path: location.pathname, meta: meta || undefined }); } catch (e2) {}
       } catch (e) {}
     };
     // delegated: any WhatsApp link anywhere on the page (nav, hero, footer, assistant widget)
@@ -576,6 +578,8 @@ async function submitForm(e){
       btn.textContent = isAR ? 'تم الاستلام ✓' : 'Received ✓';
       if (note) { note.textContent = isAR ? 'نردّ خلال ٢٤ ساعة.' : "We'll reply within 24 hours."; note.className = 'form-note ok'; }
       form.reset();
+      // Accurate conversion measurement: dedicated thank-you page (week-1 program)
+      setTimeout(function(){ location.assign('/thanks/' + (isAR ? '?lang=ar' : '')); }, 900);
     } else {
       throw new Error(data.message || 'submit failed');
     }
@@ -926,3 +930,22 @@ document.querySelectorAll('.share-btn').forEach(btn => {
   if (!reduced) draw(); else { draw(); cancelAnimationFrame(raf); }
   let to; addEventListener('resize', () => { clearTimeout(to); to = setTimeout(init, 200); });
 })();
+
+/* ---------- WEEK-1: send the same brief via WhatsApp ---------- */
+function sendFormWhatsApp(e){
+  e.preventDefault();
+  const form = document.querySelector('form.form');
+  if (!form) return false;
+  const v = id => (form.querySelector(id)?.value || '').trim();
+  const lines = [
+    isAR ? 'مرحبًا ONE+، أرغب في جناح لمعرض' : 'Hello ONE+, I would like a stand for an exhibition',
+    (isAR ? 'الجهة: ' : 'Company: ') + (v('#f-co') || '—'),
+    (isAR ? 'رقم التواصل: ' : 'Contact: ') + (v('#f-ph') || '—'),
+    (isAR ? 'الفعالية: ' : 'Event: ') + (v('#f-ev') || '—'),
+    (isAR ? 'المساحة التقريبية: ' : 'Approx. area: ') + (v('#f-ar') || '—'),
+    v('#f-br') ? (isAR ? 'نبذة: ' : 'Brief: ') + v('#f-br') : ''
+  ].filter(Boolean);
+  try { if (window.__opTrack) window.__opTrack('whatsapp_click', { href: 'form-wa-send' }); } catch (e2) {}
+  window.open('https://wa.me/966566369163?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+  return false;
+}
