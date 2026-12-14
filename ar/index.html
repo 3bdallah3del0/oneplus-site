@@ -82,8 +82,8 @@
 </div>
 
 <!-- HERO -->
-<header class="hero">
-  <canvas id="hero-canvas"></canvas>
+<header class="hero" style="background:#0a0f1a url('/assets/img/hero.jpg') center/cover no-repeat">
+  <canvas id="hero-canvas" style="opacity:.35"></canvas>
   <div class="hero-veil"></div>
   <div class="hero-inner">
     <div class="hero-eyebrow" data-en="TURNKEY EXHIBITION STANDS · RIYADH" data-ar="أجنحة معارض متكاملة · الرياض">أجنحة معارض متكاملة · الرياض</div>
@@ -96,6 +96,16 @@
       <p class="hero-sub" data-en="A Riyadh studio designing and fabricating exhibition stands for the brands that define Saudi Arabia's biggest stages." data-ar="استوديو في الرياض يصمّم وينفّذ أجنحة المعارض للعلامات التي تتصدّر أكبر منصّات السعودية.">استوديو في الرياض يصمّم وينفّذ أجنحة المعارض للعلامات التي تتصدّر أكبر منصّات السعودية.</p>
       <a href="#contact" class="hero-cta"><span data-en="Start a brief" data-ar="ابدأ مشروعك">ابدأ مشروعك</span> <span class="arr">→</span></a>
       <a href="https://wa.me/966566369163?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AC%D9%86%D8%A7%D8%AD%20%D9%84%D9%85%D8%B9%D8%B1%D8%B6" target="_blank" rel="noopener" class="hero-wa" data-cta="hero-wa" style="display:inline-block;margin-inline-start:16px;font-family:var(--font-display);font-weight:600;font-size:14px;color:inherit;opacity:.72;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px" data-en="or WhatsApp us" data-ar="أو راسلنا واتساب">أو راسلنا واتساب</a>
+    </div>
+    <div class="hero-paths" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:28px;max-width:640px">
+      <a href="#contact" class="hero-path" data-cta="path-exhibitor" style="display:block;padding:16px 18px;border:1px solid rgba(255,255,255,.18);border-radius:12px;text-decoration:none;color:inherit;background:rgba(10,15,26,.55);backdrop-filter:blur(6px)">
+        <div style="font-family:var(--font-display);font-weight:700;font-size:15px" data-en="I'm exhibiting" data-ar="أنا عارض">أنا عارض</div>
+        <div style="font-size:13px;opacity:.72;margin-top:4px" data-en="Design + build my stand" data-ar="تصميم وتنفيذ جناحي">تصميم وتنفيذ جناحي</div>
+      </a>
+      <a href="#contact" class="hero-path" data-cta="path-organizer" style="display:block;padding:16px 18px;border:1px solid rgba(255,255,255,.18);border-radius:12px;text-decoration:none;color:inherit;background:rgba(10,15,26,.55);backdrop-filter:blur(6px)">
+        <div style="font-family:var(--font-display);font-weight:700;font-size:15px" data-en="I'm organizing" data-ar="أنا منظّم">أنا منظّم</div>
+        <div style="font-size:13px;opacity:.72;margin-top:4px" data-en="Stands &amp; services for my event" data-ar="أجنحة وخدمات لفعاليتي">أجنحة وخدمات لفعاليتي</div>
+      </a>
     </div>
   </div>
 </header>
@@ -237,6 +247,7 @@
         <div class="field"><label for="f-ar" data-en="Stand area (approx.)" data-ar="مساحة الجناح (تقريبية)">مساحة الجناح (تقريبية)</label><input id="f-ar" name="area" required placeholder="e.g. 50 sqm"/></div>
         <div class="field"><label for="f-br" data-en="Project brief" data-ar="نبذة عن المشروع">نبذة عن المشروع</label><textarea id="f-br" name="brief" placeholder="Stand size, materials, budget window…"></textarea></div>
         <button class="submit" type="submit" data-en="Send brief →" data-ar="إرسال ←">إرسال ←</button>
+        <button class="submit" type="button" onclick="return sendFormWhatsApp(event)" style="background:transparent;border:1px solid rgba(255,255,255,.25);margin-top:8px;color:#eef2f7" data-cta="form-wa-send" data-en="Send via WhatsApp" data-ar="أرسل عبر واتساب">أرسل عبر واتساب</button>
         <div class="form-note" role="status" aria-live="polite"></div>
       </form>
     </div>
