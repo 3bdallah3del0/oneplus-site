@@ -1,5 +1,21 @@
 [
   {
+    "slug": "saif-samra-1-ss15",
+    "client": "Saif & Samra · صيف وسمرة",
+    "event_type": {
+      "en": "festival",
+      "ar": "مهرجان"
+    },
+    "area": "Abha",
+    "media": [
+      "/assets/img/projects/saif-samra/header.webp",
+      "/assets/img/projects/saif-samra/aerial-alt.webp",
+      "/assets/img/projects/saif-samra/cabins-night.webp",
+      "/assets/img/projects/saif-samra/festoon-booths.webp"
+    ],
+    "header": "/assets/img/projects/saif-samra/header.webp"
+  },
+  {
     "slug": "race-track-1-vr87",
     "client": "Race track",
     "event_type": "event",
