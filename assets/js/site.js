@@ -32,6 +32,10 @@ function applyLang(){
     const val = isAR ? el.getAttribute('data-ar') : el.getAttribute('data-en');
     if (val != null) el.innerHTML = val;
   });
+  document.querySelectorAll('[data-en-ph]').forEach(el => {
+    const v = isAR ? el.getAttribute('data-ar-ph') : el.getAttribute('data-en-ph');
+    if (v != null) el.setAttribute('placeholder', v);
+  });
 }
 function toggleLang(){
   isAR = !isAR;
