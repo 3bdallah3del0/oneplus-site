@@ -1,3 +1,8 @@
 .oneplus-analytics-settings { background: #fff; color: #16243d; font: inherit; border: 1px solid #65738a; border-radius: .4rem; padding: .4rem .65rem; min-height: 44px; cursor: pointer; }
 .oneplus-analytics-policy, .oneplus-analytics-settings { margin: .5rem; }
 .oneplus-analytics-settings:focus-visible, .oneplus-analytics-policy:focus-visible { outline: 2px solid #245e9f; outline-offset: 2px; }
+/* The dynamically inserted policy link sits below the dark site footer. */
+footer .oneplus-analytics-policy:link { color: #f1f7fb; text-decoration: underline; text-underline-offset: .18em; }
+footer .oneplus-analytics-policy:visited { color: #eacaff; }
+footer .oneplus-analytics-policy:hover { color: #56e6ff; }
+footer .oneplus-analytics-policy:focus-visible { outline-color: #56e6ff; }
