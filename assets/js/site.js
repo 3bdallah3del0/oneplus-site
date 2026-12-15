@@ -375,6 +375,17 @@ loadNews();
    with the assistant widget so a visit's pages+chat can be tied together (anonymously). */
 (function(){
   try {
+    /* Team opt-out (Dec 15, 2026 — owner-approved): ONE+ team work visits are not counted.
+       One-time setup per browser: open any page with ?team=1 — this stores a localStorage flag
+       and strips the parameter from the address bar. While the flag is set, this browser sends
+       no view/engage/conv beacons, so agent/team work never pollutes the daily site report. */
+    try {
+      if (new URLSearchParams(location.search).get('team') === '1') {
+        localStorage.setItem('oneplus_team', '1');
+        history.replaceState(null, '', location.pathname + (location.hash || ''));
+      }
+    } catch (e) {}
+    if (localStorage.getItem('oneplus_team') === '1') return;
     var EP = 'https://n8n.oneplusevents.com/webhook/web-pageview';
     var sid = sessionStorage.getItem('op_sid');
     if (!sid) {
