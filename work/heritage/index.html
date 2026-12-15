@@ -51,11 +51,17 @@ document.addEventListener('click',function(e){
   if(a.pathname==='/' && a.hash) a.href='/ar/'+a.hash;
 });
 </script>
-<style>html[lang="ar"] :is(.back-link,.service-list-link,.project-specs .lbl){font-family:var(--font-body);letter-spacing:normal} .project-gallery figure{margin:0;min-width:0} .project-gallery figcaption{padding-block:9px;color:var(--paper-dim);font-size:14px}</style>
+<style>html[lang="ar"] :is(.back-link,.service-list-link,.project-specs .lbl){font-family:var(--font-body);letter-spacing:normal} .project-gallery figure{margin:0;min-width:0} .project-gallery figcaption{padding-block:9px;color:var(--paper-dim);font-size:14px}
+.heritage-nav{mix-blend-mode:normal;background:#101722;border-bottom-color:#303a49}
+.heritage-nav.scrolled{background:#101722;border-bottom-color:#303a49}
+.heritage-nav .nav-link{opacity:.96}
+.heritage-nav .nav-clock{opacity:.78}
+.heritage-nav .lang-btn:focus-visible,.heritage-nav a:focus-visible{outline:2px solid #9ceeff;outline-offset:4px}
+</style>
 </head>
 <body>
 
-<nav class="nav">
+<nav class="nav heritage-nav">
   <a href="/" class="nav-logo"><img src="/assets/img/logo-header.png?v=ee21df21" alt="ONE+ Events" class="nav-logo-img" /></a>
   <div class="nav-right">
     <div class="nav-links">
