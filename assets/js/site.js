@@ -437,9 +437,10 @@ loadNews();
         else if (ch.op === 'remove'){ el.remove(); }
       });
     }
-    /* Owner directive 2026-12-15: hero-value-prop-direct is stopped site-side and stays
-       stopped even if the n8n-published experiments.json still lists it as running. */
-    var EXP_STOPPED = { 'hero-value-prop-direct': true };
+    /* Owner directives 2026-12-15: hero-value-prop-direct and hero-cta-label are stopped
+       site-side and stay stopped even if the n8n-published experiments.json still lists
+       them as running. */
+    var EXP_STOPPED = { 'hero-value-prop-direct': true, 'hero-cta-label': true };
     function applyExperiments(list){
       if (!Array.isArray(list)) return;
       document.querySelectorAll('.exp-value-prop, style[data-exp="hero-value-prop-direct"]').forEach(function(n){ n.remove(); });
