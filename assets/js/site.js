@@ -425,12 +425,17 @@ loadNews();
         else if (ch.op === 'remove'){ el.remove(); }
       });
     }
+    /* Owner directive 2026-12-15: hero-value-prop-direct is stopped site-side and stays
+       stopped even if the n8n-published experiments.json still lists it as running. */
+    var EXP_STOPPED = { 'hero-value-prop-direct': true };
     function applyExperiments(list){
       if (!Array.isArray(list)) return;
+      document.querySelectorAll('.exp-value-prop, style[data-exp="hero-value-prop-direct"]').forEach(function(n){ n.remove(); });
       var injected = false;
       var here = location.pathname.replace(/index\.html$/, '') || '/';
       for (var i = 0; i < list.length; i++){
         var e = list[i]; if (!e || !e.slug) continue;
+        if (EXP_STOPPED[e.slug]) continue;
         var scope = e.scope || '/';
         var match = scope === '/' ? (here === '/') : (here === scope || here.indexOf(scope) === 0);
         if (!match) continue;
