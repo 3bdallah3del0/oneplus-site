@@ -1180,3 +1180,38 @@ function sendFormWhatsApp(e){
     x.focus({ preventScroll: true });
   });
 })();
+
+/* ---------- YouTube cards: newest long video + 3 newest Shorts from data/youtube.json ---------- */
+/* The static cards in the HTML are the fallback. Any fetch/shape problem leaves them untouched. */
+(function(){
+  const ID = /^[A-Za-z0-9_-]{11}$/;   // JS $ has no trailing-newline slip (and ids are typeof string checked)
+  function apply(btn, item, label){
+    if (!btn) return;
+    if (btn.dataset.vid !== item.id) {
+      btn.dataset.vid = item.id;
+      const bg = btn.style.backgroundImage;
+      if (bg) btn.style.backgroundImage = bg.replace(/\/vi\/[A-Za-z0-9_-]{11}\//, '/vi/' + item.id + '/');
+    }
+    // Genuine video title as the accessible name for the Shorts cards (no visible ordinal labels).
+    // A blank/missing title never leaves the previous video's name on the card: use a generic one.
+    if (label) {
+      const t = (typeof item.title === 'string') ? item.title.trim() : '';
+      const ar = document.documentElement.lang === 'ar' || document.documentElement.dir === 'rtl';
+      btn.setAttribute('aria-label', t ? t.slice(0, 140) : (ar ? 'تشغيل الفيديو' : 'Play video'));
+    }
+  }
+  function run(){
+    fetch('/data/youtube.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+      const ok = x => x && typeof x === 'object' && typeof x.id === 'string' && ID.test(x.id);
+      if (!d || !ok(d.long) || !Array.isArray(d.shorts) || d.shorts.length < 3 || !d.shorts.slice(0, 3).every(ok)) return;
+      // All four cards must be different videos (no featured/Short overlap, no repeated Short).
+      if (new Set([d.long.id, d.shorts[0].id, d.shorts[1].id, d.shorts[2].id]).size !== 4) return;
+      const feature = document.querySelector('.prova-feature .prova-facade');
+      const shorts = document.querySelectorAll('.prova-shorts-row .prova-facade');
+      if (!feature || shorts.length < 3) return;
+      apply(feature, d.long, false);
+      for (let i = 0; i < 3; i++) apply(shorts[i], d.shorts[i], true);
+    }).catch(() => {});
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
