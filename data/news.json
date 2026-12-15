@@ -306,6 +306,24 @@
     "priority": "P1"
   },
   {
+    "id": 324,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/warehouse-mezzanines-exhibit-storage/",
+    "date": "2026-12-15",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/blah-600x400.webp",
+    "title": {
+      "ar": "الطوابق الوسيطة للمستودعات: تعظيم مساحة التخزين للمعارض",
+      "en": "Warehouse Mezzanines: Maximizing Exhibit Storage"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "تستعرض المقالة حلول الطوابق الوسيطة في المستودعات القريبة من مراكز المعارض لتوفير مساحة تخزين إضافية. تساعد هذه التقنية شركات تنظيم الفعاليات على تقليل تكاليف الإيجار وتحسين إدارة المخزون.",
+      "en": "The article discusses mezzanine solutions in warehouses near exhibition centers to increase storage capacity. This helps event service companies reduce rental costs and better manage inventory."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 321,
     "geo": "global",
     "url": "https://exhibitcitynews.com/esca-relaunches-the-badge/",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "تستعرض ليزا بلوك مسيرتها كاستراتيجية للأحداث التجارية وتناقش تأثير الجائحة على الصناعة. تركّز على العلاقات والناس كعناصر أساسية.",
       "en": "Lisa Block reflects on her career as a business events strategist and the pandemic’s impact on the industry. Emphasizes people and relationships as core drivers."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 293,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/better-stands-iaee-expo-expo/",
-    "date": "2026-12-03",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/iaee-better-stands-600x400.webp",
-    "title": {
-      "ar": "Better Stands تقيم قابلية إعادة استخدام الأجنحة في معرض IAEE",
-      "en": "Better Stands assesses exhibit reusability at IAEE Expo"
-    },
-    "topic": "industry",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "تعاون Better Stands مع IAEE لتقييم إمكانية إعادة استخدام الأجنحة في معرض Expo! Expo! لتقليل النفايات وتعزيز الاستدامة.",
-      "en": "Better Stands partners with IAEE to evaluate exhibit reusability at the IAEE Expo, aiming to reduce waste and boost sustainability."
     },
     "priority": "P2"
   }
