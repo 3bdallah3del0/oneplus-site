@@ -953,3 +953,16 @@ function sendFormWhatsApp(e){
   window.open('https://wa.me/966566369163?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
   return false;
 }
+
+/* ---------- PROVA click-to-play facades (YouTube loads only on tap) ---------- */
+document.addEventListener('click', e => {
+  const f = e.target.closest('.prova-facade');
+  if (!f || !f.dataset.list) return;
+  const idx = f.dataset.index ? `&index=${f.dataset.index}` : '';
+  const ifr = document.createElement('iframe');
+  ifr.src = `https://www.youtube-nocookie.com/embed/videoseries?list=${f.dataset.list}&autoplay=1${idx}`;
+  ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+  ifr.allowFullscreen = true;
+  ifr.title = 'ONE+ Prova on YouTube';
+  f.replaceWith(ifr);
+});

@@ -655,3 +655,42 @@ a.lang-btn{ text-decoration:none; display:inline-flex; align-items:center; line-
   -webkit-user-select: none;
   user-select: none;
 }
+
+/* ---------- CARDS & SECTIONS REDESIGN (owner directive 2026-12-15) ----------
+   8pt spacing scale, no dead bands, consistent hierarchy, RTL-safe. */
+.method-step{ justify-content:flex-start; gap:16px; padding:24px; min-height:0; }
+.method-name{ margin-top:8px; margin-bottom:0; }
+.method-step .method-desc{ margin-top:0; }
+.method-rail{ border-radius:12px; }
+@media(min-width:861px){
+  .method-step{ min-height:232px; padding:32px 24px; justify-content:space-between; gap:0; }
+  .method-name{ margin-top:auto; }
+}
+.bc{ padding-bottom:clamp(48px,8vh,96px); }
+.bc-card{ padding:clamp(32px,5vw,64px); }
+.bc-badge{ margin-bottom:24px; }
+.bc-card h3{ margin-bottom:16px; }
+.bc-card p{ margin-bottom:24px; }
+
+/* ---------- PROVA (YouTube section, owner-approved 2026-12-15) ----------
+   Click-to-play facades: the YouTube player loads only on tap; playlists
+   (uploads UU / shorts UUSH) keep the section current with zero manual updates. */
+.prova-grid{ display:grid; grid-template-columns:2fr 1fr; gap:24px; margin-top:8px; align-items:start; }
+.prova-feature{ aspect-ratio:16/9; }
+.prova-feature iframe{ width:100%; height:100%; border:0; border-radius:12px; display:block; }
+.prova-facade{ position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; width:100%; height:100%; border:1px solid var(--line); border-radius:12px; background:linear-gradient(160deg,var(--ink-2),var(--ink)); cursor:pointer; color:var(--paper); padding:24px; text-align:center; font-family:inherit; transition:border-color .3s var(--ease); }
+.prova-facade:hover{ border-color:var(--cyan); }
+.prova-kicker{ font-family:var(--font-mono); font-size:11px; letter-spacing:.14em; color:var(--cyan); text-transform:uppercase; }
+.prova-play{ width:64px; height:64px; border-radius:50%; background:var(--cyan); color:var(--ink); display:flex; align-items:center; justify-content:center; }
+.prova-play svg{ width:28px; height:28px; }
+.prova-facade-note{ font-family:var(--font-mono); font-size:11px; color:var(--paper-dim); }
+.prova-shorts-title{ font-family:var(--font-display); font-weight:600; font-size:18px; letter-spacing:-0.01em; margin:0 0 12px; }
+.prova-shorts-row{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.prova-short{ aspect-ratio:9/16; padding:12px; gap:8px; }
+.prova-short .prova-play{ width:44px; height:44px; }
+.prova-short .prova-play svg{ width:18px; height:18px; }
+.prova-short iframe{ width:100%; height:100%; border:0; border-radius:12px; display:block; }
+.prova-channel{ display:inline-flex; align-items:center; gap:10px; margin-top:20px; font-family:var(--font-display); font-weight:600; font-size:14px; color:var(--ink); background:var(--paper); padding:12px 22px; border-radius:100px; text-decoration:none; transition:background .3s var(--ease); }
+.prova-channel svg{ width:18px; height:18px; }
+.prova-channel:hover{ background:var(--cyan); }
+@media(max-width:860px){ .prova-grid{ grid-template-columns:1fr; } }
