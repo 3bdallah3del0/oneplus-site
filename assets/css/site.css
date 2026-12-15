@@ -728,3 +728,4 @@ html.yt-lock, html.yt-lock body{ overflow:hidden; }
 .yt-full-short iframe{ width:min(100vw, calc(100dvh * 9 / 16)); height:min(100dvh, calc(100vw * 16 / 9)); }
 .yt-full-close{ position:absolute; top:max(12px, env(safe-area-inset-top)); inset-inline-end:max(12px, env(safe-area-inset-right)); width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.35); background:rgba(0,0,0,.6); color:#fff; display:flex; align-items:center; justify-content:center; cursor:pointer; z-index:2; }
 .yt-full-close:hover, .yt-full-close:focus-visible{ background:var(--cyan,#00d4ff); color:#000; outline:none; }
+.yt-full-sentinel{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); opacity:0; pointer-events:none; }

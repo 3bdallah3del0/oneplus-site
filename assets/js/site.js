@@ -1157,7 +1157,10 @@ function sendFormWhatsApp(e){
     ifr.tabIndex = 0;
     stage.appendChild(ifr);
     box.addEventListener('click', ev => { if (ev.target === box || ev.target === stage) close(); });
-    box.appendChild(x); box.appendChild(stage);
+    // Boundary sentinels: Tab out of the cross-origin frame (either direction) lands here, not on the page body.
+    const mk = toFrame => { const g = document.createElement('span'); g.className = 'yt-full-sentinel'; g.tabIndex = 0; g.setAttribute('data-yt-sentinel', toFrame ? 'start' : 'end');
+      g.addEventListener('focus', () => { const t = toFrame ? box && box.querySelector('iframe') : box && box.querySelector('.yt-full-close'); if (t) t.focus({ preventScroll: true }); }); return g; };
+    box.appendChild(mk(true)); box.appendChild(x); box.appendChild(stage); box.appendChild(mk(false));
     document.body.appendChild(box);
     trapOn();
     lockScroll(true);
