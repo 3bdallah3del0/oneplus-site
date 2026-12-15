@@ -61,6 +61,28 @@ applyLang();
   menu.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', close));
 })();
 
+/* On narrow homepages, keep both fixed controls clear of the hero cards.
+   The inline WhatsApp link stays available while the hero is visible. */
+(function(){
+  const paths = document.querySelector('.hero-paths');
+  if (!paths || !window.IntersectionObserver) return;
+  const root = document.documentElement;
+  const sync = () => root.classList.toggle('hero-actions-passed', paths.getBoundingClientRect().bottom <= 0);
+  sync();
+  new IntersectionObserver(sync).observe(paths);
+  addEventListener('pageshow', sync);
+  // Reconcile scroll jumps that can move the cards from below to above the viewport
+  // between observer deliveries, without reading geometry on every desktop scroll.
+  let pending = false;
+  const narrow = matchMedia('(max-width:460px)');
+  addEventListener('scroll', () => {
+    if (!narrow.matches || pending) return;
+    pending = true;
+    requestAnimationFrame(() => { pending = false; sync(); });
+  }, {passive:true});
+  narrow.addEventListener && narrow.addEventListener('change', sync);
+})();
+
 /* ---------- NAV SCROLL STATE (transparent-over-hero -> glass bar once scrolled) ---------- */
 (function(){
   const nav = document.querySelector('.nav');
@@ -904,35 +926,89 @@ document.querySelectorAll('.share-btn').forEach(btn => {
   });
 });
 
-/* ---------- LIGHTWEIGHT CANVAS HERO (no Three.js — P0/P1 scope) ---------- */
+/* ---------- HERO BULB GLIMMER (owner-approved canopy; subtle grouped warm glow) ----------
+   Glow points are extracted from the actual hero masters into assets/data/hero-bulbs.json,
+   so the glimmer sits on the real festoon bulbs. When the hero image changes, regenerate
+   that file. The photograph itself stays static. */
 (function(){
   const c = document.getElementById('hero-canvas'); if (!c) return;
-  const ctx = c.getContext('2d'); let w, h, pts = [], raf;
+  const hero = c.closest('.hero'); if (!hero) return;
+  const ctx = c.getContext('2d'); if (!ctx) return;
   const DPR = Math.min(window.devicePixelRatio || 1, 2);
-  const reduced = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-  function resize(){ w = c.width = innerWidth * DPR; h = c.height = innerHeight * DPR; c.style.width = innerWidth + 'px'; c.style.height = innerHeight + 'px'; }
-  function init(){
-    resize();
-    const n = Math.min(70, Math.floor(innerWidth / 22));
-    pts = Array.from({ length: n }, () => ({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * 0.25 * DPR, vy: (Math.random() - .5) * 0.25 * DPR }));
+  const motion = window.matchMedia('(prefers-reduced-motion:reduce)');
+  const mqMobile = window.matchMedia('(max-width:720px)');
+  const META = {
+    wide:     { iw: 4160, ih: 2340, apex: [0.496, 0.362], posY: 0.50 },
+    portrait: { iw: 1080, ih: 1920, apex: [0.496, 0.5193] }
+  };
+  let bulbs = null, w = 0, h = 0, raf = null, t0 = 0;
+  function key(){ return mqMobile.matches ? 'portrait' : 'wide'; }
+  function resize(){
+    const r = hero.getBoundingClientRect();
+    w = c.width = Math.round(r.width * DPR); h = c.height = Math.round(r.height * DPR);
+    c.style.width = r.width + 'px'; c.style.height = r.height + 'px';
   }
-  function draw(){
-    ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = 'rgba(120,200,240,0.6)'; ctx.strokeStyle = 'rgba(120,200,240,0.14)'; ctx.lineWidth = DPR;
-    for (let i = 0; i < pts.length; i++) {
-      const p = pts[i]; p.x += p.vx; p.y += p.vy;
-      if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1;
-      ctx.beginPath(); ctx.arc(p.x, p.y, 1.3 * DPR, 0, 6.283); ctx.fill();
-      for (let j = i + 1; j < pts.length; j++) {
-        const q = pts[j], dx = p.x - q.x, dy = p.y - q.y, d = dx * dx + dy * dy, max = (150 * DPR) ** 2;
-        if (d < max) { ctx.globalAlpha = 1 - d / max; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); ctx.globalAlpha = 1; }
-      }
+  /* replicate background-size:cover + background-position for the active image */
+  function cover(){
+    const m = META[key()]; const cw = w / DPR, ch = h / DPR;
+    if (key() === 'portrait'){
+      /* mobile CSS: background-size:100% auto, anchored top */
+      const scale = cw / m.iw;
+      return { m, ox: 0, oy: 0, scale };
     }
+    const scale = Math.max(cw / m.iw, ch / m.ih);
+    const dw = m.iw * scale, dh = m.ih * scale;
+    return { m, ox: (cw - dw) / 2, oy: (ch - dh) * m.posY, scale };
+  }
+  /* group: 10 angular sectors around the apex x 2 distance rings -> 20 groups that glow in turn */
+  function groupOf(x, y, apex){
+    const dx = x - apex[0], dy = y - apex[1];
+    const ang = (Math.atan2(dy, dx) + Math.PI * 2) % (Math.PI * 2);
+    const ring = Math.hypot(dx, dy) > 0.16 ? 1 : 0;
+    return Math.floor(ang / (Math.PI * 2) * 10) + ring * 10;
+  }
+  function draw(now){
+    if (!bulbs || motion.matches) return;
+    if (!t0) t0 = now;
+    const t = (now - t0) / 1000;
+    const k = key(); const { m, ox, oy, scale } = cover();
+    ctx.clearRect(0, 0, c.width, c.height);
+    ctx.globalCompositeOperation = 'lighter';
+    const pts = bulbs[k];
+    for (let i = 0; i < pts.length; i++){
+      const x = pts[i][0], y = pts[i][1];
+      const g = groupOf(x, y, m.apex);
+      /* slow wave: each group brightens in turn, one full sweep every 8s; per-bulb jitter keeps it organic */
+      const jitter = ((x * 917 + y * 613) % 1) * 0.9;
+      const phase = (t / 8) * Math.PI * 2 - g * (Math.PI * 2 / 20) - jitter;
+      const pulse = Math.pow(Math.max(0, Math.sin(phase)), 3);
+      const a = 0.55 * pulse;
+      if (a < 0.02) continue;
+      const px = (ox + x * m.iw * scale) * DPR, py = (oy + y * m.ih * scale) * DPR;
+      const size = Math.max(0.30, Math.min(1, scale / 0.38));
+      const rCore = 1.6 * DPR * size, rHalo = (5 + 6 * pulse) * DPR * size;
+      const grad = ctx.createRadialGradient(px, py, 0, px, py, rHalo);
+      grad.addColorStop(0, 'rgba(255,216,150,' + a + ')');
+      grad.addColorStop(0.45, 'rgba(255,196,110,' + (a * 0.5) + ')');
+      grad.addColorStop(1, 'rgba(255,180,90,0)');
+      ctx.fillStyle = grad;
+      ctx.beginPath(); ctx.arc(px, py, rHalo, 0, 6.283); ctx.fill();
+      ctx.fillStyle = 'rgba(255,230,180,' + Math.min(1, a * 1.2) + ')';
+      ctx.beginPath(); ctx.arc(px, py, rCore * (0.8 + 0.5 * pulse), 0, 6.283); ctx.fill();
+    }
+    ctx.globalCompositeOperation = 'source-over';
     raf = requestAnimationFrame(draw);
   }
-  init(); c.classList.add('in');
-  if (!reduced) draw(); else { draw(); cancelAnimationFrame(raf); }
-  let to; addEventListener('resize', () => { clearTimeout(to); to = setTimeout(init, 200); });
+  function start(){
+    if (raf) cancelAnimationFrame(raf);
+    if (!bulbs || motion.matches || document.hidden){ c.classList.remove('in'); return; }
+    resize(); c.classList.add('in'); raf = requestAnimationFrame(draw);
+  }
+  fetch('/assets/data/hero-bulbs.json').then(r => r.json()).then(j => { bulbs = j; start(); }).catch(() => {});
+  motion.addEventListener && motion.addEventListener('change', start);
+  document.addEventListener('visibilitychange', start);
+  let to; addEventListener('resize', () => { clearTimeout(to); to = setTimeout(start, 200); });
+  mqMobile.addEventListener && mqMobile.addEventListener('change', start);
 })();
 
 /* ---------- WEEK-1: send the same brief via WhatsApp ---------- */

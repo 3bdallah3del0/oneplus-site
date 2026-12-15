@@ -101,10 +101,27 @@ body::after{
 @media(min-width:721px){ .mobile-menu{ display:none; } }
 
 /* ---------- HERO ---------- */
-.hero{ position:relative; min-height:100svh; display:flex; flex-direction:column; justify-content:flex-end; padding:0 clamp(20px,5vw,64px) clamp(40px,7vh,80px); overflow:hidden; }
-#hero-canvas{ position:absolute; inset:0; width:100%; height:100%; z-index:0; opacity:0; transition:opacity 1.4s var(--ease); }
+.hero{ position:relative; min-height:100svh; display:flex; flex-direction:column; justify-content:flex-end; padding:0 clamp(20px,5vw,64px) clamp(40px,7vh,80px); overflow:hidden;
+  background:#0a0f1a url('/assets/img/hero-canopy-1920.jpg') center/cover no-repeat;
+  background-image:image-set(url('/assets/img/hero-canopy-1920.webp') type('image/webp'), url('/assets/img/hero-canopy-1920.jpg') type('image/jpeg'));
+}
+@media(max-width:720px){
+  .hero{
+    background-image:url('/assets/img/hero-canopy-portrait.jpg');
+    background-image:image-set(url('/assets/img/hero-canopy-portrait.webp') type('image/webp'), url('/assets/img/hero-canopy-portrait.jpg') type('image/jpeg'));
+    /* fit the full scene to the hero width, anchored top: no side crop, the band
+       of cabins stays fully visible; the dirt-toned base color extends below */
+    background-size:100% auto;
+    background-position:top center;
+    background-color:#171008;
+  }
+  /* Scene band ends around 118vw from the top, clear it before placing actions. */
+  .hero-intro{ min-height:calc(124vw - var(--mobile-hero-top)); }
+}
+#hero-canvas{ position:absolute; inset:0; width:100%; height:100%; z-index:1; opacity:0; transition:opacity 1.4s var(--ease); pointer-events:none; }
 #hero-canvas.in{ opacity:0.9; }
-.hero-veil{ position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, oklch(0.16 0.018 250/0.4) 0%, transparent 30%, oklch(0.16 0.018 250/0.85) 100%); pointer-events:none; }
+@media(prefers-reduced-motion:reduce){ #hero-canvas{ display:none; } }
+.hero-veil{ position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, oklch(0.16 0.018 250/0.45) 0%, oklch(0.16 0.018 250/0.18) 32%, oklch(0.16 0.018 250/0.92) 85%); pointer-events:none; }
 .hero-inner{ position:relative; z-index:2; max-width:var(--maxw); margin:0 auto; width:100%; }
 .hero-eyebrow{
   font-family:var(--font-mono); font-size:12px; letter-spacing:0.16em; text-transform:uppercase;
@@ -146,7 +163,8 @@ body::after{
   :root[dir="rtl"][lang="ar"] .hero :is(.hero-eyebrow,.hero-foot,h1 .line > span){ opacity:1; transform:none; }
 }
 .hero-foot{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:24px; opacity:0; transform:translateY(14px); animation:rise .9s var(--ease) .95s forwards; }
-.hero-sub{ font-size:clamp(15px,1.6vw,18px); color:var(--paper-dim); max-width:44ch; line-height:1.55; }
+.hero-wa{ text-shadow:0 1px 10px oklch(0.16 0.018 250/0.95), 0 0 4px oklch(0.16 0.018 250/0.9); }
+.hero-sub{ font-size:clamp(15px,1.6vw,18px); color:var(--paper); max-width:44ch; line-height:1.55; text-shadow:0 1px 14px oklch(0.16 0.018 250/0.95), 0 0 3px oklch(0.16 0.018 250/0.9); padding:12px 16px; margin:-12px -16px; border-radius:14px; background:oklch(0.16 0.018 250/0.55); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
 .hero-cta{
   display:inline-flex; align-items:center; gap:12px; font-family:var(--font-display); font-weight:600; font-size:15px;
   background:var(--cyan); color:var(--ink); text-decoration:none; padding:16px 26px; border-radius:100px;
@@ -160,8 +178,10 @@ body::after{
 /* On phones, put the headline and action first instead of bottom-aligning a full-screen hero. */
 @media(max-width:720px){
   .hero, :root[dir="rtl"][lang="ar"] .hero{
-    min-height:0; padding-block:clamp(112px,17svh,146px) 48px;
+    --mobile-hero-top:clamp(88px,24vw,140px);
+    min-height:0; padding-block:var(--mobile-hero-top) 48px;
   }
+  .hero-veil{ background:linear-gradient(180deg, transparent 44%, oklch(0.16 0.018 250/0.04) 53%, oklch(0.16 0.018 250/0.75) 78%, oklch(0.16 0.018 250/0.92) 100%); }
   .hero-eyebrow{ margin-bottom:22px; }
   .hero h1{ margin-bottom:24px; }
   .hero-foot{ gap:16px; }
@@ -639,19 +659,11 @@ a.lang-btn{ text-decoration:none; display:inline-flex; align-items:center; line-
   background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center;
   box-shadow:0 8px 28px oklch(0.16 0.018 250/0.45); transition:transform .35s var(--ease), background .3s;
 }
+@media(max-width:460px){
+  html.hero-fixed-clear:not(.hero-actions-passed) :is(.wa-float,.chat-fab){ visibility:hidden; pointer-events:none; }
+  .hero-wa{ min-height:44px; align-content:center; text-underline-offset:4px; }
+}
 .wa-float:hover{ transform:translateY(-3px); background:#1FB857; }
 .wa-float:focus-visible{ outline:2px solid var(--cyan); outline-offset:3px; }
 .wa-float svg{ width:30px; height:30px; }
 .sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
-
-/* ---------- MEDIA PROTECTION (owner directive 2026-12-15) ---------- */
-/* Removes the iOS long-press "Save image" callout and selection highlight on
-   project media. Companion to the contextmenu/dragstart/nodownload deterrents
-   in site.js. Display stays pixel-clean; this only blocks one-tap saving. */
-.project-gallery img, .project-gallery video,
-.project-hero-img img, .project-hero-img video,
-.work-media, .work-grid img, .work-grid video {
-  -webkit-touch-callout: none;
-  -webkit-user-select: none;
-  user-select: none;
-}
