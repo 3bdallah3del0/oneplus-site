@@ -115,13 +115,12 @@ body::after{
     background-position:top center;
     background-color:#171008;
   }
-  /* spread hero content over the scene: headline in the sky zone, actions below
-     the cabin band, with the festoon band left clear in the middle */
-  .hero-inner{ min-height:calc(177.78vw - 150px); display:flex; flex-direction:column; }
-  .hero-foot{ margin-top:auto; }
+  /* Scene band ends around 118vw from the top, clear it before placing actions. */
+  .hero-intro{ min-height:calc(124vw - var(--mobile-hero-top)); }
 }
 #hero-canvas{ position:absolute; inset:0; width:100%; height:100%; z-index:1; opacity:0; transition:opacity 1.4s var(--ease); pointer-events:none; }
 #hero-canvas.in{ opacity:0.9; }
+@media(prefers-reduced-motion:reduce){ #hero-canvas{ display:none; } }
 .hero-veil{ position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, oklch(0.16 0.018 250/0.45) 0%, oklch(0.16 0.018 250/0.18) 32%, oklch(0.16 0.018 250/0.92) 85%); pointer-events:none; }
 .hero-inner{ position:relative; z-index:2; max-width:var(--maxw); margin:0 auto; width:100%; }
 .hero-eyebrow{
@@ -179,8 +178,10 @@ body::after{
 /* On phones, put the headline and action first instead of bottom-aligning a full-screen hero. */
 @media(max-width:720px){
   .hero, :root[dir="rtl"][lang="ar"] .hero{
-    min-height:0; padding-block:clamp(112px,17svh,146px) 48px;
+    --mobile-hero-top:clamp(88px,24vw,140px);
+    min-height:0; padding-block:var(--mobile-hero-top) 48px;
   }
+  .hero-veil{ background:linear-gradient(180deg, transparent 44%, oklch(0.16 0.018 250/0.04) 53%, oklch(0.16 0.018 250/0.75) 78%, oklch(0.16 0.018 250/0.92) 100%); }
   .hero-eyebrow{ margin-bottom:22px; }
   .hero h1{ margin-bottom:24px; }
   .hero-foot{ gap:16px; }

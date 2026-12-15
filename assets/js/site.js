@@ -911,13 +911,13 @@ document.querySelectorAll('.share-btn').forEach(btn => {
 (function(){
   const c = document.getElementById('hero-canvas'); if (!c) return;
   const hero = c.closest('.hero'); if (!hero) return;
-  const ctx = c.getContext('2d');
+  const ctx = c.getContext('2d'); if (!ctx) return;
   const DPR = Math.min(window.devicePixelRatio || 1, 2);
-  const reduced = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const motion = window.matchMedia('(prefers-reduced-motion:reduce)');
   const mqMobile = window.matchMedia('(max-width:720px)');
   const META = {
     wide:     { iw: 4160, ih: 2340, apex: [0.496, 0.362], posY: 0.50 },
-    portrait: { iw: 756,  ih: 1344, apex: [0.500, 0.510], posY: 0.50 }
+    portrait: { iw: 1080, ih: 1920, apex: [0.496, 0.5193] }
   };
   let bulbs = null, w = 0, h = 0, raf = null, t0 = 0;
   function key(){ return mqMobile.matches ? 'portrait' : 'wide'; }
@@ -946,7 +946,7 @@ document.querySelectorAll('.share-btn').forEach(btn => {
     return Math.floor(ang / (Math.PI * 2) * 10) + ring * 10;
   }
   function draw(now){
-    if (!bulbs) return;
+    if (!bulbs || motion.matches) return;
     if (!t0) t0 = now;
     const t = (now - t0) / 1000;
     const k = key(); const { m, ox, oy, scale } = cover();
@@ -960,23 +960,31 @@ document.querySelectorAll('.share-btn').forEach(btn => {
       const jitter = ((x * 917 + y * 613) % 1) * 0.9;
       const phase = (t / 8) * Math.PI * 2 - g * (Math.PI * 2 / 20) - jitter;
       const pulse = Math.pow(Math.max(0, Math.sin(phase)), 3);
-      const a = 0.10 + 0.55 * pulse;
+      const a = 0.55 * pulse;
+      if (a < 0.02) continue;
       const px = (ox + x * m.iw * scale) * DPR, py = (oy + y * m.ih * scale) * DPR;
-      const rCore = 2.0 * DPR, rHalo = (6 + 7 * pulse) * DPR;
+      const size = Math.max(0.30, Math.min(1, scale / 0.38));
+      const rCore = 1.6 * DPR * size, rHalo = (5 + 6 * pulse) * DPR * size;
       const grad = ctx.createRadialGradient(px, py, 0, px, py, rHalo);
       grad.addColorStop(0, 'rgba(255,216,150,' + a + ')');
       grad.addColorStop(0.45, 'rgba(255,196,110,' + (a * 0.5) + ')');
       grad.addColorStop(1, 'rgba(255,180,90,0)');
       ctx.fillStyle = grad;
       ctx.beginPath(); ctx.arc(px, py, rHalo, 0, 6.283); ctx.fill();
-      ctx.fillStyle = 'rgba(255,230,180,' + Math.min(1, a + 0.15) + ')';
+      ctx.fillStyle = 'rgba(255,230,180,' + Math.min(1, a * 1.2) + ')';
       ctx.beginPath(); ctx.arc(px, py, rCore * (0.8 + 0.5 * pulse), 0, 6.283); ctx.fill();
     }
     ctx.globalCompositeOperation = 'source-over';
-    if (!reduced) raf = requestAnimationFrame(draw);
+    raf = requestAnimationFrame(draw);
   }
-  function start(){ if (raf) cancelAnimationFrame(raf); resize(); raf = requestAnimationFrame(draw); }
-  fetch('/assets/data/hero-bulbs.json').then(r => r.json()).then(j => { bulbs = j; c.classList.add('in'); start(); }).catch(() => {});
+  function start(){
+    if (raf) cancelAnimationFrame(raf);
+    if (!bulbs || motion.matches || document.hidden){ c.classList.remove('in'); return; }
+    resize(); c.classList.add('in'); raf = requestAnimationFrame(draw);
+  }
+  fetch('/assets/data/hero-bulbs.json').then(r => r.json()).then(j => { bulbs = j; start(); }).catch(() => {});
+  motion.addEventListener && motion.addEventListener('change', start);
+  document.addEventListener('visibilitychange', start);
   let to; addEventListener('resize', () => { clearTimeout(to); to = setTimeout(start, 200); });
   mqMobile.addEventListener && mqMobile.addEventListener('change', start);
 })();
