@@ -387,6 +387,7 @@ loadNews();
         var match = scope === '/' ? (here === '/') : (here === scope || here.indexOf(scope) === 0);
         if (!match) continue;
         var shipped = e.shipped === true || e.status === 'shipped';
+        if (!shipped && e.status && e.status !== 'running') continue; // honor paused/draft experiments
         var v = shipped ? 'B' : ((hashStr(sid + '|' + e.slug) % 100) < (e.split || 50) ? 'B' : 'A');
         if (!shipped){ expAssignments[e.slug] = v; if (!assignedExp){ assignedExp = e.slug; assignedVariant = v; } }
         if (v !== 'B' || !Array.isArray(e.changes)) continue;
