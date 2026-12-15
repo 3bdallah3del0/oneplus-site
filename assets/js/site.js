@@ -61,15 +61,26 @@ applyLang();
   menu.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', close));
 })();
 
-/* The hero already has a WhatsApp link. On narrow phones, keep the floating
-   duplicate out of the way while the hero actions are on screen. */
+/* On narrow homepages, keep both fixed controls clear of the hero cards.
+   The inline WhatsApp link stays available while the hero is visible. */
 (function(){
-  const floating = document.querySelector('.wa-float');
   const paths = document.querySelector('.hero-paths');
-  if (!floating || !paths || !window.IntersectionObserver) return;
-  new IntersectionObserver(([entry]) => {
-    floating.classList.toggle('wa-float-hero-clear', entry.isIntersecting);
-  }).observe(paths);
+  if (!paths || !window.IntersectionObserver) return;
+  const root = document.documentElement;
+  const sync = () => root.classList.toggle('hero-actions-passed', paths.getBoundingClientRect().bottom <= 0);
+  sync();
+  new IntersectionObserver(sync).observe(paths);
+  addEventListener('pageshow', sync);
+  // Reconcile scroll jumps that can move the cards from below to above the viewport
+  // between observer deliveries, without reading geometry on every desktop scroll.
+  let pending = false;
+  const narrow = matchMedia('(max-width:460px)');
+  addEventListener('scroll', () => {
+    if (!narrow.matches || pending) return;
+    pending = true;
+    requestAnimationFrame(() => { pending = false; sync(); });
+  }, {passive:true});
+  narrow.addEventListener && narrow.addEventListener('change', sync);
 })();
 
 /* ---------- NAV SCROLL STATE (transparent-over-hero -> glass bar once scrolled) ---------- */
