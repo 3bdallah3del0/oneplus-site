@@ -1077,13 +1077,45 @@ function sendFormWhatsApp(e){
 
 /* ---------- PROVA click-to-play facades: YouTube opens in a full-screen player ---------- */
 (function(){
-  let box = null, lastFocus = null, closing = false;
+  let box = null, lastFocus = null, closing = false, inerted = [];
+  function trapOn(){
+    inerted = [];
+    Array.from(document.body.children).forEach(el => {
+      if (el === box || el.tagName === 'SCRIPT' || el.tagName === 'NOSCRIPT') return;
+      inerted.push({ el, inert: el.hasAttribute('inert'), aria: el.getAttribute('aria-hidden') });
+      el.setAttribute('inert', ''); el.setAttribute('aria-hidden', 'true');
+    });
+  }
+  function trapOff(){
+    inerted.forEach(r => {
+      if (!r.inert) r.el.removeAttribute('inert');
+      if (r.aria === null) r.el.removeAttribute('aria-hidden'); else r.el.setAttribute('aria-hidden', r.aria);
+    });
+    inerted = [];
+  }
+  function onFocusIn(e){
+    if (box && !box.contains(e.target)) { const c = box.querySelector('.yt-full-close'); if (c) c.focus({ preventScroll: true }); }
+  }
+  function onTab(e){
+    if (e.key !== 'Tab' || !box) return;
+    const c = box.querySelector('.yt-full-close'), f = box.querySelector('iframe');
+    const a = document.activeElement;
+    // Keep Tab / Shift+Tab inside the dialog: close button <-> frame.
+    if (!box.contains(a)) { e.preventDefault(); c.focus({ preventScroll: true }); return; }
+    if (a === c && e.shiftKey) { e.preventDefault(); f.focus({ preventScroll: true }); }
+    else if (a === f && !e.shiftKey) { e.preventDefault(); c.focus({ preventScroll: true }); }
+    else if (a === c && !e.shiftKey) { e.preventDefault(); f.focus({ preventScroll: true }); }
+    else if (a === f && e.shiftKey) { e.preventDefault(); c.focus({ preventScroll: true }); }
+  }
   function lockScroll(on){ document.documentElement.classList.toggle('yt-lock', on); }
   function close(){
     if (!box || closing) return;
     closing = true;
     const b = box; box = null;
     document.removeEventListener('keydown', onKey, true);
+    document.removeEventListener('keydown', onTab, true);
+    document.removeEventListener('focusin', onFocusIn, true);
+    trapOff();
     try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch (e) {}
     try { if (document.fullscreenElement === b && document.exitFullscreen) document.exitFullscreen(); } catch (e) {}
     b.remove();
@@ -1122,12 +1154,16 @@ function sendFormWhatsApp(e){
     ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen';
     ifr.allowFullscreen = true;
     ifr.title = 'ONE+ Prova on YouTube';
+    ifr.tabIndex = 0;
     stage.appendChild(ifr);
     box.addEventListener('click', ev => { if (ev.target === box || ev.target === stage) close(); });
-    box.appendChild(stage); box.appendChild(x);
+    box.appendChild(x); box.appendChild(stage);
     document.body.appendChild(box);
+    trapOn();
     lockScroll(true);
     document.addEventListener('keydown', onKey, true);
+    document.addEventListener('keydown', onTab, true);
+    document.addEventListener('focusin', onFocusIn, true);
     // Native fullscreen where the browser allows it; the fixed overlay is the fallback (e.g. iPhone Safari).
     try {
       const rf = box.requestFullscreen || box.webkitRequestFullscreen;
