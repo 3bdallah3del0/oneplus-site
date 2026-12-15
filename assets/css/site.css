@@ -101,7 +101,16 @@ body::after{
 @media(min-width:721px){ .mobile-menu{ display:none; } }
 
 /* ---------- HERO ---------- */
-.hero{ position:relative; min-height:100svh; display:flex; flex-direction:column; justify-content:flex-end; padding:0 clamp(20px,5vw,64px) clamp(40px,7vh,80px); overflow:hidden; }
+.hero{ position:relative; min-height:100svh; display:flex; flex-direction:column; justify-content:flex-end; padding:0 clamp(20px,5vw,64px) clamp(40px,7vh,80px); overflow:hidden;
+  background:#0a0f1a url('/assets/img/hero-saif-samra-1920.jpg') center/cover no-repeat;
+  background-image:image-set(url('/assets/img/hero-saif-samra-1920.webp') type('image/webp'), url('/assets/img/hero-saif-samra-1920.jpg') type('image/jpeg'));
+}
+@media(max-width:720px){
+  .hero{
+    background-image:url('/assets/img/hero-saif-samra-1080.jpg');
+    background-image:image-set(url('/assets/img/hero-saif-samra-1080.webp') type('image/webp'), url('/assets/img/hero-saif-samra-1080.jpg') type('image/jpeg'));
+  }
+}
 #hero-canvas{ position:absolute; inset:0; width:100%; height:100%; z-index:0; opacity:0; transition:opacity 1.4s var(--ease); }
 #hero-canvas.in{ opacity:0.9; }
 .hero-veil{ position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, oklch(0.16 0.018 250/0.45) 0%, oklch(0.16 0.018 250/0.18) 32%, oklch(0.16 0.018 250/0.92) 85%); pointer-events:none; }
@@ -146,7 +155,7 @@ body::after{
   :root[dir="rtl"][lang="ar"] .hero :is(.hero-eyebrow,.hero-foot,h1 .line > span){ opacity:1; transform:none; }
 }
 .hero-foot{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:24px; opacity:0; transform:translateY(14px); animation:rise .9s var(--ease) .95s forwards; }
-.hero-sub{ font-size:clamp(15px,1.6vw,18px); color:var(--paper-dim); max-width:44ch; line-height:1.55; text-shadow:0 1px 14px oklch(0.16 0.018 250/0.95), 0 0 3px oklch(0.16 0.018 250/0.9); }
+.hero-sub{ font-size:clamp(15px,1.6vw,18px); color:var(--paper); max-width:44ch; line-height:1.55; text-shadow:0 1px 14px oklch(0.16 0.018 250/0.95), 0 0 3px oklch(0.16 0.018 250/0.9); padding:12px 16px; margin:-12px -16px; border-radius:14px; background:oklch(0.16 0.018 250/0.55); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
 .hero-cta{
   display:inline-flex; align-items:center; gap:12px; font-family:var(--font-display); font-weight:600; font-size:15px;
   background:var(--cyan); color:var(--ink); text-decoration:none; padding:16px 26px; border-radius:100px;
