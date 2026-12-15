@@ -127,6 +127,35 @@
     "header": "/assets/img/projects/entertainment-games/poster.webp"
   },
   {
+    "slug": "recode-othaim",
+    "client": "Recode/Othaim",
+    "event_type": "retail display",
+    "media": [
+      {
+        "url": "/assets/img/projects/recode-othaim/1.webp",
+        "role": "header",
+        "type": "image"
+      },
+      {
+        "url": "/assets/img/projects/recode-othaim/2.webp",
+        "role": "gallery",
+        "type": "image"
+      },
+      {
+        "url": "/assets/img/projects/recode-othaim/3.webp",
+        "role": "gallery",
+        "type": "image"
+      },
+      {
+        "url": "/assets/img/projects/recode-othaim/walkthrough.mp4",
+        "role": "gallery",
+        "type": "video",
+        "poster": "/assets/img/projects/recode-othaim/poster.jpg"
+      }
+    ],
+    "header": "/assets/img/projects/recode-othaim/1.webp"
+  },
+  {
     "slug": "race-track-1-vr87",
     "client": "Race track",
     "event_type": "event",
