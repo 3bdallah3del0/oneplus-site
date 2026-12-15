@@ -102,31 +102,6 @@
     "header": "/assets/img/projects/heritage/1.webp"
   },
   {
-    "slug": "entertainment-games",
-    "client": "Outdoor carnival games",
-    "event_type": "activation",
-    "area": "Riyadh",
-    "media": [
-      {
-        "url": "/assets/img/projects/entertainment-games/poster.webp",
-        "role": "header",
-        "type": "image"
-      },
-      {
-        "url": "/assets/img/projects/entertainment-games/2.webp",
-        "role": "gallery",
-        "type": "image"
-      },
-      {
-        "url": "/assets/img/projects/entertainment-games/walkthrough.mp4",
-        "role": "gallery",
-        "type": "video",
-        "poster": "/assets/img/projects/entertainment-games/poster.webp"
-      }
-    ],
-    "header": "/assets/img/projects/entertainment-games/poster.webp"
-  },
-  {
     "slug": "recode-othaim",
     "client": "Recode/Othaim",
     "event_type": "retail display",
