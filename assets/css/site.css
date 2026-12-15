@@ -710,6 +710,7 @@ a.lang-btn{ text-decoration:none; display:inline-flex; align-items:center; line-
 .prova-facade-note{ font-family:var(--font-mono); font-size:11px; color:var(--paper-dim); }
 .prova-shorts-title{ font-family:var(--font-display); font-weight:600; font-size:18px; letter-spacing:-0.01em; margin:0 0 12px; }
 .prova-shorts-row{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.prova-shorts-row > *{ min-width:0; }
 .prova-short{ aspect-ratio:9/16; padding:12px; gap:8px; }
 .prova-short .prova-play{ width:44px; height:44px; }
 .prova-short .prova-play svg{ width:18px; height:18px; }
