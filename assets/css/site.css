@@ -109,7 +109,7 @@ body::after{
   .hero{
     background-image:url('/assets/img/hero-saif-samra-portrait.jpg');
     background-image:image-set(url('/assets/img/hero-saif-samra-portrait.webp') type('image/webp'), url('/assets/img/hero-saif-samra-portrait.jpg') type('image/jpeg'));
-    background-position:center 38%;
+    background-position:center;
   }
 }
 #hero-canvas{ position:absolute; inset:0; width:100%; height:100%; z-index:1; opacity:0; transition:opacity 1.4s var(--ease); pointer-events:none; }

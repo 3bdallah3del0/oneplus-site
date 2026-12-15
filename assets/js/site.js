@@ -917,7 +917,7 @@ document.querySelectorAll('.share-btn').forEach(btn => {
   const mqMobile = window.matchMedia('(max-width:720px)');
   const META = {
     wide:     { iw: 4160, ih: 2340, apex: [0.496, 0.362], posY: 0.50 },
-    portrait: { iw: 756,  ih: 1344, apex: [0.503, 0.400], posY: 0.38 }
+    portrait: { iw: 756,  ih: 1344, apex: [0.500, 0.510], posY: 0.50 }
   };
   let bulbs = null, w = 0, h = 0, raf = null, t0 = 0;
   function key(){ return mqMobile.matches ? 'portrait' : 'wide'; }
