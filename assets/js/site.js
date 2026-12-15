@@ -7,7 +7,7 @@
 // copying/misattribution takes real effort instead of one click. Delegated on `document`
 // so it also covers the homepage's #work-grid cards, which are injected by JS after this
 // script runs (loadProjects() below), not present in the initial DOM.
-const MEDIA_PROTECT_SELECTOR = '.project-gallery, .project-hero-img, .jarir-hero img, .work-media, .work-grid';
+const MEDIA_PROTECT_SELECTOR = '.project-gallery, .project-hero-img, .jarir-hero img, .case-hero img, .work-media, .work-grid';
 document.addEventListener('contextmenu', e => {
   if (e.target.closest(MEDIA_PROTECT_SELECTOR)) e.preventDefault();
 });
