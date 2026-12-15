@@ -382,10 +382,11 @@ loadNews();
     try {
       if (new URLSearchParams(location.search).get('team') === '1') {
         localStorage.setItem('oneplus_team', '1');
+        document.cookie = 'oneplus_team=1; max-age=31536000; path=/; SameSite=Lax';
         history.replaceState(null, '', location.pathname + (location.hash || ''));
       }
     } catch (e) {}
-    if (localStorage.getItem('oneplus_team') === '1') return;
+    if (localStorage.getItem('oneplus_team') === '1' || /(?:^|; )oneplus_team=1(?:;|$)/.test(document.cookie)) return;
     var EP = 'https://n8n.oneplusevents.com/webhook/web-pageview';
     var sid = sessionStorage.getItem('op_sid');
     if (!sid) {
