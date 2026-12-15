@@ -659,6 +659,10 @@ a.lang-btn{ text-decoration:none; display:inline-flex; align-items:center; line-
   background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center;
   box-shadow:0 8px 28px oklch(0.16 0.018 250/0.45); transition:transform .35s var(--ease), background .3s;
 }
+@media(max-width:460px){
+  .wa-float.wa-float-hero-clear:not(:focus){ visibility:hidden; pointer-events:none; }
+  .hero-wa{ min-height:44px; align-content:center; text-underline-offset:4px; }
+}
 .wa-float:hover{ transform:translateY(-3px); background:#1FB857; }
 .wa-float:focus-visible{ outline:2px solid var(--cyan); outline-offset:3px; }
 .wa-float svg{ width:30px; height:30px; }

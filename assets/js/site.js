@@ -61,6 +61,17 @@ applyLang();
   menu.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', close));
 })();
 
+/* The hero already has a WhatsApp link. On narrow phones, keep the floating
+   duplicate out of the way while the hero actions are on screen. */
+(function(){
+  const floating = document.querySelector('.wa-float');
+  const paths = document.querySelector('.hero-paths');
+  if (!floating || !paths || !window.IntersectionObserver) return;
+  new IntersectionObserver(([entry]) => {
+    floating.classList.toggle('wa-float-hero-clear', entry.isIntersecting);
+  }).observe(paths);
+})();
+
 /* ---------- NAV SCROLL STATE (transparent-over-hero -> glass bar once scrolled) ---------- */
 (function(){
   const nav = document.querySelector('.nav');
