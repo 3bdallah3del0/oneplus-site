@@ -6,12 +6,6 @@
     "area": "Abha",
     "media": [
       {
-        "url": "/assets/img/projects/saif-samra/cabins-dusk.mp4",
-        "role": "gallery",
-        "type": "video",
-        "poster": "/assets/img/projects/saif-samra/cabins-dusk-poster.jpg"
-      },
-      {
         "url": "/assets/img/projects/saif-samra/header.webp",
         "role": "header",
         "type": "image"
@@ -30,6 +24,12 @@
         "url": "/assets/img/projects/saif-samra/festoon-booths.webp",
         "role": "gallery",
         "type": "image"
+      },
+      {
+        "url": "/assets/img/projects/saif-samra/cabins-dusk.mp4",
+        "role": "gallery",
+        "type": "video",
+        "poster": "/assets/img/projects/saif-samra/cabins-dusk-poster.jpg"
       }
     ],
     "header": "/assets/img/projects/saif-samra/header.webp"
@@ -109,12 +109,6 @@
     "area": "Riyadh",
     "media": [
       {
-        "url": "/assets/img/projects/entertainment-games/walkthrough.mp4",
-        "role": "gallery",
-        "type": "video",
-        "poster": "/assets/img/projects/entertainment-games/poster.webp"
-      },
-      {
         "url": "/assets/img/projects/entertainment-games/poster.webp",
         "role": "header",
         "type": "image"
@@ -123,6 +117,12 @@
         "url": "/assets/img/projects/entertainment-games/2.webp",
         "role": "gallery",
         "type": "image"
+      },
+      {
+        "url": "/assets/img/projects/entertainment-games/walkthrough.mp4",
+        "role": "gallery",
+        "type": "video",
+        "poster": "/assets/img/projects/entertainment-games/poster.webp"
       }
     ],
     "header": "/assets/img/projects/entertainment-games/poster.webp"
