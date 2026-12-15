@@ -1075,16 +1075,67 @@ function sendFormWhatsApp(e){
   return false;
 }
 
-/* ---------- PROVA click-to-play facades (YouTube loads only on tap) ---------- */
-document.addEventListener('click', e => {
-  const f = e.target.closest('.prova-facade');
-  if (!f || !f.dataset.list) return;
-  const idx = f.dataset.index ? `&index=${f.dataset.index}` : '';
-  const ifr = document.createElement('iframe');
-  ifr.className = f.className;
-  ifr.src = f.dataset.vid ? `https://www.youtube-nocookie.com/embed/${f.dataset.vid}?autoplay=1&rel=0` : `https://www.youtube-nocookie.com/embed/videoseries?list=${f.dataset.list}&autoplay=1${idx}`;
-  ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-  ifr.allowFullscreen = true;
-  ifr.title = 'ONE+ Prova on YouTube';
-  f.replaceWith(ifr);
-});
+/* ---------- PROVA click-to-play facades: YouTube opens in a full-screen player ---------- */
+(function(){
+  let box = null, lastFocus = null, closing = false;
+  function lockScroll(on){ document.documentElement.classList.toggle('yt-lock', on); }
+  function close(){
+    if (!box || closing) return;
+    closing = true;
+    const b = box; box = null;
+    document.removeEventListener('keydown', onKey, true);
+    try { if (document.fullscreenElement === b && document.exitFullscreen) document.exitFullscreen(); } catch (e) {}
+    b.remove();
+    lockScroll(false);
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus({ preventScroll: true }); } catch (e) {} }
+    closing = false;
+  }
+  function onKey(e){ if (e.key === 'Escape') { e.preventDefault(); close(); } }
+  document.addEventListener('fullscreenchange', () => {
+    // Leaving native fullscreen (Esc or system gesture) also returns to the page.
+    if (box && !document.fullscreenElement && box.dataset.native === '1') close();
+  });
+  document.addEventListener('click', e => {
+    const f = e.target.closest('.prova-facade');
+    if (!f || !f.dataset.list) return;
+    e.preventDefault();
+    if (box) close();
+    const isAR = document.documentElement.lang === 'ar' || document.documentElement.dir === 'rtl';
+    const idx = f.dataset.index ? `&index=${f.dataset.index}` : '';
+    const src = f.dataset.vid ? `https://www.youtube-nocookie.com/embed/${f.dataset.vid}?autoplay=1&rel=0&playsinline=1` : `https://www.youtube-nocookie.com/embed/videoseries?list=${f.dataset.list}&autoplay=1&playsinline=1${idx}`;
+    lastFocus = f;
+    box = document.createElement('div');
+    box.className = 'yt-full' + (f.classList.contains('prova-short') ? ' yt-full-short' : '');
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.setAttribute('aria-label', isAR ? 'مشغّل الفيديو' : 'Video player');
+    const x = document.createElement('button');
+    x.type = 'button'; x.className = 'yt-full-close';
+    x.setAttribute('aria-label', isAR ? 'إغلاق الفيديو' : 'Close video');
+    x.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
+    x.addEventListener('click', close);
+    const stage = document.createElement('div');
+    stage.className = 'yt-full-stage';
+    const ifr = document.createElement('iframe');
+    ifr.src = src;
+    ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+    ifr.allowFullscreen = true;
+    ifr.title = 'ONE+ Prova on YouTube';
+    stage.appendChild(ifr);
+    box.addEventListener('click', ev => { if (ev.target === box || ev.target === stage) close(); });
+    box.appendChild(stage); box.appendChild(x);
+    document.body.appendChild(box);
+    lockScroll(true);
+    document.addEventListener('keydown', onKey, true);
+    // Native fullscreen where the browser allows it; the fixed overlay is the fallback (e.g. iPhone Safari).
+    try {
+      const rf = box.requestFullscreen || box.webkitRequestFullscreen;
+      if (rf) {
+        const r = rf.call(box);
+        box.dataset.native = '1';
+        if (r && r.catch) r.catch(() => { if (box) box.dataset.native = '0'; });
+      }
+    } catch (err) { box.dataset.native = '0'; }
+    x.focus({ preventScroll: true });
+  });
+})();
