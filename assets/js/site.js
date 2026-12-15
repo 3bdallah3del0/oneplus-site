@@ -149,15 +149,41 @@ function applyFilter(){
     item.classList.toggle('filtered-out', !match);
   });
 }
+/* ---------- HOMEPAGE CURATION (owner-approved) ----------
+   Order/covers/visibility are enforced here, not in data/projects.json, so a
+   WEB_Project_Sync regeneration cannot overwrite the curation. Hidden projects
+   keep their /work/ pages; they only leave the homepage grid. */
+const CURATED_ORDER = ['saif-samra-1-ss15','sela-1oedd4','arma-booth-1-kvzf','hublot-1-fb8b','giftedness-and-creativity-1-eqwv','ittihad-1-wual','modon-1-qqso','race-track-1-vr87','ministry-of-sport-101dfo'];
+const HOME_HIDDEN = new Set(['freshly-10uqea']);
+const HOME_COVERS = {
+  "race-track-1-vr87": "https://media.oneplusevents.com/projects/1-Vr87X6S6-2I1iuoAS7xkBrukRoNywHI/1TVtrbgJvypvMPXohv2a-azwGTj5E6Z67.webp",
+  "hublot-1-fb8b": "https://media.oneplusevents.com/projects/1-FB8B4ZLpP52Z2Szs9Wv6SrnQLL6ZXnv/1EYeX2uNeuAgi-Bx3VpE8kC8FGN_uh7It.webp",
+  "ministry-of-sport-101dfo": "https://media.oneplusevents.com/projects/101DfOXzCfnUARHGrLmTnd4NfWv9zdXvB/1bKGamjeSF0Z8G93v03jWabMvti8POSKA.webp",
+  "arma-booth-1-kvzf": "https://media.oneplusevents.com/projects/1-KVZfE-ZYf_VXOKv0ufLID_aMXdkLrK-/1ujGiYoKes1FobdpqBl4S63HQIID7TCOI.webp",
+  "giftedness-and-creativity-1-eqwv": "https://media.oneplusevents.com/projects/1-EqWvn9hZTTNaye1DaLwZIKHcnwZRkm5/1XlmGoRSksf7-JxkPiVb9PHn_F2CKMy1-.webp",
+  "modon-1-qqso": "https://media.oneplusevents.com/projects/1-qQsOSdBBZhub1vA4eq81UJkoNDc_cYU/1NbAcezp9YcvNHQKgvB1tCkZcFN5i-iVN.webp",
+  "freshly-10uqea": "https://media.oneplusevents.com/projects/10uQeAFTqWrZ0p0kf76N-PP60Jmt1ArTW/1qiGwyaSY-vV9Ffov5JOhVLQPhWtBcGDT.webp",
+  "ittihad-1-wual": "https://media.oneplusevents.com/projects/1-WuAL5KjFLkCaLPzzEXz-uM7nw2JZuug/1jepDA7B5UTXV-Jtjd-9m9-AT-68URnca.webp",
+  "sela-1oedd4": "https://media.oneplusevents.com/projects/1OEdd437wQCneJdBnxauX_K4fVvTdhZ28/1HqbI5dRh9qvee-8He6fB-n3Jy-FY-odB.webp"
+};
+const HOME_FEATURED = new Set(['saif-samra-1-ss15']);
+function curatedProjects(){
+  return PROJECTS
+    .filter(p => !HOME_HIDDEN.has(p.slug))
+    .map((p, i) => [CURATED_ORDER.indexOf(p.slug), i, p])
+    .sort((a, b) => ((a[0]<0?999:a[0])-(b[0]<0?999:b[0])) || a[1]-b[1])
+    .map(x => x[2]);
+}
 function renderProjects(){
   const grid = document.getElementById('work-grid');
   if (!grid || !PROJECTS.length) return;
-  grid.innerHTML = PROJECTS.map((p, i) => {
-    const wide = p.featured ? ' wide' : '';
+  grid.innerHTML = curatedProjects().map((p, i) => {
+    const wide = (p.featured || HOME_FEATURED.has(p.slug)) ? ' wide' : '';
     // media[0] is a plain URL string for the 9 hand-built launch projects, or a richer
     // {type, role, url, poster_url} object for anything synced later by WEB_Project_Sync.
     const first = p.media && p.media[0];
-    const img = typeof first === 'string' ? first : (first ? (first.poster_url || first.url || '') : '');
+    let img = typeof first === 'string' ? first : (first ? (first.poster_url || first.url || '') : '');
+    if (HOME_COVERS[p.slug]) img = HOME_COVERS[p.slug];
     const evType = projectEvType(p);
     return `<a class="work-item${wide} reveal" href="/work/${p.slug}/" data-evtype="${evType.replace(/"/g,'&quot;')}">
       <img class="work-media" alt="${p.client}" src="${img}" loading="${i < 2 ? 'eager' : 'lazy'}" width="800" height="550"/>
