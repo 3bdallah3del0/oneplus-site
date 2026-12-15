@@ -1063,7 +1063,7 @@ document.addEventListener('click', e => {
   if (!f || !f.dataset.list) return;
   const idx = f.dataset.index ? `&index=${f.dataset.index}` : '';
   const ifr = document.createElement('iframe');
-  ifr.src = `https://www.youtube-nocookie.com/embed/videoseries?list=${f.dataset.list}&autoplay=1${idx}`;
+  ifr.src = f.dataset.vid ? `https://www.youtube-nocookie.com/embed/${f.dataset.vid}?autoplay=1&rel=0` : `https://www.youtube-nocookie.com/embed/videoseries?list=${f.dataset.list}&autoplay=1${idx}`;
   ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
   ifr.allowFullscreen = true;
   ifr.title = 'ONE+ Prova on YouTube';
