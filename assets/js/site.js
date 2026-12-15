@@ -929,6 +929,11 @@ document.querySelectorAll('.share-btn').forEach(btn => {
   /* replicate background-size:cover + background-position for the active image */
   function cover(){
     const m = META[key()]; const cw = w / DPR, ch = h / DPR;
+    if (key() === 'portrait'){
+      /* mobile CSS: background-size:100% auto, anchored top */
+      const scale = cw / m.iw;
+      return { m, ox: 0, oy: 0, scale };
+    }
     const scale = Math.max(cw / m.iw, ch / m.ih);
     const dw = m.iw * scale, dh = m.ih * scale;
     return { m, ox: (cw - dw) / 2, oy: (ch - dh) * m.posY, scale };
