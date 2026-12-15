@@ -981,12 +981,13 @@ document.querySelectorAll('.share-btn').forEach(btn => {
       /* slow wave: each group brightens in turn, one full sweep every 8s; per-bulb jitter keeps it organic */
       const jitter = ((x * 917 + y * 613) % 1) * 0.9;
       const phase = (t / 8) * Math.PI * 2 - g * (Math.PI * 2 / 20) - jitter;
-      const pulse = Math.pow(Math.max(0, Math.sin(phase)), 3);
-      const a = 0.55 * pulse;
+      const wideView = (k === 'wide');
+      const pulse = Math.pow(Math.max(0, Math.sin(phase)), wideView ? 2 : 3);
+      const a = (wideView ? 0.9 : 0.55) * pulse;
       if (a < 0.02) continue;
       const px = (ox + x * m.iw * scale) * DPR, py = (oy + y * m.ih * scale) * DPR;
       const size = Math.max(0.30, Math.min(1, scale / 0.38));
-      const rCore = 1.6 * DPR * size, rHalo = (5 + 6 * pulse) * DPR * size;
+      const rCore = (wideView ? 2.0 : 1.6) * DPR * size, rHalo = ((wideView ? 7 : 5) + (wideView ? 11 : 6) * pulse) * DPR * size;
       const grad = ctx.createRadialGradient(px, py, 0, px, py, rHalo);
       grad.addColorStop(0, 'rgba(255,216,150,' + a + ')');
       grad.addColorStop(0.45, 'rgba(255,196,110,' + (a * 0.5) + ')');
