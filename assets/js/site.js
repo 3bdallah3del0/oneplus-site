@@ -558,7 +558,7 @@ loadNews();
   // data-en/data-ar so a later toggleLang() (re-runs applyLang() over every [data-en]) keeps the label synced.
   cursor.innerHTML =
     '<div class="work-cursor-inner">' +
-    '<svg class="work-cursor-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>' +
+    '<svg class="work-cursor-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="m13 5 7 7-7 7"/></svg>' +
     '<span data-en="View" data-ar="عرض">' + (isAR ? 'عرض' : 'View') + '</span>' +
     '</div>';
   document.body.appendChild(cursor);

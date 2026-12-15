@@ -572,7 +572,7 @@ body::after{
     transition:opacity .2s var(--ease), transform .34s cubic-bezier(.34,1.42,.64,1);
   }
   .work-cursor.show .work-cursor-inner{ opacity:1; transform:translate(-50%,-50%) scale(1); }
-  .work-cursor-arrow{ width:14px; height:14px; }
+  .work-cursor-arrow{ width:16px; height:16px; }
   [dir="rtl"] .work-cursor-arrow{ transform:scaleX(-1); }
   .work-item{ cursor:none; }
   @media(prefers-reduced-motion:reduce){
