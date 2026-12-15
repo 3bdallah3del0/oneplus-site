@@ -1084,6 +1084,7 @@ function sendFormWhatsApp(e){
     closing = true;
     const b = box; box = null;
     document.removeEventListener('keydown', onKey, true);
+    try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); } catch (e) {}
     try { if (document.fullscreenElement === b && document.exitFullscreen) document.exitFullscreen(); } catch (e) {}
     b.remove();
     lockScroll(false);
@@ -1133,7 +1134,8 @@ function sendFormWhatsApp(e){
       if (rf) {
         const r = rf.call(box);
         box.dataset.native = '1';
-        if (r && r.catch) r.catch(() => { if (box) box.dataset.native = '0'; });
+        const landscape = () => { try { if (box && !box.classList.contains('yt-full-short') && screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(() => {}); } catch (e2) {} };
+        if (r && r.then) r.then(landscape, () => { if (box) box.dataset.native = '0'; });
       }
     } catch (err) { box.dataset.native = '0'; }
     x.focus({ preventScroll: true });
