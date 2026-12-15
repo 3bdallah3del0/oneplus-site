@@ -1,5 +1,23 @@
 [
   {
+    "id": 323,
+    "geo": "riyadh",
+    "url": "https://saudigazette.com.sa/article/666965/saudi-arabia/saudi-arabia-sets-sights-on-smarter-more-resilient-power-grid",
+    "date": "2026-12-14",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/15/2809697.webp",
+    "title": {
+      "ar": "مؤتمر الشبكة الذكية 26 ومعرضه في الرياض",
+      "en": "Smart Grid Conference 26 & Exhibition in Riyadh"
+    },
+    "topic": "conference",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "افتتح الأمير عبدالعزيز بن سلمان المؤتمر الـ14 للشبكة الذكية ومعرضه المصاحب في الرياض. يُعَدّ الحدث منصة لعرض حلول الطاقة الذكية.",
+      "en": "Prince Abdulaziz inaugurated the 14th Smart Grid Conference and its exhibition in Riyadh, showcasing smart energy solutions."
+    },
+    "priority": "P1"
+  },
+  {
     "id": 316,
     "geo": "riyadh",
     "url": "https://saudigazette.com.sa/article/666879/saudi-arabia/saudi-syrian-culture-ministers-tour-riyadh-book-fair-discuss-strengthening-cultural-cooperation",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "تعاون Better Stands مع IAEE لتقييم إمكانية إعادة استخدام الأجنحة في معرض Expo! Expo! لتقليل النفايات وتعزيز الاستدامة.",
       "en": "Better Stands partners with IAEE to evaluate exhibit reusability at the IAEE Expo, aiming to reduce waste and boost sustainability."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 296,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/kentucky-venues-sales-appointments/",
-    "date": "2026-12-02",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/11/Laura-Whitehead-400x400.webp",
-    "title": {
-      "ar": "تعيينات قيادية في مركز كينتاكي الدولي للمؤتمرات",
-      "en": "Leadership Appointments at Kentucky International Convention Center"
-    },
-    "topic": "venue",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "كيتاكي فينيوز تعين لورا وايت هيد مديراً تنفيذياً للمبيعات ودانيال فوريرو مدير مبيعات في مركز كينتاكي الدولي للمؤتمرات.",
-      "en": "Kentucky Venues names Laura Whitehead as Executive Director of Sales and Daniel Forero as Sales Director at the Kentucky International Convention Center."
     },
     "priority": "P2"
   }
