@@ -729,3 +729,77 @@ html.yt-lock, html.yt-lock body{ overflow:hidden; }
 .yt-full-close{ position:absolute; top:max(12px, env(safe-area-inset-top)); inset-inline-end:max(12px, env(safe-area-inset-right)); width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.35); background:rgba(0,0,0,.6); color:#fff; display:flex; align-items:center; justify-content:center; cursor:pointer; z-index:2; }
 .yt-full-close:hover, .yt-full-close:focus-visible{ background:var(--cyan,#00d4ff); color:#000; outline:none; }
 .yt-full-sentinel{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); opacity:0; pointer-events:none; }
+
+/* ONE+ assistant layout: presentation only; existing request and event code stays intact. */
+.chat-panel.open{z-index:101}
+.chat-head,.chat-foot{flex-shrink:0}
+.chat-msg,.chat-msg bdi.ltr-num{overflow-wrap:anywhere}
+.chat-msg bdi.ltr-num{display:inline}
+.chat-input{min-width:0}
+@media(max-height:520px){
+ .chat-panel{max-height:min(600px,calc(100dvh - 108px))}
+ .chat-preview-img{width:36px;height:36px}
+}
+@media(max-width:480px) and (max-height:520px){
+ .chat-panel{max-height:min(600px,calc(100dvh - 100px))}
+}
+/* ONE+ Assistant visual study only: changes are scoped to the widget. */
+.chat-panel{
+ --chat-shell:var(--paper); --chat-ink:var(--ink); --chat-brand:var(--ink-3); --chat-faint:#445465;
+ --chat-stroke:#cbd7e1; --chat-you:#d4f3fc; --chat-paper:#fff; --chat-focus:#006481;
+ color-scheme:light; color:var(--chat-ink); background:var(--chat-shell); border-color:#a8bac9;
+ width:min(414px,calc(100vw - 32px)); border-radius:22px;
+ box-shadow:0 18px 55px #07131f56,0 2px 10px #07131f30;
+}
+.chat-fab{color:var(--ink);background:var(--cyan);border-color:var(--cyan-dim)}
+.chat-fab:hover{color:var(--ink);background:#86def5}
+.chat-head{justify-content:initial;gap:10px;padding:12px 14px;color:#fff;background:var(--chat-brand);border:0}
+.chat-head::before{
+ content:"";display:block;flex:none;width:44px;height:42px;border-radius:12px;
+ background:var(--ink) url("../img/logo-header.png") center/34px auto no-repeat;
+ border:1px solid #ffffff32;
+}
+.chat-head>div{flex:1;min-width:0}
+.chat-head-title{font-size:16px;font-weight:700;line-height:1.25;color:#fff}
+.chat-head-sub{font:500 12px/1.35 var(--font-body);letter-spacing:0;text-transform:none;color:#d2e6f5;margin-top:3px}
+.chat-head-sub .dot{display:none}
+.chat-close{width:44px;height:44px;flex:none;border-radius:12px;color:#fff;background:#ffffff15;font-size:25px}
+.chat-close:hover{background:#ffffff30}
+.chat-body{padding:18px 14px;gap:14px;min-height:126px;overscroll-behavior:contain;background:var(--chat-shell)}
+.chat-msg{font-size:14px;line-height:1.55;padding:8px 12px 10px;max-width:91%;white-space:pre-wrap;color:var(--chat-ink)}
+.chat-msg.assistant,.chat-msg.user{border:1px solid var(--chat-stroke);border-radius:14px;color:var(--chat-ink)}
+.chat-msg.assistant{background:var(--chat-paper);border-inline-start:3px solid var(--cyan-dim);border-start-start-radius:5px}
+.chat-msg.user{background:var(--chat-you);border-color:#9acfe1;border-start-end-radius:5px}
+[dir="rtl"] .chat-msg:is(.assistant,.user){border-bottom-left-radius:14px;border-bottom-right-radius:14px}
+.chat-msg:is(.assistant,.user)::before{display:block;margin-bottom:3px;font:700 11px/1.35 var(--font-body);color:#005573}
+.chat-msg.assistant::before{content:"ONE+ Assistant"}
+.chat-msg.user::before{content:"You"}
+[dir="rtl"] .chat-msg.assistant::before{content:"المساعد"}
+[dir="rtl"] .chat-msg.user::before{content:"أنت"}
+.chat-msg.error{background:#fff1ed;color:#762b27;border:1px solid #e9c8c2;border-inline-start:3px solid #a7433b}
+.chat-typing{background:var(--chat-paper);border:1px solid var(--chat-stroke)}
+.chat-typing span{background:#005573}
+.chat-foot{padding:10px 12px 7px;gap:5px;background:var(--chat-paper);border-color:var(--chat-stroke)}
+.chat-inputrow{background:#f8fbfd;border:1px solid #7896a9;padding:3px;border-radius:15px;gap:3px;align-items:end}
+.chat-inputrow:focus-within{border-color:var(--chat-focus);box-shadow:0 0 0 1px var(--chat-focus)}
+.chat-input,.chat-input:focus{font-size:16px;line-height:1.4;min-height:44px;background:transparent;border:0;color:var(--chat-ink);padding:10px 4px;outline:none}
+.chat-input::placeholder{color:var(--chat-faint);opacity:1}
+.chat-attach,.chat-send,.chat-preview-remove{width:44px;height:44px;flex:none;border-radius:10px}
+.chat-attach,.chat-attach:hover,.chat-preview-remove,.chat-preview-remove:hover{color:#005573;background:#eaf6fb;border:0}
+.chat-send,.chat-send:hover{color:var(--ink);background:var(--cyan)}
+.chat-send:hover{background:#86def5}
+.chat-send:is(:disabled,[aria-disabled="true"]){color:#4e6476;background:#dbe7ee;opacity:1}
+.chat-wa{font:600 12px/1.3 var(--font-body);color:#005573;letter-spacing:0;min-height:32px;flex-wrap:wrap;gap:4px;padding:3px}
+.chat-wa:hover{color:var(--ink-3);text-decoration:underline}
+.chat-panel :is(button,a):focus-visible{outline:2px solid var(--chat-focus);outline-offset:-2px}
+.chat-panel .chat-close:focus-visible{outline-color:#fff}
+.chat-panel .chat-send:focus-visible{outline-color:var(--ink)}
+@media(max-width:480px){.chat-panel{width:auto;inset-inline:10px}}
+@media(max-height:520px){
+ .chat-panel{border-radius:16px}
+ .chat-head{padding:5px 9px;gap:8px}.chat-head::before{width:36px;height:34px;background-size:28px auto}
+ .chat-body{padding:7px 9px;gap:6px;min-height:0}
+ .chat-foot{padding:4px 8px 2px;gap:2px}.chat-inputrow{padding:2px}
+ .chat-wa{min-height:26px}
+}
+@media(prefers-reduced-motion:reduce){.chat-panel,.chat-fab{transition:none}.chat-typing span{animation:none}}

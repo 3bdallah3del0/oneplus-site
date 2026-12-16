@@ -678,8 +678,8 @@ async function submitForm(e){
   }
 
   const T = {
-    title: { en: 'ONE+ Assistant', ar: 'مساعد ONE+' },
-    subtitle: { en: 'Online', ar: 'متصل' },
+    title: { en: 'ONE+ Assistant', ar: 'مساعد \u2066ONE+\u2069' },
+    subtitle: { en: 'Services and proposals', ar: 'الخدمات وعروض الأسعار' },
     welcome: {
       en: "Hi! I'm the ONE+ Events assistant. Ask me about our services, process, or how to request a proposal.",
       ar: 'مرحبًا! أنا مساعد ONE+ Events. اسألني عن خدماتنا أو منهجيتنا أو كيفية طلب عرض.'
