@@ -324,6 +324,42 @@
     "priority": "P1"
   },
   {
+    "id": 334,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/expo-expo-suppliers-look-ahead-to-2028/",
+    "date": "2026-12-17",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/Rick-Pierson-and-Alec-Pierson-600x400.webp",
+    "title": {
+      "ar": "Expo! Expo! – نظرة على موردي المعارض لعام 2028",
+      "en": "Expo! Expo! Suppliers Look Ahead to 2028"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "مؤتمرات موردي المعارض في ميلووكي تناقش استراتيجيات الإنفاق قبل فتح الأبواب. يقدّم رؤى حول تجهيز الأجنحة واللوجستيات.",
+      "en": "Supplier conference in Milwaukee discusses pre‑opening spend strategies and offers insights on booth construction and logistics for future expos."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 333,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-12/",
+    "date": "2026-12-17",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-17_ECN2026_NO12_AAPEX-Celebrity-Appearances-600x400.webp",
+    "title": {
+      "ar": "قائمة أفضل 20 قصة في ECN لعام 2026 – رقم 12: توسعة تجربة الحضور في AAPEX",
+      "en": "ECN Top 20 Stories 2026: AAPEX attendee experience expansion"
+    },
+    "topic": "exhibition",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "مقال يسلط الضوء على تحسين تجربة الزوار في معرض AAPEX للسيارات بعد. يهم منظّمي المعارض لتطوير أجنحة الحضور.",
+      "en": "Article highlights AAPEX’s upgraded attendee experience, offering insights for exhibition organizers on booth and pavilion design."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 332,
     "geo": "global",
     "url": "https://www.tsnn.com/trade-show-marketing/special-episode-recorded-at-expo-expo-with-42chat-map-your-show",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "الرئيس يسلّط الضوء على اتجاهات المعارض العالمية وتحديات الصناعة. مرجع استراتيجي لمنظّمي الفعاليات.",
       "en": "The UFI president highlights global exhibition trends and industry challenges. A strategic reference for event organizers."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 317,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666791/saudi-arabia/saudi-arabia-hosts-launch-of-regional-action-plan-to-advance-arab-womens-economic-and-social-empowerment",
-    "date": "2026-12-07",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/07/2805632.webp",
-    "title": {
-      "ar": "إطلاق خطة عمل إقليمية لتمكين المرأة العربية",
-      "en": "Launch of Regional Action Plan for Arab Women Empowerment"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "استضافت السعودية، عبر مجلس شؤون الأسرة، إطلاق الخطة التنفيذية لبرنامج تمكين المرأة العربية 2025‑2028 في حدث افتراضي رفيع المستوى.",
-      "en": "Saudi Arabia hosted the virtual launch of the Executive Action Plan for Arab Women’s empowerment (2025‑2028) in a high‑level online event."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 304,
-    "geo": "global",
-    "url": "https://www.tsnn.com/venues-destinations/december-venue-news-big-budget-builds-shape-the-future-of-event-spaces",
-    "date": "2026-12-07",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt1b72fc09ef3b2f53/6b0ef3f39d2b2e9a3556e383/TDC-261005-Mallory-535.jpg?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "أخبار أماكن الفعاليات: مباني بميزانيات ضخمة",
-      "en": "Venue News: Big‑Budget Builds"
-    },
-    "topic": "venue",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "تستعرض المقالة مشاريع مساحات تجريبية صناعية في نيويورك ومركز مؤتمرات مقترح في نيوجيرسي، تُظهر اتجاهات تصميم أجنحة المعارض.",
-      "en": "The article highlights high‑budget venue projects—from an industrial‑chic space in NYC to a proposed mega‑convention center in New Jersey—shaping future exhibition design."
     },
     "priority": "P2"
   }
