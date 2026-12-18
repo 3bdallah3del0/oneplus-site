@@ -324,6 +324,42 @@
     "priority": "P1"
   },
   {
+    "id": 336,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/qualified-leads-beyond-badge-scans/",
+    "date": "2026-12-18",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/column-art-app-600x400.webp",
+    "title": {
+      "ar": "تحويل مسح البطاقات إلى فرص تجارية",
+      "en": "Qualified Leads: Beyond Badge Scans"
+    },
+    "topic": "exhibition",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "مقال يوضح كيفية تحويل بيانات مسح البطاقات في المعارض إلى فرص مبيعات مؤهلة.",
+      "en": "Article explains turning badge‑scan data into qualified sales leads after exhibitions."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 335,
+    "geo": "global",
+    "url": "https://www.ufi.org/webinar-replay-how-can-technology-data-and-partnerships-create-better-event-experiences/",
+    "date": "2026-12-18",
+    "image": "https://www.ufi.org/app/uploads/2026/11/event-banner-17-dec.png",
+    "title": {
+      "ar": "ندوة تقنية لإنشاء تجارب فعاليات أفضل",
+      "en": "Webinar: Tech, Data & Partnerships for Better Events"
+    },
+    "topic": "technology",
+    "source": "UFI",
+    "summary": {
+      "ar": "ندوة عبر الإنترنت تستعرض كيف يمكن للتقنية والبيانات والشراكات تحسين تجارب الفعاليات.",
+      "en": "Webinar discusses leveraging technology, data, and partnerships to enhance event experiences."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 334,
     "geo": "global",
     "url": "https://exhibitcitynews.com/expo-expo-suppliers-look-ahead-to-2028/",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "أطلقت مؤسسة Future Investment Initiative برنامجًا يختار 50 قائدًا ناشئًا عالميًا للمشاركة في نقاشات الاستثمار والتقنية.",
       "en": "The FII Institute launched the Rising Stars program to select 50 emerging global leaders for investment and technology dialogues."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 306,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/pri-show-2026-nascar-steve-odonnell/",
-    "date": "2026-12-08",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/23-pri-001377-600x400.webp",
-    "title": {
-      "ar": "معرض PRI 2026 للسباقات الأداء",
-      "en": "PRI Show 2026"
-    },
-    "topic": "exhibition",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "يستضيف إنديانابوليس معرض PRI مع أكثر من 1,000 عارض، يعرض أحدث تقنيات السباقات والابتكارات. فرصة لتبادل الخبرات.",
-      "en": "The PRI Show in Indianapolis will host over 1,000 exhibitors, showcasing the latest racing technologies and innovations. A networking opportunity for the industry."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 305,
-    "geo": "global",
-    "url": "https://www.ufi.org/letter-from-the-ufi-president-december-2026/",
-    "date": "2026-12-08",
-    "image": "https://www.ufi.org/app/uploads/2026/12/Day-3_11-UFI-Presidency-Handover-and-Next-Host-Announcement_JAR06491.jpg_1200x800.jpg",
-    "title": {
-      "ar": "رسالة رئيس UFI لشهر ديسمبر 2026",
-      "en": "UFI President’s Letter – Dec 2026"
-    },
-    "topic": "industry",
-    "source": "UFI",
-    "summary": {
-      "ar": "الرئيس يسلّط الضوء على اتجاهات المعارض العالمية وتحديات الصناعة. مرجع استراتيجي لمنظّمي الفعاليات.",
-      "en": "The UFI president highlights global exhibition trends and industry challenges. A strategic reference for event organizers."
     },
     "priority": "P2"
   }
