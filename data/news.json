@@ -1,5 +1,23 @@
 [
   {
+    "id": 337,
+    "geo": "riyadh",
+    "url": "https://saudigazette.com.sa/article/667071/saudi-arabia/uzbekistan-signs-participation-contract-for-expo-2030-riyadh",
+    "date": "2026-12-18",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/18/2811638.webp",
+    "title": {
+      "ar": "أوزبكستان توقع عقد المشاركة في إكسبو 2030 الرياض",
+      "en": "Uzbekistan signs Participation Contract for Expo 2030 Riyadh"
+    },
+    "topic": "exhibition",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "وقعت أوزبكستان عقد مشاركتها في إكسبو 2030 بالرياض لتبدأ التخطيط لجناحها وبرامجه في منطقة الإنسانية. يفتح الإعلان فرصاً للمصممين والمقاولين المحليين لتطوير أجنحة معرض عالمية.",
+      "en": "Uzbekistan signed its participation contract for Expo 2030 Riyadh, initiating pavilion planning in the Humanity precinct. The announcement creates opportunities for local designers and booth builders."
+    },
+    "priority": "P1"
+  },
+  {
     "id": 327,
     "geo": "saudi",
     "url": "https://saudigazette.com.sa/article/666997/saudi-arabia/saudi-arabia-to-host-g20-leaders-summit-in-2030",
@@ -302,24 +320,6 @@
     "summary": {
       "ar": "افتتح وزير السياحة السعودي الجناح السعودي في معرض World Travel Market بلندن 2026، بمشاركة مسؤولين من هيئة السياحة.",
       "en": "Saudi Tourism Minister inaugurated the Saudi pavilion at WTM London 2026, attended by STA officials."
-    },
-    "priority": "P1"
-  },
-  {
-    "id": 200,
-    "geo": "mena",
-    "url": "https://saudigazette.com.sa/article/665973/saudi-arabia/culture-minister-meets-algerian-president-visits-saudi-pavilion-at-algiers-book-fair",
-    "date": "2026-11-03",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/03/2789451.webp",
-    "title": {
-      "ar": "وزير الثقافة يزور الجناح السعودي في معرض الجزائر الدولي للكتاب",
-      "en": "Saudi Minister Visits Saudi Pavilion at Algiers Book Fair"
-    },
-    "topic": "exhibition",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "التقى وزير الثقافة السعودي بالرئيس الجزائري وزار الجناح السعودي في معرض الكتاب بالجزائر، حيث كانت السعودية ضيفة شرف.",
-      "en": "Saudi Culture Minister met the Algerian President and toured the Saudi pavilion at the Algiers International Book Fair, where Saudi Arabia was guest of honor."
     },
     "priority": "P1"
   },
