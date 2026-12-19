@@ -324,6 +324,24 @@
     "priority": "P1"
   },
   {
+    "id": 338,
+    "geo": "saudi",
+    "url": "https://saudigazette.com.sa/article/667075/business/hoka-joined-sharqiyah-international-race-2026-as-official-footwear-and-apparel-partner",
+    "date": "2026-12-19",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/19/2811893.webp",
+    "title": {
+      "ar": "هُوكا شريك رسمي لسباق الشرقية الدولي 2026",
+      "en": "HOKA official partner of Sharqiyah International Race 2026"
+    },
+    "topic": "event",
+    "source": "Saudi Gazette — Business",
+    "summary": {
+      "ar": "شركة هُوكا العالمية للملابس الرياضية تدعم سباق الشرقية الدولي كالشريك الرسمي للأحذية والملابس، مع مشاركة عدائين من جميع المستويات.",
+      "en": "Global performance brand HOKA becomes official footwear and apparel partner of the Sharqiyah International Race 2026, attracting runners of all levels."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 336,
     "geo": "global",
     "url": "https://exhibitcitynews.com/qualified-leads-beyond-badge-scans/",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "أعلن جيف دي‑إنترمونت من Informa Markets عن إضافة يوم ثالث إلى معرض SupplySide Global في لاس فيغاس لتوسيع الفعاليات.",
       "en": "Informa Markets’ Jeff D’Entremont announced a third day for the SupplySide Global expo in Las Vegas, expanding the event."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 307,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666822/saudi-arabia/fii-institute-to-spotlight-50-emerging-leaders-through-rising-stars-program",
-    "date": "2026-12-08",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806429.webp",
-    "title": {
-      "ar": "مؤسسة فاي المستقبل تُطلق برنامج النجوم الصاعدة",
-      "en": "FII Institute Launches Rising Stars Program"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "أطلقت مؤسسة Future Investment Initiative برنامجًا يختار 50 قائدًا ناشئًا عالميًا للمشاركة في نقاشات الاستثمار والتقنية.",
-      "en": "The FII Institute launched the Rising Stars program to select 50 emerging global leaders for investment and technology dialogues."
     },
     "priority": "P2"
   }
