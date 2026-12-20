@@ -288,42 +288,6 @@
     "priority": "P1"
   },
   {
-    "id": 205,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/665994/saudi-arabia/azerbaijan-signs-participation-contract-for-expo-2030-riyadh",
-    "date": "2026-11-04",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/04/2789772.webp",
-    "title": {
-      "ar": "أذربيجان توقع عقد المشاركة في إكسبو 2030 الرياض",
-      "en": "Azerbaijan Signs Expo 2030 Riyadh Participation Contract"
-    },
-    "topic": "exhibition",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "أذربيجان توقع عقدًا للمشاركة في إكسبو 2030 بالرياض، ما يفتح باب تطوير جناحها وبرامجها.",
-      "en": "Azerbaijan has signed the participation contract for Expo 2030 Riyadh, initiating pavilion development and program planning."
-    },
-    "priority": "P1"
-  },
-  {
-    "id": 202,
-    "geo": "global",
-    "url": "https://saudigazette.com.sa/article/665991/saudi-arabia/tourism-minister-inaugurates-saudi-land-pavilion-in-london",
-    "date": "2026-11-04",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/04/2789727.webp",
-    "title": {
-      "ar": "وزير السياحة يفتتح جناح السعودية في لندن",
-      "en": "Tourism Minister Opens Saudi Pavilion in London"
-    },
-    "topic": "exhibition",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "افتتح وزير السياحة السعودي الجناح السعودي في معرض World Travel Market بلندن 2026، بمشاركة مسؤولين من هيئة السياحة.",
-      "en": "Saudi Tourism Minister inaugurated the Saudi pavilion at WTM London 2026, attended by STA officials."
-    },
-    "priority": "P1"
-  },
-  {
     "id": 338,
     "geo": "saudi",
     "url": "https://saudigazette.com.sa/article/667075/business/hoka-joined-sharqiyah-international-race-2026-as-official-footwear-and-apparel-partner",
@@ -716,6 +680,42 @@
     "summary": {
       "ar": "أعلن جيف دي‑إنترمونت من Informa Markets عن إضافة يوم ثالث إلى معرض SupplySide Global في لاس فيغاس لتوسيع الفعاليات.",
       "en": "Informa Markets’ Jeff D’Entremont announced a third day for the SupplySide Global expo in Las Vegas, expanding the event."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 307,
+    "geo": "saudi",
+    "url": "https://saudigazette.com.sa/article/666822/saudi-arabia/fii-institute-to-spotlight-50-emerging-leaders-through-rising-stars-program",
+    "date": "2026-12-08",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806429.webp",
+    "title": {
+      "ar": "مؤسسة فاي المستقبل تُطلق برنامج النجوم الصاعدة",
+      "en": "FII Institute Launches Rising Stars Program"
+    },
+    "topic": "conference",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "أطلقت مؤسسة Future Investment Initiative برنامجًا يختار 50 قائدًا ناشئًا عالميًا للمشاركة في نقاشات الاستثمار والتقنية.",
+      "en": "The FII Institute launched the Rising Stars program to select 50 emerging global leaders for investment and technology dialogues."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 306,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/pri-show-2026-nascar-steve-odonnell/",
+    "date": "2026-12-08",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/23-pri-001377-600x400.webp",
+    "title": {
+      "ar": "معرض PRI 2026 للسباقات الأداء",
+      "en": "PRI Show 2026"
+    },
+    "topic": "exhibition",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "يستضيف إنديانابوليس معرض PRI مع أكثر من 1,000 عارض، يعرض أحدث تقنيات السباقات والابتكارات. فرصة لتبادل الخبرات.",
+      "en": "The PRI Show in Indianapolis will host over 1,000 exhibitors, showcasing the latest racing technologies and innovations. A networking opportunity for the industry."
     },
     "priority": "P2"
   }
