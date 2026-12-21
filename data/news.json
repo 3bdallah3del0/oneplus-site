@@ -1,5 +1,23 @@
 [
   {
+    "id": 339,
+    "geo": "riyadh",
+    "url": "https://saudigazette.com.sa/article/667107/saudi-arabia/riyadh-book-fair-wraps-up-with-strong-global-participation",
+    "date": "2026-12-20",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/20/2812693.webp",
+    "title": {
+      "ar": "معرض الرياض الدولي للكتاب يختتم بمشاركة عالمية قوية",
+      "en": "Riyadh Book Fair Concludes with Strong Global Participation"
+    },
+    "topic": "festival",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "اختتم معرض الرياض الدولي للكتاب 2026 بعد عشرة أيام بمشاركة 27 دولة وأكثر من 200 فعالية ثقافية. الحدث يبرز قدرة الرياض على استضافة معارض دولية ضخمة.",
+      "en": "The 2026 Riyadh International Book Fair wrapped up after ten days, featuring participants from 27 countries and over 200 cultural events. Highlights Riyadh’s capacity to host large‑scale exhibitions."
+    },
+    "priority": "P1"
+  },
+  {
     "id": 337,
     "geo": "riyadh",
     "url": "https://saudigazette.com.sa/article/667071/saudi-arabia/uzbekistan-signs-participation-contract-for-expo-2030-riyadh",
@@ -266,24 +284,6 @@
     "summary": {
       "ar": "افتتح نائب أمير مكة الأمير سعود بن مشعل النسخة السادسة لمؤتمر ومعرض الحج في سوبر دوم جدة. الحدث يستمر أربعة أيام تحت رعاية خادم الحرمين الشريفين.",
       "en": "Deputy Emir of Makkah, Prince Saud bin Mishaal, inaugurated the 6th Hajj Conference & Exhibition at Jeddah Superdome. The four‑day event is under the patronage of King Salman."
-    },
-    "priority": "P1"
-  },
-  {
-    "id": 209,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666030/saudi-arabia/pakistan-signs-participation-contract-for-expo-2030-riyadh",
-    "date": "2026-11-05",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/05/2790465.webp",
-    "title": {
-      "ar": "باكستان توقع عقد مشاركة في إكسبو 2030 بالرياض",
-      "en": "Pakistan signs participation contract for Expo 2030 Riyadh"
-    },
-    "topic": "exhibition",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "وقعت باكستان عقد مشاركة لتطوير جناحها وبرامجها في إكسبو 2030 بالرياض، ما يعزز مشاركة دولية في الحدث.",
-      "en": "Pakistan has signed its participation contract to develop its pavilion and programs for Expo 2030 Riyadh, boosting international involvement."
     },
     "priority": "P1"
   },
