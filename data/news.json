@@ -288,6 +288,60 @@
     "priority": "P1"
   },
   {
+    "id": 342,
+    "geo": "global",
+    "url": "https://www.tsnn.com/people-career-development/2026-tsnn-awards-celebrating-the-trade-show-industry-s-best",
+    "date": "2026-12-21",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt0b1dac6585f86463/6b27f37aba5da0703a4abeff/tsnn_awards_thumbnail.png?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "جوائز TSNN 2026 لصناعة المعارض",
+      "en": "2026 TSNN Awards: Trade Show Industry Highlights"
+    },
+    "topic": "industry",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "فيديو يلخص أبرز الفائزين بجوائز TSNN لعام 2026 التي تُكرم أفضل إنجازات صناعة المعارض في ميشيغان. يسلط الضوء على الابتكارات والجهود المتميزة.",
+      "en": "A video recap showcasing the winners of the 2026 TSNN Awards, recognizing top trade‑show achievements and innovations."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 341,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/ces-photography-tips-for-exhibitors/",
+    "date": "2026-12-21",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/new-col-art-600x400.jpg",
+    "title": {
+      "ar": "نصائح تصوير لمعارض CES",
+      "en": "CES Photography Tips for Exhibitors"
+    },
+    "topic": "exhibition",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "مقال يقدم إرشادات للمشاركين في معرض CES حول كيفية تنظيم التصوير الفوتوغرافي للبوثات والفعاليات. يساعد العارضين على تحسين توثيق منتجاتهم.",
+      "en": "A guide offering exhibitors at CES practical advice on planning and executing booth photography to capture product demos effectively."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 340,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/olympia-london-convention-center/",
+    "date": "2026-12-21",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/Arcadia-800-auditorium-600x400.webp",
+    "title": {
+      "ar": "أوليفيا تكشف عن مركز مؤتمرات جديد في لندن",
+      "en": "Olympia Unveils New London Convention Center"
+    },
+    "topic": "venue",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "أعلنت شركة أوليفيا عن افتتاح مركز مؤتمرات دولي في لندن يضم قاعة تدعم أكثر من 800 مقعد ومناطق معرضية متصلة. المشروع جزء من تطوير بقيمة 1.3 مليار جنيه إسترليني.",
+      "en": "Olympia announced a new International Convention Centre in London featuring an 800‑seat auditorium and linked exhibition halls, part of a £1.3 bn redevelopment."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 338,
     "geo": "saudi",
     "url": "https://saudigazette.com.sa/article/667075/business/hoka-joined-sharqiyah-international-race-2026-as-official-footwear-and-apparel-partner",
@@ -662,60 +716,6 @@
     "summary": {
       "ar": "يضيف الفندق مساحة خارجية تستوعب 1400 ضيف وشاشة LED بعرض 75 قدم ضمن تجديد بقيمة 72 مليون دولار.",
       "en": "The hotel adds an outdoor lawn for up to 1,400 guests and a 75‑ft LED screen in a $72 M renovation."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 308,
-    "geo": "global",
-    "url": "https://www.tsnn.com/trade-shows-conferences/why-supplyside-global-added-a-third-expo-day-with-informa-s-jeff-d-entremont",
-    "date": "2026-12-08",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/bltf8a9ad6dd0efb24d/6b1849c6ac89dc64fca2cce2/jeff_thumbnail_final.png?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "إضافة يوم ثالث لمعرض SupplySide Global في لاس فيغاس",
-      "en": "SupplySide Global Adds Third Expo Day"
-    },
-    "topic": "exhibition",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "أعلن جيف دي‑إنترمونت من Informa Markets عن إضافة يوم ثالث إلى معرض SupplySide Global في لاس فيغاس لتوسيع الفعاليات.",
-      "en": "Informa Markets’ Jeff D’Entremont announced a third day for the SupplySide Global expo in Las Vegas, expanding the event."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 307,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666822/saudi-arabia/fii-institute-to-spotlight-50-emerging-leaders-through-rising-stars-program",
-    "date": "2026-12-08",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/08/2806429.webp",
-    "title": {
-      "ar": "مؤسسة فاي المستقبل تُطلق برنامج النجوم الصاعدة",
-      "en": "FII Institute Launches Rising Stars Program"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "أطلقت مؤسسة Future Investment Initiative برنامجًا يختار 50 قائدًا ناشئًا عالميًا للمشاركة في نقاشات الاستثمار والتقنية.",
-      "en": "The FII Institute launched the Rising Stars program to select 50 emerging global leaders for investment and technology dialogues."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 306,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/pri-show-2026-nascar-steve-odonnell/",
-    "date": "2026-12-08",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/23-pri-001377-600x400.webp",
-    "title": {
-      "ar": "معرض PRI 2026 للسباقات الأداء",
-      "en": "PRI Show 2026"
-    },
-    "topic": "exhibition",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "يستضيف إنديانابوليس معرض PRI مع أكثر من 1,000 عارض، يعرض أحدث تقنيات السباقات والابتكارات. فرصة لتبادل الخبرات.",
-      "en": "The PRI Show in Indianapolis will host over 1,000 exhibitors, showcasing the latest racing technologies and innovations. A networking opportunity for the industry."
     },
     "priority": "P2"
   }
