@@ -288,6 +288,42 @@
     "priority": "P1"
   },
   {
+    "id": 345,
+    "geo": "global",
+    "url": "https://www.tsnn.com/convention-center/inside-orange-county-convention-center-s-560m-expansion",
+    "date": "2026-12-22",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blte90cc4477d1f1908/6b2673719bdd8c251288d773/occc_thumbnail.png?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "توسعة مركز أورانج كاونتي للمؤتمرات بقيمة 560 مليون",
+      "en": "Orange County Convention Center $560M Expansion"
+    },
+    "topic": "venue",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "يستعرض البرنامج توسعة المركز لتشمل قاعة احتفالات بمساحة 100,000 قدم مربع ومزيدًا من مساحات الفعاليات.",
+      "en": "The expansion adds a 100,000‑sq‑ft ballroom, extra event space, and a redesigned arrival experience."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 344,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-9/",
+    "date": "2026-12-22",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-22_ECN2026_NO09_EXPO-Texas-Expansion-600x400.webp",
+    "title": {
+      "ar": "توسيع EXPO Convention Contractors إلى تكساس",
+      "en": "EXPO Contractors Expands to Texas"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "أعلنت شركة EXPO Convention Contractors عن إنشاء عملية دائمة في منطقة دالاس‑فورت وورث لخدمة عملائها.",
+      "en": "EXPO Convention Contractors announced a permanent operation in the Dallas‑Fort Worth area to serve clients."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 343,
     "geo": "riyadh",
     "url": "https://saudigazette.com.sa/article/667124/saudi-arabia/saudi-media-forums-6th-edition-rescheduled-to-late-2027-spotlighting-ai-and-esports",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "تستعرض ندوة مسجلة تجارب الفائزين بجوائز UFI 2026 في مجالات الأشخاص والثقافة، والعمليات والخدمات، والتنمية المستدامة.",
       "en": "A recorded webinar features UFI Awards 2026 winners sharing insights on people & culture, operations & services, and sustainable development."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 311,
-    "geo": "global",
-    "url": "https://www.tsnn.com/exhibitors/from-leads-to-launches-how-exhibitors-and-attendees-found-value-at-supplyside-global-2026",
-    "date": "2026-12-09",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt7863ceabd0593714/6b0f2bd73cf5305ca03d3079/supplyside_2026_show_floor.jpg?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "قيمة المشاركة في معرض SupplySide Global 2026",
-      "en": "Value at SupplySide Global 2026"
-    },
-    "topic": "exhibition",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "يكشف عارضون وشركات عن كيفية تحويل الروابط إلى فرص عمل خلال معرض SupplySide Global 2026، مع أكثر من 110 تسجيل من عارض أول ومشاركة أجنحة مشتركة بين خمس شركات.",
-      "en": "Exhibitors share how they turned leads into business at SupplySide Global 2026, with over 110 sign‑ups from a first‑time exhibitor and shared booths among five companies."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 310,
-    "geo": "global",
-    "url": "https://www.tsnn.com/trade-shows-conferences/iaapa-expo-2026-earns-title-of-largest-in-association-s-history",
-    "date": "2026-12-09",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt2cbdb4826ac60fe2/6b15ddce9c3dedbaed197cd9/IAAPA_Expo_2026_Exhibitors_1_(1).jpg?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "معرض IAAPA 2026 يصبح الأكبر في تاريخ الجمعية",
-      "en": "IAAPA Expo 2026 Becomes Largest Ever"
-    },
-    "topic": "exhibition",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "امتد المعرض إلى مبنيين في مركز أورانج كاونتي للمؤتمرات، مساحته 634,000 قدم مربع من مساحة العرض.",
-      "en": "The expo expanded to two buildings at OCCC, covering 634,000 sq ft of exhibit space."
     },
     "priority": "P2"
   }
