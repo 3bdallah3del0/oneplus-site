@@ -288,6 +288,24 @@
     "priority": "P1"
   },
   {
+    "id": 343,
+    "geo": "riyadh",
+    "url": "https://saudigazette.com.sa/article/667124/saudi-arabia/saudi-media-forums-6th-edition-rescheduled-to-late-2027-spotlighting-ai-and-esports",
+    "date": "2026-12-21",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/21/2813110.webp",
+    "title": {
+      "ar": "إعادة جدولة النسخة السادسة لمنتدى الإعلام السعودي إلى أواخر 2027",
+      "en": "Saudi Media Forum 6th Edition Rescheduled to Late 2027"
+    },
+    "topic": "conference",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "تم تأجيل منتدى الإعلام السعودي إلى الفترة من 31 أكتوبر إلى 2 نوفمبر 2027 في الرياض، مع تركيز جديد على الذكاء الاصطناعي والرياضات الإلكترونية.",
+      "en": "The Saudi Media Forum has been moved to Oct 31‑Nov 2, 2027 in Riyadh, highlighting AI and esports."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 342,
     "geo": "global",
     "url": "https://www.tsnn.com/people-career-development/2026-tsnn-awards-celebrating-the-trade-show-industry-s-best",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "امتد المعرض إلى مبنيين في مركز أورانج كاونتي للمؤتمرات، مساحته 634,000 قدم مربع من مساحة العرض.",
       "en": "The expo expanded to two buildings at OCCC, covering 634,000 sq ft of exhibit space."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 309,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/hyatt-regency-orlando-renovation-event-spaces/",
-    "date": "2026-12-09",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/o-hyatt-1-600x400.webp",
-    "title": {
-      "ar": "فندق حياة ريجنسي أورلاندو يضيف مساحات فعاليات جديدة",
-      "en": "Hyatt Regency Orlando Adds New Event Spaces"
-    },
-    "topic": "venue",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "يضيف الفندق مساحة خارجية تستوعب 1400 ضيف وشاشة LED بعرض 75 قدم ضمن تجديد بقيمة 72 مليون دولار.",
-      "en": "The hotel adds an outdoor lawn for up to 1,400 guests and a 75‑ft LED screen in a $72 M renovation."
     },
     "priority": "P2"
   }
