@@ -288,6 +288,42 @@
     "priority": "P1"
   },
   {
+    "id": 347,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/orlando-560-million-expansion-casandra-matej/",
+    "date": "2026-12-23",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/casandra-600x400.webp",
+    "title": {
+      "ar": "توسعة أورلاندو بقيمة 560 مليون دولار",
+      "en": "Orlando Convention Center $560M Expansion"
+    },
+    "topic": "venue",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "توسّع مركز أورلاندو للمؤتمرات بمبلغ 560 مليون دولار لتلبية طلبات المنظمين وتوفير مساحات مرنة.",
+      "en": "Orlando’s convention center expands by $560 M, offering flexible spaces for planners."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 346,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-8/",
+    "date": "2026-12-23",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-23_ECN2026_NO08_LVCC-Renovations-600x400.webp",
+    "title": {
+      "ar": "إنجاز تجديد مركز لاس فيغاس للمؤتمرات",
+      "en": "Las Vegas Convention Center Renovation Completed"
+    },
+    "topic": "venue",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "انتهى تجديد مركز لاس فيغاس للمؤتمرات بتكلفة 600 مليون دولار، ما يعزز قدرات الفعاليات العالمية.",
+      "en": "The $600 M renovation of the Las Vegas Convention Center is complete, boosting global event capabilities."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 345,
     "geo": "global",
     "url": "https://www.tsnn.com/convention-center/inside-orange-county-convention-center-s-560m-expansion",
@@ -680,42 +716,6 @@
     "summary": {
       "ar": "تستعرض القصة كيفية تحسين التكنولوجيا وتفاعل الزوار في أجنحة 10×10 بفعالية. تُبرز مقاربة Mountain View Staging في معرض Expo! في هيوستن.",
       "en": "The article discusses maximizing technology and attendee engagement in a 10‑by‑10 booth, highlighting Mountain View Staging’s approach at Expo! Houston."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 313,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-17/",
-    "date": "2026-12-10",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-10_ECN2026_NO17_EXPO-Convention-Contractors-600x400.webp",
-    "title": {
-      "ar": "قصة ECN رقم 17: التكنولوجيا تربط الحضور في المعارض",
-      "en": "ECN Story #17: Technology connects attendees at trade shows"
-    },
-    "topic": "technology",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "مقال يستكشف كيف يمكن للتقنيات الميكانيكية والبسيطة أن تعزز التواصل الإنساني على أرض المعرض.",
-      "en": "An article explores how simple mechanical systems and sensors can foster meaningful human connections on the tradeshow floor."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 312,
-    "geo": "global",
-    "url": "https://www.ufi.org/webinar-replay-what-does-success-look-like-at-scale/",
-    "date": "2026-12-10",
-    "image": "https://www.ufi.org/app/uploads/2026/11/event-banner-10-dec.png",
-    "title": {
-      "ar": "إعادة بث ندوة: ما هو النجاح على نطاق واسع؟",
-      "en": "Webinar Replay: What Does Success Look Like at Scale?"
-    },
-    "topic": "industry",
-    "source": "UFI",
-    "summary": {
-      "ar": "تستعرض ندوة مسجلة تجارب الفائزين بجوائز UFI 2026 في مجالات الأشخاص والثقافة، والعمليات والخدمات، والتنمية المستدامة.",
-      "en": "A recorded webinar features UFI Awards 2026 winners sharing insights on people & culture, operations & services, and sustainable development."
     },
     "priority": "P2"
   }
