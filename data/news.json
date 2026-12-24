@@ -252,40 +252,22 @@
     "priority": "P1"
   },
   {
-    "id": 218,
-    "geo": "jeddah",
-    "url": "https://saudigazette.com.sa/article/666087/saudi-arabia/high-tech-services-for-pilgrims-showcased-as-hajj-conference-and-exhibition-kicks-off-in-jeddah",
-    "date": "2026-11-08",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/08/2791586.webp",
+    "id": 348,
+    "geo": "global",
+    "url": "https://www.tsnn.com/trade-show-marketing/special-episode-recorded-at-expo-expo-bear-analytics-maritz",
+    "date": "2026-12-23",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/bltdba9b795da0556ac/6b2bf42bc54487954e195657/Grow_Your_Show_Episode_20_1920x1080.png?width=720&amp;quality=80&amp;disable=upscale",
     "title": {
-      "ar": "خدمات تقنية عالية للحوّاجين تُعرض في معرض الحج بجدة",
-      "en": "High‑Tech Pilgrim Services Showcased at Hajj Exhibition"
+      "ar": "حلقة خاصة حول إكسبو: البيانات والذكاء الاصطناعي للمنظمين",
+      "en": "Special Expo Episode: Data & AI for Show Organizers"
     },
     "topic": "technology",
-    "source": "Saudi Gazette — Saudi Arabia",
+    "source": "TSNN — Trade Show News",
     "summary": {
-      "ar": "انطلقت النسخة السادسة لمؤتمر ومعرض الحج في سوبر دوم جدة، بمشاركة أكثر من 520 جهة حكومية وخاصة. يركز المعرض على عرض حلول تقنية لخدمة الحجاج.",
-      "en": "The 6th Hajj Conference & Exhibition opened at Jeddah Superdome with over 520 entities, highlighting high‑tech solutions for pilgrims."
+      "ar": "بودكاست يناقش كيف يمكن للبيانات والذكاء الاصطناعي تحسين حضور وإدارة المعارض. مفيد لمنظمي الفعاليات.",
+      "en": "Podcast episode explores how data and AI can boost attendance and operations of exhibitions. Relevant for event organizers."
     },
-    "priority": "P1"
-  },
-  {
-    "id": 217,
-    "geo": "jeddah",
-    "url": "https://saudigazette.com.sa/article/666097/saudi-arabia/makkah-deputy-emir-inaugurates-hajj-conference-and-exhibition",
-    "date": "2026-11-08",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/09/2791801.webp",
-    "title": {
-      "ar": "نائب أمير مكة يفتتح مؤتمر ومعرض الحج",
-      "en": "Makkah Deputy Emir Inaugurates Hajj Conference & Exhibition"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "افتتح نائب أمير مكة الأمير سعود بن مشعل النسخة السادسة لمؤتمر ومعرض الحج في سوبر دوم جدة. الحدث يستمر أربعة أيام تحت رعاية خادم الحرمين الشريفين.",
-      "en": "Deputy Emir of Makkah, Prince Saud bin Mishaal, inaugurated the 6th Hajj Conference & Exhibition at Jeddah Superdome. The four‑day event is under the patronage of King Salman."
-    },
-    "priority": "P1"
+    "priority": "P2"
   },
   {
     "id": 347,
@@ -716,6 +698,24 @@
     "summary": {
       "ar": "تستعرض القصة كيفية تحسين التكنولوجيا وتفاعل الزوار في أجنحة 10×10 بفعالية. تُبرز مقاربة Mountain View Staging في معرض Expo! في هيوستن.",
       "en": "The article discusses maximizing technology and attendee engagement in a 10‑by‑10 booth, highlighting Mountain View Staging’s approach at Expo! Houston."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 313,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-17/",
+    "date": "2026-12-10",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-10_ECN2026_NO17_EXPO-Convention-Contractors-600x400.webp",
+    "title": {
+      "ar": "قصة ECN رقم 17: التكنولوجيا تربط الحضور في المعارض",
+      "en": "ECN Story #17: Technology connects attendees at trade shows"
+    },
+    "topic": "technology",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "مقال يستكشف كيف يمكن للتقنيات الميكانيكية والبسيطة أن تعزز التواصل الإنساني على أرض المعرض.",
+      "en": "An article explores how simple mechanical systems and sensors can foster meaningful human connections on the tradeshow floor."
     },
     "priority": "P2"
   }
