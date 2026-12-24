@@ -107,6 +107,13 @@
     .home-method-list p{grid-column:2}
   }
 </style>
+<style>
+#prova .prova-kicker-mobile{display:none}
+@media(max-width:860px){
+  #prova .prova-kicker-mobile{display:block;margin:0 0 8px;text-align:start}
+  #prova .prova-feature .prova-kicker{display:none}
+}
+</style>
 </head>
 <body>
 
@@ -249,12 +256,15 @@
     <span class="sec-index">02 / YOUTUBE</span>
   </div>
   <div class="prova-grid reveal">
-    <div class="prova-feature">
-      <button class="prova-facade" type="button" data-list="UUXh1YYJHior6s6rk-qeetbA" data-vid="OPhddRoWiCc" style="background-image:linear-gradient(180deg,rgba(6,10,16,.15),rgba(6,10,16,.55)),url('https://i.ytimg.com/vi/OPhddRoWiCc/hqdefault.jpg');background-size:cover;background-position:center">
-        <span class="prova-kicker" data-en="Latest episode" data-ar="أحدث حلقة">Latest episode</span>
-        <span class="prova-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
-        <span class="prova-facade-note" data-en="Tap to play · loads from YouTube" data-ar="اضغط للتشغيل · يُحمَّل من يوتيوب">Tap to play · loads from YouTube</span>
-      </button>
+    <div class="prova-feature-wrap">
+      <span class="prova-kicker prova-kicker-mobile" data-en="Latest episode" data-ar="أحدث حلقة">Latest episode</span>
+      <div class="prova-feature">
+        <button class="prova-facade" type="button" data-list="UUXh1YYJHior6s6rk-qeetbA" data-vid="OPhddRoWiCc" style="background-image:linear-gradient(180deg,rgba(6,10,16,.15),rgba(6,10,16,.55)),url('https://i.ytimg.com/vi/OPhddRoWiCc/hqdefault.jpg');background-size:cover;background-position:center">
+          <span class="prova-kicker" data-en="Latest episode" data-ar="أحدث حلقة">Latest episode</span>
+          <span class="prova-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="prova-facade-note" data-en="Tap to play · loads from YouTube" data-ar="اضغط للتشغيل · يُحمَّل من يوتيوب">Tap to play · loads from YouTube</span>
+        </button>
+      </div>
     </div>
     <div>
       <h3 class="prova-shorts-title" data-en="Prova Shorts" data-ar="بروڤة شورت">Prova Shorts</h3>
