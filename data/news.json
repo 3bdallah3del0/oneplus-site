@@ -234,24 +234,6 @@
     "priority": "P1"
   },
   {
-    "id": 225,
-    "geo": "mena",
-    "url": "https://www.ufi.org/letter-from-the-ufi-president-november-2026/",
-    "date": "2026-11-09",
-    "image": "https://www.ufi.org/app/uploads/2026/11/Sessions_Day-0_01-Trio-Meeting_2025-11-18_UGC_HK_FOTOBUENO_1185.jpg_1200x800.jpg",
-    "title": {
-      "ar": "رسالة رئيس UFI عن المؤتمر العالمي في السعودية",
-      "en": "UFI President Letter on Saudi Global Congress"
-    },
-    "topic": "conference",
-    "source": "UFI",
-    "summary": {
-      "ar": "رئيس الاتحاد الدولي للمعارض يختتم رئاسته مع إشارة إلى مؤتمر UFI العالمي الذي سيعقد في المملكة، ما يعزز مكانة السعودية في قطاع المعارض.",
-      "en": "UFI President’s farewell letter highlights the upcoming UFI Global Congress in Saudi Arabia, underscoring the Kingdom’s exhibition sector prominence."
-    },
-    "priority": "P1"
-  },
-  {
     "id": 348,
     "geo": "global",
     "url": "https://www.tsnn.com/trade-show-marketing/special-episode-recorded-at-expo-expo-bear-analytics-maritz",
@@ -716,6 +698,24 @@
     "summary": {
       "ar": "مقال يستكشف كيف يمكن للتقنيات الميكانيكية والبسيطة أن تعزز التواصل الإنساني على أرض المعرض.",
       "en": "An article explores how simple mechanical systems and sensors can foster meaningful human connections on the tradeshow floor."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 312,
+    "geo": "global",
+    "url": "https://www.ufi.org/webinar-replay-what-does-success-look-like-at-scale/",
+    "date": "2026-12-10",
+    "image": "https://www.ufi.org/app/uploads/2026/11/event-banner-10-dec.png",
+    "title": {
+      "ar": "إعادة بث ندوة: ما هو النجاح على نطاق واسع؟",
+      "en": "Webinar Replay: What Does Success Look Like at Scale?"
+    },
+    "topic": "industry",
+    "source": "UFI",
+    "summary": {
+      "ar": "تستعرض ندوة مسجلة تجارب الفائزين بجوائز UFI 2026 في مجالات الأشخاص والثقافة، والعمليات والخدمات، والتنمية المستدامة.",
+      "en": "A recorded webinar features UFI Awards 2026 winners sharing insights on people & culture, operations & services, and sustainable development."
     },
     "priority": "P2"
   }
