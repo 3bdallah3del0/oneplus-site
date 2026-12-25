@@ -234,6 +234,24 @@
     "priority": "P1"
   },
   {
+    "id": 350,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-6/",
+    "date": "2026-12-25",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-25_ECN2026_NO06_The-Price-of-Presence-600x400.webp",
+    "title": {
+      "ar": "ارتفاع تكاليف المعارض واستراتيجيات التحكم",
+      "en": "Rising exhibition costs and cost‑control strategies"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "تناولت المقالة ارتفاع تكاليف المعارض واستراتيجيات الشركات لإدارتها، مستندة إلى أبحاث CIER ومقابلات مع ممثلي الصناعة.",
+      "en": "The article discusses rising exhibition costs and strategies companies use to manage them, based on CIER research and industry interviews."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 348,
     "geo": "global",
     "url": "https://www.tsnn.com/trade-show-marketing/special-episode-recorded-at-expo-expo-bear-analytics-maritz",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "مقال يستكشف كيف يمكن للتقنيات الميكانيكية والبسيطة أن تعزز التواصل الإنساني على أرض المعرض.",
       "en": "An article explores how simple mechanical systems and sensors can foster meaningful human connections on the tradeshow floor."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 312,
-    "geo": "global",
-    "url": "https://www.ufi.org/webinar-replay-what-does-success-look-like-at-scale/",
-    "date": "2026-12-10",
-    "image": "https://www.ufi.org/app/uploads/2026/11/event-banner-10-dec.png",
-    "title": {
-      "ar": "إعادة بث ندوة: ما هو النجاح على نطاق واسع؟",
-      "en": "Webinar Replay: What Does Success Look Like at Scale?"
-    },
-    "topic": "industry",
-    "source": "UFI",
-    "summary": {
-      "ar": "تستعرض ندوة مسجلة تجارب الفائزين بجوائز UFI 2026 في مجالات الأشخاص والثقافة، والعمليات والخدمات، والتنمية المستدامة.",
-      "en": "A recorded webinar features UFI Awards 2026 winners sharing insights on people & culture, operations & services, and sustainable development."
     },
     "priority": "P2"
   }
