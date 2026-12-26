@@ -4,7 +4,7 @@
     "slug": "hero-cta-label",
     "scope": "/",
     "split": 50,
-    "status": "running",
+    "status": "paused",
     "changes": [
       {
         "op": "html",
@@ -21,7 +21,7 @@
     "slug": "hero-value-prop-direct",
     "scope": "/",
     "split": 50,
-    "status": "running",
+    "status": "paused",
     "changes": [
       {
         "op": "inject",
