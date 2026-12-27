@@ -216,24 +216,6 @@
     "priority": "P1"
   },
   {
-    "id": 232,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666186/saudi-arabia/minister-al-rabiah-hajj-conference-participation-surges-fivefold",
-    "date": "2026-11-11",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/12/2793446.webp",
-    "title": {
-      "ar": "ارتفاع مشاركة مؤتمر الحج والمعرض خمس مرات",
-      "en": "Hajj Conference Participation Surges Fivefold"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "أعلن وزير الحج والعمرة أن مؤتمر الحج والمعرض السادس شهد زيادة هائلة في عدد الجهات المشاركة إلى حوالي 520 جهة. هذا النمو يعكس اهتمامًا دوليًا متزايدًا بالفعالية.",
-      "en": "The Minister of Hajj and Umrah reported that the 6th Hajj Conference & Exhibition saw participation jump to about 520 entities, a five‑fold increase, indicating rising international interest."
-    },
-    "priority": "P1"
-  },
-  {
     "id": 350,
     "geo": "global",
     "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-6/",
@@ -716,6 +698,24 @@
     "summary": {
       "ar": "مقال يستكشف كيف يمكن للتقنيات الميكانيكية والبسيطة أن تعزز التواصل الإنساني على أرض المعرض.",
       "en": "An article explores how simple mechanical systems and sensors can foster meaningful human connections on the tradeshow floor."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 312,
+    "geo": "global",
+    "url": "https://www.ufi.org/webinar-replay-what-does-success-look-like-at-scale/",
+    "date": "2026-12-10",
+    "image": "https://www.ufi.org/app/uploads/2026/11/event-banner-10-dec.png",
+    "title": {
+      "ar": "إعادة بث ندوة: ما هو النجاح على نطاق واسع؟",
+      "en": "Webinar Replay: What Does Success Look Like at Scale?"
+    },
+    "topic": "industry",
+    "source": "UFI",
+    "summary": {
+      "ar": "تستعرض ندوة مسجلة تجارب الفائزين بجوائز UFI 2026 في مجالات الأشخاص والثقافة، والعمليات والخدمات، والتنمية المستدامة.",
+      "en": "A recorded webinar features UFI Awards 2026 winners sharing insights on people & culture, operations & services, and sustainable development."
     },
     "priority": "P2"
   }
