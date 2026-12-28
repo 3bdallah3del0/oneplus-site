@@ -198,24 +198,6 @@
     "priority": "P1"
   },
   {
-    "id": 234,
-    "geo": "jeddah",
-    "url": "https://saudigazette.com.sa/article/666201/saudi-arabia/hajj-conference-draws-over-200000-visitors-seals-2553-agreements",
-    "date": "2026-11-12",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/12/2793645.webp",
-    "title": {
-      "ar": "مؤتمر الحج يجذب 200,000 زائر",
-      "en": "Hajj Conference draws 200k visitors"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "اختتم المؤتمر السادس في جدة بمشاركة 520 جهة من أكثر من 150 دولة وتوقيع 2,553 اتفاقية.",
-      "en": "Sixth Hajj Conference in Jeddah hosted 520 entities from 150+ countries, sealing 2,553 agreements."
-    },
-    "priority": "P1"
-  },
-  {
     "id": 350,
     "geo": "global",
     "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-6/",
@@ -716,6 +698,24 @@
     "summary": {
       "ar": "تستعرض ندوة مسجلة تجارب الفائزين بجوائز UFI 2026 في مجالات الأشخاص والثقافة، والعمليات والخدمات، والتنمية المستدامة.",
       "en": "A recorded webinar features UFI Awards 2026 winners sharing insights on people & culture, operations & services, and sustainable development."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 311,
+    "geo": "global",
+    "url": "https://www.tsnn.com/exhibitors/from-leads-to-launches-how-exhibitors-and-attendees-found-value-at-supplyside-global-2026",
+    "date": "2026-12-09",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt7863ceabd0593714/6b0f2bd73cf5305ca03d3079/supplyside_2026_show_floor.jpg?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "قيمة المشاركة في معرض SupplySide Global 2026",
+      "en": "Value at SupplySide Global 2026"
+    },
+    "topic": "exhibition",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "يكشف عارضون وشركات عن كيفية تحويل الروابط إلى فرص عمل خلال معرض SupplySide Global 2026، مع أكثر من 110 تسجيل من عارض أول ومشاركة أجنحة مشتركة بين خمس شركات.",
+      "en": "Exhibitors share how they turned leads into business at SupplySide Global 2026, with over 110 sign‑ups from a first‑time exhibitor and shared booths among five companies."
     },
     "priority": "P2"
   }
