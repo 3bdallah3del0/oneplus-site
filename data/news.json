@@ -198,6 +198,24 @@
     "priority": "P1"
   },
   {
+    "id": 351,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/janet-hamilton-earns-abea-industry-award/",
+    "date": "2026-12-28",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/Janet-Hamilton-and-Hope-Mitchell-600x400.webp",
+    "title": {
+      "ar": "جانيت هاملتون تحصل على جائزة ABEA للقطاع",
+      "en": "Janet Hamilton receives ABEA Industry Award"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "حصلت مديرة مركز مؤتمرات كيرنز الأسترالي على جائزة المساهمة في الصناعة ضمن جوائز الأعمال التجارية الأسترالية 2026.",
+      "en": "Cairns Convention Center GM Janet Hamilton was honored with the Contribution to Industry Award at the 2026 Australian Business Events Awards."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 350,
     "geo": "global",
     "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-6/",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "تستعرض ندوة مسجلة تجارب الفائزين بجوائز UFI 2026 في مجالات الأشخاص والثقافة، والعمليات والخدمات، والتنمية المستدامة.",
       "en": "A recorded webinar features UFI Awards 2026 winners sharing insights on people & culture, operations & services, and sustainable development."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 311,
-    "geo": "global",
-    "url": "https://www.tsnn.com/exhibitors/from-leads-to-launches-how-exhibitors-and-attendees-found-value-at-supplyside-global-2026",
-    "date": "2026-12-09",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt7863ceabd0593714/6b0f2bd73cf5305ca03d3079/supplyside_2026_show_floor.jpg?width=720&amp;quality=80&amp;disable=upscale",
-    "title": {
-      "ar": "قيمة المشاركة في معرض SupplySide Global 2026",
-      "en": "Value at SupplySide Global 2026"
-    },
-    "topic": "exhibition",
-    "source": "TSNN — Trade Show News",
-    "summary": {
-      "ar": "يكشف عارضون وشركات عن كيفية تحويل الروابط إلى فرص عمل خلال معرض SupplySide Global 2026، مع أكثر من 110 تسجيل من عارض أول ومشاركة أجنحة مشتركة بين خمس شركات.",
-      "en": "Exhibitors share how they turned leads into business at SupplySide Global 2026, with over 110 sign‑ups from a first‑time exhibitor and shared booths among five companies."
     },
     "priority": "P2"
   }
