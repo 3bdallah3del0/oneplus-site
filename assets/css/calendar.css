@@ -75,3 +75,8 @@
   .cal-grid--one .cal-card-media img{ height:100%; }
   .cal-grid--one .cal-card-body{ padding:22px 24px; }
 }
+
+/* Work-strip captions need their own backing: the photos behind them are bright at 390. */
+.cal-work-item::after{ content:''; position:absolute; inset:auto 0 0 0; height:60%; pointer-events:none;
+  background:linear-gradient(to top, oklch(0.10 0.01 250 / .85), oklch(0.10 0.01 250 / 0)); }
+.cal-work-item span{ z-index:2; text-shadow:0 1px 3px rgba(0,0,0,.9); }
