@@ -198,6 +198,60 @@
     "priority": "P1"
   },
   {
+    "id": 354,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/fira-de-barcelona-record-revenue-2026/",
+    "date": "2026-12-29",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/Balanc_Fira_2026-1-1-600x400.webp",
+    "title": {
+      "ar": "فيرا دي برشلونة تسجل إيرادات قياسية 411 مليون دولار",
+      "en": "Fira Barcelona records $411M revenue"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "المُنظِّم يتوقع إيرادات قياسية بارتفاع 7% وإطلاق مبنى Zero في 2027.",
+      "en": "Organizer expects record revenue up 7% and plans new Zero building in 2027."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 353,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/viecon-450000-visitors-2026/",
+    "date": "2026-12-29",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026_VIECON_ICRA_cVIECON_FRBMedia-600x400.webp",
+    "title": {
+      "ar": "مركز فيينا للمؤتمرات يستقبل 450,000 زائر في 2026",
+      "en": "VIECON hosts 450k visitors in 2026"
+    },
+    "topic": "venue",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "المركز استضاف 51 فعالية على مدار 167 يومًا، مع تجديدات في المطاعم والطاقة.",
+      "en": "Hosted 51 events over 167 days, completed catering and energy upgrades."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 352,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-4/",
+    "date": "2026-12-29",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-29_ECN2026_NO04_Drew-Van-Diggelen-copy-600x400.webp",
+    "title": {
+      "ar": "قصة وفاة مدير عمليات في قطاع المعارض",
+      "en": "Tribute to tradeshow operations manager"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "تقرير عن وفاة دريو فان ديغيلن، مدير عمليات في Willwork Global Event Services.",
+      "en": "Article honors the late Drew Van Diggelen, operations manager in global events."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 351,
     "geo": "global",
     "url": "https://exhibitcitynews.com/janet-hamilton-earns-abea-industry-award/",
@@ -662,60 +716,6 @@
     "summary": {
       "ar": "وقعت السعودية عدة اتفاقيات خلال مشاركتها في معرض ك‑ديكس الكوري لتقوية التعاون الصناعي والتقني. يبرز ذلك فرصاً لتوسيع أجنحة المعارض الدفاعية في المستقبل.",
       "en": "Saudi Arabia signed several agreements during its pavilion’s participation at Korea’s K‑DEX 2026, boosting industrial and tech cooperation. Highlights opportunities for future defense exhibition stands."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 318,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-16/",
-    "date": "2026-12-11",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-11_ECN2026_NO16_Mountain-View-Staging-600x400.webp",
-    "title": {
-      "ar": "قائمة أفضل 20 قصة في ECN لعام 2026: رقم 16",
-      "en": "ECN Top 20 Stories 2026: No. 16"
-    },
-    "topic": "exhibition",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "تستعرض القصة كيفية تحسين التكنولوجيا وتفاعل الزوار في أجنحة 10×10 بفعالية. تُبرز مقاربة Mountain View Staging في معرض Expo! في هيوستن.",
-      "en": "The article discusses maximizing technology and attendee engagement in a 10‑by‑10 booth, highlighting Mountain View Staging’s approach at Expo! Houston."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 313,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-no-17/",
-    "date": "2026-12-10",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-10_ECN2026_NO17_EXPO-Convention-Contractors-600x400.webp",
-    "title": {
-      "ar": "قصة ECN رقم 17: التكنولوجيا تربط الحضور في المعارض",
-      "en": "ECN Story #17: Technology connects attendees at trade shows"
-    },
-    "topic": "technology",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "مقال يستكشف كيف يمكن للتقنيات الميكانيكية والبسيطة أن تعزز التواصل الإنساني على أرض المعرض.",
-      "en": "An article explores how simple mechanical systems and sensors can foster meaningful human connections on the tradeshow floor."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 312,
-    "geo": "global",
-    "url": "https://www.ufi.org/webinar-replay-what-does-success-look-like-at-scale/",
-    "date": "2026-12-10",
-    "image": "https://www.ufi.org/app/uploads/2026/11/event-banner-10-dec.png",
-    "title": {
-      "ar": "إعادة بث ندوة: ما هو النجاح على نطاق واسع؟",
-      "en": "Webinar Replay: What Does Success Look Like at Scale?"
-    },
-    "topic": "industry",
-    "source": "UFI",
-    "summary": {
-      "ar": "تستعرض ندوة مسجلة تجارب الفائزين بجوائز UFI 2026 في مجالات الأشخاص والثقافة، والعمليات والخدمات، والتنمية المستدامة.",
-      "en": "A recorded webinar features UFI Awards 2026 winners sharing insights on people & culture, operations & services, and sustainable development."
     },
     "priority": "P2"
   }
