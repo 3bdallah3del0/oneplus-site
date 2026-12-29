@@ -395,5 +395,28 @@
      without duplicating markup. See assets/js/site.js's "ASSISTANT WIDGET" section. -->
 
 <script src="/assets/js/site.js?v=dc7812551976&amp;rev=oneplus-20261216-1656" defer></script>
+<script>
+/* Anchor jumps land early when images below the fold settle late, so #contact ends up off-screen.
+   Re-apply the scroll while the page settles, unless the visitor has started scrolling themselves. */
+(function(){
+  if(!location.hash || location.hash.length < 2) return;
+  var id; try { id = decodeURIComponent(location.hash.slice(1)); } catch(e){ return; }
+  var target = document.getElementById(id); if(!target) return;
+  var moved = false;
+  ['wheel','touchmove','keydown','mousedown'].forEach(function(ev){
+    window.addEventListener(ev, function(){ moved = true; }, {passive:true, once:true});
+  });
+  function settle(){ if(moved) return; try { target.scrollIntoView({block:'start'}); } catch(e){} }
+  if (document.readyState === 'complete') { settle(); setTimeout(settle, 250); }
+  else window.addEventListener('load', function(){ settle(); setTimeout(settle, 250); });
+  var last = -1, tries = 0;
+  var iv = setInterval(function(){
+    tries++;
+    var h = document.body.scrollHeight;
+    if (h !== last) { last = h; settle(); }
+    if (tries > 20 || moved) clearInterval(iv);
+  }, 300);
+})();
+</script>
 </body>
 </html>
