@@ -198,6 +198,24 @@
     "priority": "P1"
   },
   {
+    "id": 355,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/london-book-fair-moves-excel-london-2027/",
+    "date": "2026-12-30",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/London-Book-Fair-marks-100-days-to-go-600x400.webp",
+    "title": {
+      "ar": "نقل معرض لندن للكتاب إلى إكسل لندن 2027",
+      "en": "London Book Fair Moves to Excel London 2027"
+    },
+    "topic": "exhibition",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "سيُعقد معرض لندن للكتاب في إكسل لندن من 16 إلى 18 مارس 2027، بعد انتقاله من أوليمبيا. يجذب الحدث أكثر من 34,000 محترف نشر وأكثر من 1,000 شركة عارضة.",
+      "en": "The London Book Fair will relocate to Excel London for its March 16‑18 2027 edition, moving from Olympia. The event draws over 34,000 publishing professionals and 1,000+ exhibitors."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 354,
     "geo": "global",
     "url": "https://exhibitcitynews.com/fira-de-barcelona-record-revenue-2026/",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "تحتفل شركة EXPOCAD بمرور أربعة عقود على تطوير منصة تكنولوجيا المعارض العالمية، من حاسوب يدوي إلى حلول رقمية متكاملة.",
       "en": "EXPOCAD celebrates four decades of shaping exhibition technology, evolving from a hand‑built computer to a global event platform."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 319,
-    "geo": "global",
-    "url": "https://saudigazette.com.sa/article/666906/saudi-arabia/saudi-arabia-signs-agreements-at-k-dex-2026-to-advance-military-industry-localization",
-    "date": "2026-12-11",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/11/2807873.webp",
-    "title": {
-      "ar": "السعودية توقع اتفاقيات في معرض ك‑ديكس 2026",
-      "en": "Saudi signs agreements at K‑DEX 2026"
-    },
-    "topic": "exhibition",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "وقعت السعودية عدة اتفاقيات خلال مشاركتها في معرض ك‑ديكس الكوري لتقوية التعاون الصناعي والتقني. يبرز ذلك فرصاً لتوسيع أجنحة المعارض الدفاعية في المستقبل.",
-      "en": "Saudi Arabia signed several agreements during its pavilion’s participation at Korea’s K‑DEX 2026, boosting industrial and tech cooperation. Highlights opportunities for future defense exhibition stands."
     },
     "priority": "P2"
   }
