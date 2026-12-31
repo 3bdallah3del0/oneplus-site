@@ -180,22 +180,22 @@
     "priority": "P1"
   },
   {
-    "id": 251,
-    "geo": "riyadh",
-    "url": "https://saudigazette.com.sa/article/666257/saudi-arabia/riyadh-begins-construction-of-70000-square-meter-expo-2030-metro-station",
-    "date": "2026-11-15",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/15/2794679.webp",
+    "id": 356,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/betsy-davis-printing-united-alliance-cro/",
+    "date": "2026-12-30",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/Alliance_Betsy-Davis-Headshot.webp",
     "title": {
-      "ar": "بدء بناء محطة مترو إكسبو 2030 في الرياض",
-      "en": "Riyadh Starts Building 70,000 sqm Expo 2030 Metro Station"
+      "ar": "تعيين بيتسي ديفيس كرئيسة إيرادات تحالف PRINTING United",
+      "en": "Betsy Davis Named PRINTING United Alliance CRO"
     },
-    "topic": "exhibition",
-    "source": "Saudi Gazette — Saudi Arabia",
+    "topic": "industry",
+    "source": "Exhibit City News",
     "summary": {
-      "ar": "بدأت الهيئة الملكية لمدينة الرياض أعمال بناء محطة المترو الخاصة بإكسبو 2030، بمساحة 70,000 متر مربع وتستوعب 19,000 راكب في الساعة. المشروع يبرز جاهزية الرياض لاستضافة الفعاليات العالمية.",
-      "en": "The Royal Commission for Riyadh City has begun construction of the 70,000‑sqm Expo 2030 Metro station, designed to handle up to 19,000 passengers per hour. The project underscores Riyadh’s preparation for major exhibitions."
+      "ar": "أعلنت PRINTING United Alliance عن تعيين بيتسي ديفيس كرئيسة إيرادات، لتعزيز استراتيجيات النمو في معرض الطباعة العالمي.",
+      "en": "PRINTING United Alliance appoints Betsy Davis as CRO to drive revenue and growth for its global printing expo."
     },
-    "priority": "P1"
+    "priority": "P2"
   },
   {
     "id": 355,
