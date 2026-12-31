@@ -180,6 +180,60 @@
     "priority": "P1"
   },
   {
+    "id": 359,
+    "geo": "global",
+    "url": "https://www.tsnn.com/event-tech/beyond-demographics-how-attendee-intent-can-transform-events-maritz-cto-john-wahle",
+    "date": "2026-12-31",
+    "image": "https://eu-images.contentstack.com/v3/assets/blt8634bd701c67871e/blt50d7d3fac63c1e2f/6b353532fe1e82118a00809b/john_wahle_thumbnail.png?width=720&amp;quality=80&amp;disable=upscale",
+    "title": {
+      "ar": "كيف يمكن لنوايا الحضور تحويل الفعاليات: الذكاء الاصطناعي والبيانات",
+      "en": "Beyond Demographics: How Attendee Intent Can Transform Events"
+    },
+    "topic": "technology",
+    "source": "TSNN — Trade Show News",
+    "summary": {
+      "ar": "يناقش مدير التكنولوجيا في ماريتز كيف يمكن للذكاء الاصطناعي وبيانات الحضور تحسين التعليم والاتصالات وفرص الشراء في المعارض. يقدم رؤى تقنية مفيدة لمنظمي الفعاليات.",
+      "en": "Maritz CTO discusses how AI and attendee intent data can enhance education, networking, and buying opportunities at events. Provides actionable tech insights for event organizers."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 358,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/tradeshow-industry-remembers-those-we-lost-2026/",
+    "date": "2026-12-31",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/obit-use-me-600x400.webp",
+    "title": {
+      "ar": "صناعة المعارض تودّع الفقيدين في 2026",
+      "en": "Tradeshow Industry Remembers Those We Lost in 2026"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "تستذكر الصناعة أبرز البنّائين والمصممين والقادة الذين رحلوا في 2026، مع إبراز إسهاماتهم في بناء الأجنحة وإدارة الفعاليات. يُظهر تقديراً للخبراء الذين يعملون في المجال.",
+      "en": "The tradeshow sector honors builders, designers, and leaders who passed away in 2026, highlighting their contributions. Relevant for networking and industry heritage."
+    },
+    "priority": "P2"
+  },
+  {
+    "id": 357,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/ecn-top-20-stories-2026-runners-up/",
+    "date": "2026-12-31",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/2026-12-31_ECN2026_RU24_Las-Vegas-LVCVA-600x400.webp",
+    "title": {
+      "ar": "قائمة المتروكين للقصص العشرين الأفضل لعام 2026 من ECN",
+      "en": "ECN Top 20 Stories of 2026: Runners‑Up"
+    },
+    "topic": "industry",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "قائمة المتروكين تشمل قصصاً عن توسع بُناة الأجنحة، انهيار عملاق المعارض، وأحداث أخرى في صناعة المعارض العالمية. المحتوى يهم المتخصصين في بناء الأجنحة وإدارة المعارض.",
+      "en": "The runners‑up list highlights stories on exhibit‑builder expansion, a tradeshow giant collapse, and other industry events. Relevant to exhibit builders and organizers."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 356,
     "geo": "global",
     "url": "https://exhibitcitynews.com/betsy-davis-printing-united-alliance-cro/",
@@ -662,60 +716,6 @@
     "summary": {
       "ar": "تستعرض المقالة حلول الطوابق الوسيطة في المستودعات القريبة من مراكز المعارض لتوفير مساحة تخزين إضافية. تساعد هذه التقنية شركات تنظيم الفعاليات على تقليل تكاليف الإيجار وتحسين إدارة المخزون.",
       "en": "The article discusses mezzanine solutions in warehouses near exhibition centers to increase storage capacity. This helps event service companies reduce rental costs and better manage inventory."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 329,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666963/saudi-arabia/on-behalf-of-crown-prince-foreign-minister-heads-saudi-delegation-to-g20-summit",
-    "date": "2026-12-14",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809642.webp",
-    "title": {
-      "ar": "الوزير يترأس وفد السعودية في قمة العشرين",
-      "en": "Foreign Minister heads Saudi delegation to G20"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "ترأس وزير الخارجية السعودي وفد المملكة في قمة العشرين بميامي.",
-      "en": "Saudi Foreign Minister leads the Kingdom's delegation at the G20 summit in Miami."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 321,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/esca-relaunches-the-badge/",
-    "date": "2026-12-14",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/ESCA-badge-for-web-600x400.webp",
-    "title": {
-      "ar": "ESCA تعيد إطلاق برنامج The Badge لتوثيق عمال المعارض",
-      "en": "ESCA Relaunches The Badge for Exhibition Worker Credentials"
-    },
-    "topic": "technology",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "إصدار جديد لمنصة The Badge يتيح توثيق واعتماد العاملين في قطاع المعارض عبر بوابة إلكترونية جديدة.",
-      "en": "The updated Badge platform provides digital credentialing for exhibition staff, enhancing industry standards."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 320,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/expocad-40-years-exhibition-innovation/",
-    "date": "2026-12-14",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/EXPOCAD-1-600x400.webp",
-    "title": {
-      "ar": "EXPOCAD تحتفل بـ 40 عاماً من الابتكار في صناعة المعارض",
-      "en": "EXPOCAD Marks 40 Years of Exhibition Innovation"
-    },
-    "topic": "technology",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "تحتفل شركة EXPOCAD بمرور أربعة عقود على تطوير منصة تكنولوجيا المعارض العالمية، من حاسوب يدوي إلى حلول رقمية متكاملة.",
-      "en": "EXPOCAD celebrates four decades of shaping exhibition technology, evolving from a hand‑built computer to a global event platform."
     },
     "priority": "P2"
   }
