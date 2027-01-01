@@ -180,6 +180,24 @@
     "priority": "P1"
   },
   {
+    "id": 361,
+    "geo": "global",
+    "url": "https://exhibitcitynews.com/tradeshow-companies-sports-activations/",
+    "date": "2027-01-01",
+    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/cover-story-600x400.webp",
+    "title": {
+      "ar": "من أرض المعرض إلى حلبة السباق",
+      "en": "From the Show Floor to the Starting Grid"
+    },
+    "topic": "exhibition",
+    "source": "Exhibit City News",
+    "summary": {
+      "ar": "تستعرض المقالة كيف تنقل العلامات التجارية فرق بناء الأجنحة من الفعاليات إلى رياضات مثل الفورمولا 1 وكأس العالم.",
+      "en": "The article examines how brands bring their tradeshow builders from exhibition floors to events like Formula 1, the World Cup and LA28."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 360,
     "geo": "riyadh",
     "url": "https://saudigazette.com.sa/article/667350/saudi-arabia/king-salman-invites-sultan-of-oman-and-emir-of-kuwait-to-riyadh-gcc-summit",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "مشروع توسعة بقيمة 2.6 مليار دولار يضيف مساحات عرض جديدة ويربط القاعات عبر بيكو بوليفارد، ما يُعد من أكبر تحسينات المرافق في أمريكا.",
       "en": "A $2.6 bn expansion will add new exhibit space and connect halls over Pico Boulevard, marking a major venue upgrade in the US."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 328,
-    "geo": "saudi",
-    "url": "https://saudigazette.com.sa/article/666996/saudi-arabia/saudi-fm-calls-for-protection-of-energy-infrastructure-and-waterways-at-g20-summit",
-    "date": "2026-12-15",
-    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/16/2810314.webp",
-    "title": {
-      "ar": "وزير الخارجية يدعو لحماية البنية التحتية للطاقة خلال قمة العشرين",
-      "en": "Foreign Minister calls for energy infrastructure protection at G20"
-    },
-    "topic": "conference",
-    "source": "Saudi Gazette — Saudi Arabia",
-    "summary": {
-      "ar": "دعا وزير الخارجية السعودي إلى حماية البنية التحتية للطاقة والممرات المائية خلال قمة العشرين.",
-      "en": "Saudi FM urges protection of energy infrastructure and waterways at the G20 summit."
     },
     "priority": "P2"
   }
