@@ -180,6 +180,24 @@
     "priority": "P1"
   },
   {
+    "id": 360,
+    "geo": "riyadh",
+    "url": "https://saudigazette.com.sa/article/667350/saudi-arabia/king-salman-invites-sultan-of-oman-and-emir-of-kuwait-to-riyadh-gcc-summit",
+    "date": "2026-12-31",
+    "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/31/2818124.webp",
+    "title": {
+      "ar": "دعوة الملك سلمان لقمة دول مجلس التعاون في الرياض",
+      "en": "King Salman Invites Oman Sultan & Kuwait Emir to Riyadh GCC Summit"
+    },
+    "topic": "conference",
+    "source": "Saudi Gazette — Saudi Arabia",
+    "summary": {
+      "ar": "الملك سلمان يرسل دعوة لسلطان عُمان وإمير الكويت لحضور قمة مجلس التعاون في الرياض يوم 7 يناير 2027.",
+      "en": "King Salman has invited the Sultan of Oman and the Emir of Kuwait to attend the GCC summit in Riyadh on Jan 7 2027."
+    },
+    "priority": "P2"
+  },
+  {
     "id": 359,
     "geo": "global",
     "url": "https://www.tsnn.com/event-tech/beyond-demographics-how-attendee-intent-can-transform-events-maritz-cto-john-wahle",
@@ -698,24 +716,6 @@
     "summary": {
       "ar": "دعا وزير الخارجية السعودي إلى حماية البنية التحتية للطاقة والممرات المائية خلال قمة العشرين.",
       "en": "Saudi FM urges protection of energy infrastructure and waterways at the G20 summit."
-    },
-    "priority": "P2"
-  },
-  {
-    "id": 324,
-    "geo": "global",
-    "url": "https://exhibitcitynews.com/warehouse-mezzanines-exhibit-storage/",
-    "date": "2026-12-15",
-    "image": "https://exhibitcitynews.com/wp-content/uploads/2026/12/blah-600x400.webp",
-    "title": {
-      "ar": "الطوابق الوسيطة للمستودعات: تعظيم مساحة التخزين للمعارض",
-      "en": "Warehouse Mezzanines: Maximizing Exhibit Storage"
-    },
-    "topic": "industry",
-    "source": "Exhibit City News",
-    "summary": {
-      "ar": "تستعرض المقالة حلول الطوابق الوسيطة في المستودعات القريبة من مراكز المعارض لتوفير مساحة تخزين إضافية. تساعد هذه التقنية شركات تنظيم الفعاليات على تقليل تكاليف الإيجار وتحسين إدارة المخزون.",
-      "en": "The article discusses mezzanine solutions in warehouses near exhibition centers to increase storage capacity. This helps event service companies reduce rental costs and better manage inventory."
     },
     "priority": "P2"
   }
